@@ -1,9 +1,9 @@
 {
   "date": "2026-11-30",
-  "last_updated": "2026-11-29T17:58:57.932931+05:30",
+  "last_updated": "2026-11-30T02:20:45.680922+05:30",
   "movies": {
     "AOT": {
-      "gross": 300,
+      "gross": 2550,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
@@ -16,23 +16,50 @@
               "tickets_sold": 2,
               "time": "09:45 PM",
               "venue": "Fairyland Cinemas"
-            }
-          ],
-          "gross": 300,
-          "shows": 1,
-          "tickets_sold": 2
-        },
-        "without_gross": {
-          "breakdown": [
+            },
             {
-              "gross": 0,
+              "gross": 300,
               "movie": "AOT",
               "screen": "SCREEN 4",
               "showid": "5556",
-              "tickets_sold": 0,
+              "tickets_sold": 2,
               "time": "10:45 AM",
               "venue": "Fairyland Cinemas"
             },
+            {
+              "gross": 900,
+              "movie": "AOT",
+              "screen": "SCREEN 4",
+              "showid": "5558",
+              "tickets_sold": 6,
+              "time": "06:00 PM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 300,
+              "movie": "AOT",
+              "screen": null,
+              "showid": "20743",
+              "tickets_sold": 2,
+              "time": "02:30 PM",
+              "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 750,
+              "movie": "AOT",
+              "screen": "SCREEN 2",
+              "showid": "11400",
+              "tickets_sold": 5,
+              "time": "02:20 PM",
+              "venue": "Harihar"
+            }
+          ],
+          "gross": 2550,
+          "shows": 5,
+          "tickets_sold": 17
+        },
+        "without_gross": {
+          "breakdown": [
             {
               "gross": 0,
               "movie": "AOT",
@@ -45,36 +72,54 @@
             {
               "gross": 0,
               "movie": "AOT",
-              "screen": "SCREEN 4",
-              "showid": "5558",
-              "tickets_sold": 0,
-              "time": "06:00 PM",
-              "venue": "Fairyland Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "AOT",
-              "screen": null,
-              "showid": "20743",
-              "tickets_sold": 0,
-              "time": "02:30 PM",
-              "venue": "Puthet Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "AOT",
               "screen": null,
               "showid": "20745",
               "tickets_sold": 0,
               "time": "09:45 PM",
               "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "AOT",
+              "screen": "SCREEN 2",
+              "showid": "11399",
+              "tickets_sold": 0,
+              "time": "11:20 AM",
+              "venue": "Harihar"
+            },
+            {
+              "gross": 0,
+              "movie": "AOT",
+              "screen": "SCREEN 2",
+              "showid": "11401",
+              "tickets_sold": 0,
+              "time": "09:50 PM",
+              "venue": "Harihar"
             }
           ],
-          "shows": 5,
+          "shows": 4,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
+        {
+          "gross": 900,
+          "movie": "AOT",
+          "screen": "SCREEN 4",
+          "showid": "5558",
+          "tickets_sold": 6,
+          "time": "06:00 PM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 750,
+          "movie": "AOT",
+          "screen": "SCREEN 2",
+          "showid": "11400",
+          "tickets_sold": 5,
+          "time": "02:20 PM",
+          "venue": "Harihar"
+        },
         {
           "gross": 300,
           "movie": "AOT",
@@ -85,13 +130,22 @@
           "venue": "Fairyland Cinemas"
         },
         {
-          "gross": 0,
+          "gross": 300,
           "movie": "AOT",
           "screen": "SCREEN 4",
           "showid": "5556",
-          "tickets_sold": 0,
+          "tickets_sold": 2,
           "time": "10:45 AM",
           "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 300,
+          "movie": "AOT",
+          "screen": null,
+          "showid": "20743",
+          "tickets_sold": 2,
+          "time": "02:30 PM",
+          "venue": "Puthet Cinemas"
         },
         {
           "gross": 0,
@@ -105,33 +159,33 @@
         {
           "gross": 0,
           "movie": "AOT",
-          "screen": "SCREEN 4",
-          "showid": "5558",
-          "tickets_sold": 0,
-          "time": "06:00 PM",
-          "venue": "Fairyland Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "AOT",
-          "screen": null,
-          "showid": "20743",
-          "tickets_sold": 0,
-          "time": "02:30 PM",
-          "venue": "Puthet Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "AOT",
           "screen": null,
           "showid": "20745",
           "tickets_sold": 0,
           "time": "09:45 PM",
           "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "AOT",
+          "screen": "SCREEN 2",
+          "showid": "11399",
+          "tickets_sold": 0,
+          "time": "11:20 AM",
+          "venue": "Harihar"
+        },
+        {
+          "gross": 0,
+          "movie": "AOT",
+          "screen": "SCREEN 2",
+          "showid": "11401",
+          "tickets_sold": 0,
+          "time": "09:50 PM",
+          "venue": "Harihar"
         }
       ],
-      "shows": 6,
-      "tickets_sold": 2
+      "shows": 9,
+      "tickets_sold": 17
     },
     "AOT (Malayalam)": {
       "gross": 0,
@@ -192,35 +246,63 @@
       "tickets_sold": 0
     },
     "Aakasamlo Oka Tara": {
-      "gross": 0,
+      "gross": 8400,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
-          "breakdown": [],
-          "gross": 0,
-          "shows": 0,
-          "tickets_sold": 0
-        },
-        "without_gross": {
           "breakdown": [
             {
-              "gross": 0,
+              "gross": 300,
               "movie": "AOT- Aakasamlo Oka Tara",
               "screen": "Screen-1",
               "showid": "10654",
-              "tickets_sold": 0,
+              "tickets_sold": 2,
               "time": "02:00 PM",
               "venue": "Aiswarya Cinemas"
             },
             {
-              "gross": 0,
+              "gross": 750,
               "movie": "AOT- Aakasamlo Oka Tara",
               "screen": "Screen-1",
               "showid": "10655",
-              "tickets_sold": 0,
+              "tickets_sold": 5,
               "time": "07:00 PM",
               "venue": "Aiswarya Cinemas"
             },
+            {
+              "gross": 3150,
+              "movie": "Aakasamlo Oka Tara",
+              "screen": "SARITHA",
+              "showid": "21826",
+              "tickets_sold": 21,
+              "time": "11:30 AM",
+              "venue": "SFC"
+            },
+            {
+              "gross": 1500,
+              "movie": "Aakasamlo Oka Tara",
+              "screen": "SARITHA",
+              "showid": "21827",
+              "tickets_sold": 10,
+              "time": "02:30 PM",
+              "venue": "SFC"
+            },
+            {
+              "gross": 2700,
+              "movie": "Aakasamlo Oka Tara",
+              "screen": "SARITHA",
+              "showid": "21829",
+              "tickets_sold": 18,
+              "time": "08:45 PM",
+              "venue": "SFC"
+            }
+          ],
+          "gross": 8400,
+          "shows": 5,
+          "tickets_sold": 56
+        },
+        "without_gross": {
+          "breakdown": [
             {
               "gross": 0,
               "movie": "AOT- Aakasamlo Oka Tara",
@@ -231,27 +313,54 @@
               "venue": "Aiswarya Cinemas"
             }
           ],
-          "shows": 3,
+          "shows": 1,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
         {
-          "gross": 0,
-          "movie": "AOT- Aakasamlo Oka Tara",
-          "screen": "Screen-1",
-          "showid": "10654",
-          "tickets_sold": 0,
-          "time": "02:00 PM",
-          "venue": "Aiswarya Cinemas"
+          "gross": 3150,
+          "movie": "Aakasamlo Oka Tara",
+          "screen": "SARITHA",
+          "showid": "21826",
+          "tickets_sold": 21,
+          "time": "11:30 AM",
+          "venue": "SFC"
         },
         {
-          "gross": 0,
+          "gross": 2700,
+          "movie": "Aakasamlo Oka Tara",
+          "screen": "SARITHA",
+          "showid": "21829",
+          "tickets_sold": 18,
+          "time": "08:45 PM",
+          "venue": "SFC"
+        },
+        {
+          "gross": 1500,
+          "movie": "Aakasamlo Oka Tara",
+          "screen": "SARITHA",
+          "showid": "21827",
+          "tickets_sold": 10,
+          "time": "02:30 PM",
+          "venue": "SFC"
+        },
+        {
+          "gross": 750,
           "movie": "AOT- Aakasamlo Oka Tara",
           "screen": "Screen-1",
           "showid": "10655",
-          "tickets_sold": 0,
+          "tickets_sold": 5,
           "time": "07:00 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 300,
+          "movie": "AOT- Aakasamlo Oka Tara",
+          "screen": "Screen-1",
+          "showid": "10654",
+          "tickets_sold": 2,
+          "time": "02:00 PM",
           "venue": "Aiswarya Cinemas"
         },
         {
@@ -264,11 +373,11 @@
           "venue": "Aiswarya Cinemas"
         }
       ],
-      "shows": 3,
-      "tickets_sold": 0
+      "shows": 6,
+      "tickets_sold": 56
     },
     "Cosmic Samson": {
-      "gross": 300,
+      "gross": 4050,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
@@ -281,11 +390,47 @@
               "tickets_sold": 2,
               "time": "10:15 AM",
               "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 300,
+              "movie": "Cosmic Samson",
+              "screen": "Screen-2",
+              "showid": "10613",
+              "tickets_sold": 2,
+              "time": "01:45 PM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 750,
+              "movie": "Cosmic Samson",
+              "screen": "SCREEN 2",
+              "showid": "5520",
+              "tickets_sold": 5,
+              "time": "11:15 AM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 2400,
+              "movie": "Cosmic Samson",
+              "screen": "SAAGARA",
+              "showid": "21824",
+              "tickets_sold": 16,
+              "time": "07:30 PM",
+              "venue": "SFC"
+            },
+            {
+              "gross": 300,
+              "movie": "Cosmic Samson",
+              "screen": "SCREEN 2",
+              "showid": "11398",
+              "tickets_sold": 2,
+              "time": "07:30 PM",
+              "venue": "Harihar"
             }
           ],
-          "gross": 300,
-          "shows": 1,
-          "tickets_sold": 2
+          "gross": 4050,
+          "shows": 5,
+          "tickets_sold": 27
         },
         "without_gross": {
           "breakdown": [
@@ -296,15 +441,6 @@
               "showid": "10612",
               "tickets_sold": 0,
               "time": "11:00 AM",
-              "venue": "Aiswarya Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "Cosmic Samson",
-              "screen": "Screen-2",
-              "showid": "10613",
-              "tickets_sold": 0,
-              "time": "01:45 PM",
               "venue": "Aiswarya Cinemas"
             },
             {
@@ -338,15 +474,6 @@
               "gross": 0,
               "movie": "Cosmic Samson",
               "screen": "SCREEN 2",
-              "showid": "5520",
-              "tickets_sold": 0,
-              "time": "11:15 AM",
-              "venue": "Fairyland Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "Cosmic Samson",
-              "screen": "SCREEN 2",
               "showid": "5523",
               "tickets_sold": 0,
               "time": "09:45 PM",
@@ -369,13 +496,67 @@
               "tickets_sold": 0,
               "time": "07:00 PM",
               "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Cosmic Samson",
+              "screen": "SAAGARA",
+              "showid": "21822",
+              "tickets_sold": 0,
+              "time": "02:30 PM",
+              "venue": "SFC"
+            },
+            {
+              "gross": 0,
+              "movie": "Cosmic Samson",
+              "screen": "SAAGARA",
+              "showid": "21823",
+              "tickets_sold": 0,
+              "time": "05:15 PM",
+              "venue": "SFC"
+            },
+            {
+              "gross": 0,
+              "movie": "Cosmic Samson",
+              "screen": "SCREEN 1",
+              "showid": "11394",
+              "tickets_sold": 0,
+              "time": "11:30 AM",
+              "venue": "Harihar"
+            },
+            {
+              "gross": 0,
+              "movie": "Cosmic Samson",
+              "screen": "SCREEN 2",
+              "showid": "11397",
+              "tickets_sold": 0,
+              "time": "05:15 PM",
+              "venue": "Harihar"
             }
           ],
-          "shows": 9,
+          "shows": 11,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
+        {
+          "gross": 2400,
+          "movie": "Cosmic Samson",
+          "screen": "SAAGARA",
+          "showid": "21824",
+          "tickets_sold": 16,
+          "time": "07:30 PM",
+          "venue": "SFC"
+        },
+        {
+          "gross": 750,
+          "movie": "Cosmic Samson",
+          "screen": "SCREEN 2",
+          "showid": "5520",
+          "tickets_sold": 5,
+          "time": "11:15 AM",
+          "venue": "Fairyland Cinemas"
+        },
         {
           "gross": 300,
           "movie": "Cosmic Samson",
@@ -386,21 +567,30 @@
           "venue": "Puthet Cinemas"
         },
         {
+          "gross": 300,
+          "movie": "Cosmic Samson",
+          "screen": "Screen-2",
+          "showid": "10613",
+          "tickets_sold": 2,
+          "time": "01:45 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 300,
+          "movie": "Cosmic Samson",
+          "screen": "SCREEN 2",
+          "showid": "11398",
+          "tickets_sold": 2,
+          "time": "07:30 PM",
+          "venue": "Harihar"
+        },
+        {
           "gross": 0,
           "movie": "Cosmic Samson",
           "screen": "Screen-2",
           "showid": "10612",
           "tickets_sold": 0,
           "time": "11:00 AM",
-          "venue": "Aiswarya Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "Cosmic Samson",
-          "screen": "Screen-2",
-          "showid": "10613",
-          "tickets_sold": 0,
-          "time": "01:45 PM",
           "venue": "Aiswarya Cinemas"
         },
         {
@@ -434,15 +624,6 @@
           "gross": 0,
           "movie": "Cosmic Samson",
           "screen": "SCREEN 2",
-          "showid": "5520",
-          "tickets_sold": 0,
-          "time": "11:15 AM",
-          "venue": "Fairyland Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "Cosmic Samson",
-          "screen": "SCREEN 2",
           "showid": "5523",
           "tickets_sold": 0,
           "time": "09:45 PM",
@@ -465,10 +646,46 @@
           "tickets_sold": 0,
           "time": "07:00 PM",
           "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Cosmic Samson",
+          "screen": "SAAGARA",
+          "showid": "21822",
+          "tickets_sold": 0,
+          "time": "02:30 PM",
+          "venue": "SFC"
+        },
+        {
+          "gross": 0,
+          "movie": "Cosmic Samson",
+          "screen": "SAAGARA",
+          "showid": "21823",
+          "tickets_sold": 0,
+          "time": "05:15 PM",
+          "venue": "SFC"
+        },
+        {
+          "gross": 0,
+          "movie": "Cosmic Samson",
+          "screen": "SCREEN 1",
+          "showid": "11394",
+          "tickets_sold": 0,
+          "time": "11:30 AM",
+          "venue": "Harihar"
+        },
+        {
+          "gross": 0,
+          "movie": "Cosmic Samson",
+          "screen": "SCREEN 2",
+          "showid": "11397",
+          "tickets_sold": 0,
+          "time": "05:15 PM",
+          "venue": "Harihar"
         }
       ],
-      "shows": 10,
-      "tickets_sold": 2
+      "shows": 16,
+      "tickets_sold": 27
     },
     "Cosmic Samson (Malayalam)": {
       "gross": 0,
@@ -587,27 +804,36 @@
       "tickets_sold": 0
     },
     "Hail Mary": {
-      "gross": 13500,
+      "gross": 54900,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
           "breakdown": [
             {
-              "gross": 1500,
+              "gross": 11400,
+              "movie": "Hail Mary",
+              "screen": null,
+              "showid": "20749",
+              "tickets_sold": 76,
+              "time": "07:15 PM",
+              "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 3150,
+              "movie": "Hail Mary",
+              "screen": null,
+              "showid": "20746",
+              "tickets_sold": 21,
+              "time": "10:30 AM",
+              "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 3000,
               "movie": "Hail Mary",
               "screen": "Dolby Atmos",
               "showid": "6230",
-              "tickets_sold": 10,
+              "tickets_sold": 20,
               "time": "12:00 PM",
-              "venue": "Girija Theatre"
-            },
-            {
-              "gross": 750,
-              "movie": "Hail Mary",
-              "screen": "Dolby Atmos",
-              "showid": "6231",
-              "tickets_sold": 5,
-              "time": "03:00 PM",
               "venue": "Girija Theatre"
             },
             {
@@ -620,84 +846,192 @@
               "venue": "Davis Theatre"
             },
             {
-              "gross": 1350,
+              "gross": 1950,
               "movie": "Hail Mary",
               "screen": "Cinema-2",
               "showid": "23692",
-              "tickets_sold": 9,
+              "tickets_sold": 13,
               "time": "09:30 PM",
               "venue": "Davis Theatre"
+            },
+            {
+              "gross": 4350,
+              "movie": "Hail Mary",
+              "screen": "Screen-3",
+              "showid": "10668",
+              "tickets_sold": 29,
+              "time": "07:15 PM",
+              "venue": "Aiswarya Cinemas"
             },
             {
               "gross": 2100,
               "movie": "Hail Mary",
               "screen": null,
-              "showid": "20746",
-              "tickets_sold": 14,
-              "time": "10:30 AM",
-              "venue": "Puthet Cinemas"
-            },
-            {
-              "gross": 600,
-              "movie": "Hail Mary",
-              "screen": null,
-              "showid": "20747",
-              "tickets_sold": 4,
-              "time": "01:30 PM",
-              "venue": "Puthet Cinemas"
-            },
-            {
-              "gross": 3450,
-              "movie": "Hail Mary",
-              "screen": null,
-              "showid": "20749",
-              "tickets_sold": 23,
-              "time": "07:15 PM",
-              "venue": "Puthet Cinemas"
-            },
-            {
-              "gross": 1050,
-              "movie": "Hail Mary",
-              "screen": null,
               "showid": "20750",
-              "tickets_sold": 7,
+              "tickets_sold": 14,
               "time": "10:00 PM",
               "venue": "Puthet Cinemas"
             },
             {
-              "gross": 1200,
+              "gross": 1350,
               "movie": "Hail Mary",
-              "screen": "Screen-3",
-              "showid": "10668",
-              "tickets_sold": 8,
-              "time": "07:15 PM",
-              "venue": "Aiswarya Cinemas"
-            }
-          ],
-          "gross": 13500,
-          "shows": 9,
-          "tickets_sold": 90
-        },
-        "without_gross": {
-          "breakdown": [
+              "screen": "Dolby Atmos",
+              "showid": "6231",
+              "tickets_sold": 9,
+              "time": "03:00 PM",
+              "venue": "Girija Theatre"
+            },
             {
-              "gross": 0,
+              "gross": 1950,
+              "movie": "Hail Mary",
+              "screen": null,
+              "showid": "20747",
+              "tickets_sold": 13,
+              "time": "01:30 PM",
+              "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 750,
               "movie": "Hail Mary",
               "screen": "Dolby Atmos",
               "showid": "6232",
-              "tickets_sold": 0,
+              "tickets_sold": 5,
               "time": "06:30 PM",
               "venue": "Girija Theatre"
             },
             {
-              "gross": 0,
+              "gross": 1650,
               "movie": "Hail Mary",
               "screen": "Dolby Atmos",
               "showid": "6233",
-              "tickets_sold": 0,
+              "tickets_sold": 11,
               "time": "09:30 PM",
               "venue": "Girija Theatre"
             },
+            {
+              "gross": 150,
+              "movie": "Hail Mary",
+              "screen": "Screen-1",
+              "showid": "10653",
+              "tickets_sold": 1,
+              "time": "11:00 AM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 6000,
+              "movie": "Hail Mary",
+              "screen": "SAVITHA",
+              "showid": "21817",
+              "tickets_sold": 40,
+              "time": "11:30 AM",
+              "venue": "SFC"
+            },
+            {
+              "gross": 2850,
+              "movie": "Hail Mary",
+              "screen": "SAVITHA",
+              "showid": "21818",
+              "tickets_sold": 19,
+              "time": "02:30 PM",
+              "venue": "SFC"
+            },
+            {
+              "gross": 3000,
+              "movie": "Hail Mary",
+              "screen": "SAMUDRA",
+              "showid": "21832",
+              "tickets_sold": 20,
+              "time": "05:00 PM",
+              "venue": "SFC"
+            },
+            {
+              "gross": 300,
+              "movie": "Hail Mary",
+              "screen": "SCREEN 3",
+              "showid": "11403",
+              "tickets_sold": 2,
+              "time": "02:40 PM",
+              "venue": "Harihar"
+            },
+            {
+              "gross": 300,
+              "movie": "Hail Mary",
+              "screen": "SCREEN 3",
+              "showid": "11404",
+              "tickets_sold": 2,
+              "time": "06:30 PM",
+              "venue": "Harihar"
+            },
+            {
+              "gross": 600,
+              "movie": "Hail Mary",
+              "screen": "SCREEN 3",
+              "showid": "11405",
+              "tickets_sold": 4,
+              "time": "09:45 PM",
+              "venue": "Harihar"
+            },
+            {
+              "gross": 750,
+              "movie": "Hail Mary",
+              "screen": "SCREEN 2",
+              "showid": "7759",
+              "tickets_sold": 5,
+              "time": "11:15 AM",
+              "venue": "Issacs"
+            },
+            {
+              "gross": 1500,
+              "movie": "Hail Mary",
+              "screen": "SCREEN 2",
+              "showid": "7761",
+              "tickets_sold": 10,
+              "time": "06:15 PM",
+              "venue": "Issacs"
+            },
+            {
+              "gross": 300,
+              "movie": "Hail Mary",
+              "screen": "SCREEN 1",
+              "showid": "7758",
+              "tickets_sold": 2,
+              "time": "09:30 PM",
+              "venue": "Issacs"
+            },
+            {
+              "gross": 4500,
+              "movie": "Hail Mary",
+              "screen": "SCREEN 1",
+              "showid": "9788",
+              "tickets_sold": 30,
+              "time": "10:30 AM",
+              "venue": "Sandhya"
+            },
+            {
+              "gross": 1200,
+              "movie": "Hail Mary",
+              "screen": "SCREEN 2",
+              "showid": "9792",
+              "tickets_sold": 8,
+              "time": "04:30 PM",
+              "venue": "Sandhya"
+            },
+            {
+              "gross": 300,
+              "movie": "Hail Mary",
+              "screen": "SCREEN 2",
+              "showid": "9794",
+              "tickets_sold": 2,
+              "time": "11:00 PM",
+              "venue": "Sandhya"
+            }
+          ],
+          "gross": 54900,
+          "shows": 24,
+          "tickets_sold": 366
+        },
+        "without_gross": {
+          "breakdown": [
             {
               "gross": 0,
               "movie": "Hail Mary",
@@ -719,20 +1053,38 @@
             {
               "gross": 0,
               "movie": "Hail Mary",
-              "screen": "Screen-1",
-              "showid": "10653",
-              "tickets_sold": 0,
-              "time": "11:00 AM",
-              "venue": "Aiswarya Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "Hail Mary",
               "screen": "Screen-3",
               "showid": "10666",
               "tickets_sold": 0,
               "time": "01:45 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Hail Mary",
+              "screen": "SAMUDRA",
+              "showid": "21834",
+              "tickets_sold": 0,
+              "time": "10:00 PM",
+              "venue": "SFC"
+            },
+            {
+              "gross": 0,
+              "movie": "Hail Mary",
+              "screen": "SCREEN 3",
+              "showid": "11402",
+              "tickets_sold": 0,
+              "time": "11:30 AM",
+              "venue": "Harihar"
+            },
+            {
+              "gross": 0,
+              "movie": "Hail Mary",
+              "screen": "SCREEN 2",
+              "showid": "7760",
+              "tickets_sold": 0,
+              "time": "02:15 PM",
+              "venue": "Issacs"
             }
           ],
           "shows": 6,
@@ -741,30 +1093,111 @@
       },
       "show_breakdown": [
         {
-          "gross": 3450,
+          "gross": 11400,
           "movie": "Hail Mary",
           "screen": null,
           "showid": "20749",
-          "tickets_sold": 23,
+          "tickets_sold": 76,
           "time": "07:15 PM",
           "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 6000,
+          "movie": "Hail Mary",
+          "screen": "SAVITHA",
+          "showid": "21817",
+          "tickets_sold": 40,
+          "time": "11:30 AM",
+          "venue": "SFC"
+        },
+        {
+          "gross": 4500,
+          "movie": "Hail Mary",
+          "screen": "SCREEN 1",
+          "showid": "9788",
+          "tickets_sold": 30,
+          "time": "10:30 AM",
+          "venue": "Sandhya"
+        },
+        {
+          "gross": 4350,
+          "movie": "Hail Mary",
+          "screen": "Screen-3",
+          "showid": "10668",
+          "tickets_sold": 29,
+          "time": "07:15 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 3150,
+          "movie": "Hail Mary",
+          "screen": null,
+          "showid": "20746",
+          "tickets_sold": 21,
+          "time": "10:30 AM",
+          "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 3000,
+          "movie": "Hail Mary",
+          "screen": "Dolby Atmos",
+          "showid": "6230",
+          "tickets_sold": 20,
+          "time": "12:00 PM",
+          "venue": "Girija Theatre"
+        },
+        {
+          "gross": 3000,
+          "movie": "Hail Mary",
+          "screen": "SAMUDRA",
+          "showid": "21832",
+          "tickets_sold": 20,
+          "time": "05:00 PM",
+          "venue": "SFC"
+        },
+        {
+          "gross": 2850,
+          "movie": "Hail Mary",
+          "screen": "SAVITHA",
+          "showid": "21818",
+          "tickets_sold": 19,
+          "time": "02:30 PM",
+          "venue": "SFC"
         },
         {
           "gross": 2100,
           "movie": "Hail Mary",
           "screen": null,
-          "showid": "20746",
+          "showid": "20750",
           "tickets_sold": 14,
-          "time": "10:30 AM",
+          "time": "10:00 PM",
           "venue": "Puthet Cinemas"
         },
         {
-          "gross": 1500,
+          "gross": 1950,
+          "movie": "Hail Mary",
+          "screen": "Cinema-2",
+          "showid": "23692",
+          "tickets_sold": 13,
+          "time": "09:30 PM",
+          "venue": "Davis Theatre"
+        },
+        {
+          "gross": 1950,
+          "movie": "Hail Mary",
+          "screen": null,
+          "showid": "20747",
+          "tickets_sold": 13,
+          "time": "01:30 PM",
+          "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 1650,
           "movie": "Hail Mary",
           "screen": "Dolby Atmos",
-          "showid": "6230",
-          "tickets_sold": 10,
-          "time": "12:00 PM",
+          "showid": "6233",
+          "tickets_sold": 11,
+          "time": "09:30 PM",
           "venue": "Girija Theatre"
         },
         {
@@ -777,67 +1210,103 @@
           "venue": "Davis Theatre"
         },
         {
+          "gross": 1500,
+          "movie": "Hail Mary",
+          "screen": "SCREEN 2",
+          "showid": "7761",
+          "tickets_sold": 10,
+          "time": "06:15 PM",
+          "venue": "Issacs"
+        },
+        {
           "gross": 1350,
           "movie": "Hail Mary",
-          "screen": "Cinema-2",
-          "showid": "23692",
+          "screen": "Dolby Atmos",
+          "showid": "6231",
           "tickets_sold": 9,
-          "time": "09:30 PM",
-          "venue": "Davis Theatre"
+          "time": "03:00 PM",
+          "venue": "Girija Theatre"
         },
         {
           "gross": 1200,
           "movie": "Hail Mary",
-          "screen": "Screen-3",
-          "showid": "10668",
+          "screen": "SCREEN 2",
+          "showid": "9792",
           "tickets_sold": 8,
-          "time": "07:15 PM",
-          "venue": "Aiswarya Cinemas"
-        },
-        {
-          "gross": 1050,
-          "movie": "Hail Mary",
-          "screen": null,
-          "showid": "20750",
-          "tickets_sold": 7,
-          "time": "10:00 PM",
-          "venue": "Puthet Cinemas"
+          "time": "04:30 PM",
+          "venue": "Sandhya"
         },
         {
           "gross": 750,
           "movie": "Hail Mary",
           "screen": "Dolby Atmos",
-          "showid": "6231",
-          "tickets_sold": 5,
-          "time": "03:00 PM",
-          "venue": "Girija Theatre"
-        },
-        {
-          "gross": 600,
-          "movie": "Hail Mary",
-          "screen": null,
-          "showid": "20747",
-          "tickets_sold": 4,
-          "time": "01:30 PM",
-          "venue": "Puthet Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "Hail Mary",
-          "screen": "Dolby Atmos",
           "showid": "6232",
-          "tickets_sold": 0,
+          "tickets_sold": 5,
           "time": "06:30 PM",
           "venue": "Girija Theatre"
         },
         {
-          "gross": 0,
+          "gross": 750,
           "movie": "Hail Mary",
-          "screen": "Dolby Atmos",
-          "showid": "6233",
-          "tickets_sold": 0,
+          "screen": "SCREEN 2",
+          "showid": "7759",
+          "tickets_sold": 5,
+          "time": "11:15 AM",
+          "venue": "Issacs"
+        },
+        {
+          "gross": 600,
+          "movie": "Hail Mary",
+          "screen": "SCREEN 3",
+          "showid": "11405",
+          "tickets_sold": 4,
+          "time": "09:45 PM",
+          "venue": "Harihar"
+        },
+        {
+          "gross": 300,
+          "movie": "Hail Mary",
+          "screen": "SCREEN 3",
+          "showid": "11403",
+          "tickets_sold": 2,
+          "time": "02:40 PM",
+          "venue": "Harihar"
+        },
+        {
+          "gross": 300,
+          "movie": "Hail Mary",
+          "screen": "SCREEN 3",
+          "showid": "11404",
+          "tickets_sold": 2,
+          "time": "06:30 PM",
+          "venue": "Harihar"
+        },
+        {
+          "gross": 300,
+          "movie": "Hail Mary",
+          "screen": "SCREEN 1",
+          "showid": "7758",
+          "tickets_sold": 2,
           "time": "09:30 PM",
-          "venue": "Girija Theatre"
+          "venue": "Issacs"
+        },
+        {
+          "gross": 300,
+          "movie": "Hail Mary",
+          "screen": "SCREEN 2",
+          "showid": "9794",
+          "tickets_sold": 2,
+          "time": "11:00 PM",
+          "venue": "Sandhya"
+        },
+        {
+          "gross": 150,
+          "movie": "Hail Mary",
+          "screen": "Screen-1",
+          "showid": "10653",
+          "tickets_sold": 1,
+          "time": "11:00 AM",
+          "venue": "Aiswarya Cinemas"
         },
         {
           "gross": 0,
@@ -860,44 +1329,80 @@
         {
           "gross": 0,
           "movie": "Hail Mary",
-          "screen": "Screen-1",
-          "showid": "10653",
-          "tickets_sold": 0,
-          "time": "11:00 AM",
-          "venue": "Aiswarya Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "Hail Mary",
           "screen": "Screen-3",
           "showid": "10666",
           "tickets_sold": 0,
           "time": "01:45 PM",
           "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Hail Mary",
+          "screen": "SAMUDRA",
+          "showid": "21834",
+          "tickets_sold": 0,
+          "time": "10:00 PM",
+          "venue": "SFC"
+        },
+        {
+          "gross": 0,
+          "movie": "Hail Mary",
+          "screen": "SCREEN 3",
+          "showid": "11402",
+          "tickets_sold": 0,
+          "time": "11:30 AM",
+          "venue": "Harihar"
+        },
+        {
+          "gross": 0,
+          "movie": "Hail Mary",
+          "screen": "SCREEN 2",
+          "showid": "7760",
+          "tickets_sold": 0,
+          "time": "02:15 PM",
+          "venue": "Issacs"
         }
       ],
-      "shows": 15,
-      "tickets_sold": 90
+      "shows": 30,
+      "tickets_sold": 366
     },
     "Namit Malhotras Ramayana": {
-      "gross": 2550,
+      "gross": 5100,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
           "breakdown": [
             {
-              "gross": 2550,
+              "gross": 3000,
               "movie": "Namit Malhotras Ramayana",
               "screen": "Aiswarya",
               "showid": "10513",
-              "tickets_sold": 17,
+              "tickets_sold": 20,
               "time": "06:00 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 1650,
+              "movie": "Namit Malhotras Ramayana",
+              "screen": "Aiswarya",
+              "showid": "10512",
+              "tickets_sold": 11,
+              "time": "02:30 PM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 450,
+              "movie": "Namit Malhotra's Ramayana",
+              "screen": "SCREEN 1",
+              "showid": "7756",
+              "tickets_sold": 3,
+              "time": "02:30 PM",
+              "venue": "Issacs"
             }
           ],
-          "gross": 2550,
-          "shows": 1,
-          "tickets_sold": 17
+          "gross": 5100,
+          "shows": 3,
+          "tickets_sold": 34
         },
         "without_gross": {
           "breakdown": [
@@ -914,19 +1419,19 @@
               "gross": 0,
               "movie": "Namit Malhotras Ramayana",
               "screen": "Aiswarya",
-              "showid": "10512",
-              "tickets_sold": 0,
-              "time": "02:30 PM",
-              "venue": "Aiswarya Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "Namit Malhotras Ramayana",
-              "screen": "Aiswarya",
               "showid": "10514",
               "tickets_sold": 0,
               "time": "09:45 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Namit Malhotra's Ramayana",
+              "screen": "SCREEN 1",
+              "showid": "7757",
+              "tickets_sold": 0,
+              "time": "06:00 PM",
+              "venue": "Issacs"
             }
           ],
           "shows": 3,
@@ -935,13 +1440,31 @@
       },
       "show_breakdown": [
         {
-          "gross": 2550,
+          "gross": 3000,
           "movie": "Namit Malhotras Ramayana",
           "screen": "Aiswarya",
           "showid": "10513",
-          "tickets_sold": 17,
+          "tickets_sold": 20,
           "time": "06:00 PM",
           "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 1650,
+          "movie": "Namit Malhotras Ramayana",
+          "screen": "Aiswarya",
+          "showid": "10512",
+          "tickets_sold": 11,
+          "time": "02:30 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 450,
+          "movie": "Namit Malhotra's Ramayana",
+          "screen": "SCREEN 1",
+          "showid": "7756",
+          "tickets_sold": 3,
+          "time": "02:30 PM",
+          "venue": "Issacs"
         },
         {
           "gross": 0,
@@ -956,43 +1479,106 @@
           "gross": 0,
           "movie": "Namit Malhotras Ramayana",
           "screen": "Aiswarya",
-          "showid": "10512",
-          "tickets_sold": 0,
-          "time": "02:30 PM",
-          "venue": "Aiswarya Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "Namit Malhotras Ramayana",
-          "screen": "Aiswarya",
           "showid": "10514",
           "tickets_sold": 0,
           "time": "09:45 PM",
           "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Namit Malhotra's Ramayana",
+          "screen": "SCREEN 1",
+          "showid": "7757",
+          "tickets_sold": 0,
+          "time": "06:00 PM",
+          "venue": "Issacs"
         }
       ],
-      "shows": 4,
-      "tickets_sold": 17
+      "shows": 6,
+      "tickets_sold": 34
     },
     "O.M Operation Mole": {
-      "gross": 600,
+      "gross": 9000,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
           "breakdown": [
             {
-              "gross": 600,
+              "gross": 750,
               "movie": "O.M \u2013 OPERATION MOLE",
               "screen": "Athulya",
               "showid": "10643",
-              "tickets_sold": 4,
+              "tickets_sold": 5,
               "time": "06:00 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 600,
+              "movie": "O.M \u2013 OPERATION MOLE",
+              "screen": "Athulya",
+              "showid": "10642",
+              "tickets_sold": 4,
+              "time": "02:30 PM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 1950,
+              "movie": "O.M Operation Mole",
+              "screen": "SAAGARA",
+              "showid": "21821",
+              "tickets_sold": 13,
+              "time": "11:15 AM",
+              "venue": "SFC"
+            },
+            {
+              "gross": 300,
+              "movie": "O.M Operation Mole",
+              "screen": "SARITHA",
+              "showid": "21828",
+              "tickets_sold": 2,
+              "time": "05:30 PM",
+              "venue": "SFC"
+            },
+            {
+              "gross": 1350,
+              "movie": "O.M Operation Mole",
+              "screen": "SAAGARA",
+              "showid": "21825",
+              "tickets_sold": 9,
+              "time": "09:45 PM",
+              "venue": "SFC"
+            },
+            {
+              "gross": 300,
+              "movie": "O.M Operation Mole",
+              "screen": "SCREEN 1",
+              "showid": "11395",
+              "tickets_sold": 2,
+              "time": "02:30 PM",
+              "venue": "Harihar"
+            },
+            {
+              "gross": 300,
+              "movie": "O.M: Operation Mole",
+              "screen": "SCREEN 2",
+              "showid": "9791",
+              "tickets_sold": 2,
+              "time": "01:00 PM",
+              "venue": "Sandhya"
+            },
+            {
+              "gross": 3450,
+              "movie": "O.M: Operation Mole",
+              "screen": "SCREEN 2",
+              "showid": "9793",
+              "tickets_sold": 23,
+              "time": "07:30 PM",
+              "venue": "Sandhya"
             }
           ],
-          "gross": 600,
-          "shows": 1,
-          "tickets_sold": 4
+          "gross": 9000,
+          "shows": 8,
+          "tickets_sold": 60
         },
         "without_gross": {
           "breakdown": [
@@ -1003,15 +1589,6 @@
               "showid": "10641",
               "tickets_sold": 0,
               "time": "11:00 AM",
-              "venue": "Aiswarya Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "O.M \u2013 OPERATION MOLE",
-              "screen": "Athulya",
-              "showid": "10642",
-              "tickets_sold": 0,
-              "time": "02:30 PM",
               "venue": "Aiswarya Cinemas"
             },
             {
@@ -1040,21 +1617,120 @@
               "tickets_sold": 0,
               "time": "09:20 PM",
               "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "O.M Operation Mole",
+              "screen": "SCREEN 1",
+              "showid": "11396",
+              "tickets_sold": 0,
+              "time": "09:40 PM",
+              "venue": "Harihar"
+            },
+            {
+              "gross": 0,
+              "movie": "O.M Operation Mole",
+              "screen": "SCREEN 1",
+              "showid": "7755",
+              "tickets_sold": 0,
+              "time": "11:00 AM",
+              "venue": "Issacs"
+            },
+            {
+              "gross": 0,
+              "movie": "O.M Operation Mole",
+              "screen": "SCREEN 2",
+              "showid": "7762",
+              "tickets_sold": 0,
+              "time": "09:15 PM",
+              "venue": "Issacs"
+            },
+            {
+              "gross": 0,
+              "movie": "O.M: Operation Mole",
+              "screen": "SCREEN 2",
+              "showid": "9790",
+              "tickets_sold": 0,
+              "time": "09:45 AM",
+              "venue": "Sandhya"
             }
           ],
-          "shows": 5,
+          "shows": 8,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
         {
-          "gross": 600,
+          "gross": 3450,
+          "movie": "O.M: Operation Mole",
+          "screen": "SCREEN 2",
+          "showid": "9793",
+          "tickets_sold": 23,
+          "time": "07:30 PM",
+          "venue": "Sandhya"
+        },
+        {
+          "gross": 1950,
+          "movie": "O.M Operation Mole",
+          "screen": "SAAGARA",
+          "showid": "21821",
+          "tickets_sold": 13,
+          "time": "11:15 AM",
+          "venue": "SFC"
+        },
+        {
+          "gross": 1350,
+          "movie": "O.M Operation Mole",
+          "screen": "SAAGARA",
+          "showid": "21825",
+          "tickets_sold": 9,
+          "time": "09:45 PM",
+          "venue": "SFC"
+        },
+        {
+          "gross": 750,
           "movie": "O.M \u2013 OPERATION MOLE",
           "screen": "Athulya",
           "showid": "10643",
-          "tickets_sold": 4,
+          "tickets_sold": 5,
           "time": "06:00 PM",
           "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 600,
+          "movie": "O.M \u2013 OPERATION MOLE",
+          "screen": "Athulya",
+          "showid": "10642",
+          "tickets_sold": 4,
+          "time": "02:30 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 300,
+          "movie": "O.M Operation Mole",
+          "screen": "SARITHA",
+          "showid": "21828",
+          "tickets_sold": 2,
+          "time": "05:30 PM",
+          "venue": "SFC"
+        },
+        {
+          "gross": 300,
+          "movie": "O.M Operation Mole",
+          "screen": "SCREEN 1",
+          "showid": "11395",
+          "tickets_sold": 2,
+          "time": "02:30 PM",
+          "venue": "Harihar"
+        },
+        {
+          "gross": 300,
+          "movie": "O.M: Operation Mole",
+          "screen": "SCREEN 2",
+          "showid": "9791",
+          "tickets_sold": 2,
+          "time": "01:00 PM",
+          "venue": "Sandhya"
         },
         {
           "gross": 0,
@@ -1063,15 +1739,6 @@
           "showid": "10641",
           "tickets_sold": 0,
           "time": "11:00 AM",
-          "venue": "Aiswarya Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "O.M \u2013 OPERATION MOLE",
-          "screen": "Athulya",
-          "showid": "10642",
-          "tickets_sold": 0,
-          "time": "02:30 PM",
           "venue": "Aiswarya Cinemas"
         },
         {
@@ -1100,30 +1767,66 @@
           "tickets_sold": 0,
           "time": "09:20 PM",
           "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "O.M Operation Mole",
+          "screen": "SCREEN 1",
+          "showid": "11396",
+          "tickets_sold": 0,
+          "time": "09:40 PM",
+          "venue": "Harihar"
+        },
+        {
+          "gross": 0,
+          "movie": "O.M Operation Mole",
+          "screen": "SCREEN 1",
+          "showid": "7755",
+          "tickets_sold": 0,
+          "time": "11:00 AM",
+          "venue": "Issacs"
+        },
+        {
+          "gross": 0,
+          "movie": "O.M Operation Mole",
+          "screen": "SCREEN 2",
+          "showid": "7762",
+          "tickets_sold": 0,
+          "time": "09:15 PM",
+          "venue": "Issacs"
+        },
+        {
+          "gross": 0,
+          "movie": "O.M: Operation Mole",
+          "screen": "SCREEN 2",
+          "showid": "9790",
+          "tickets_sold": 0,
+          "time": "09:45 AM",
+          "venue": "Sandhya"
         }
       ],
-      "shows": 6,
-      "tickets_sold": 4
+      "shows": 16,
+      "tickets_sold": 60
     },
     "OM:Chapter 1": {
-      "gross": 150,
+      "gross": 750,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
           "breakdown": [
             {
-              "gross": 150,
+              "gross": 750,
               "movie": "OM:Chapter 1",
               "screen": "SCREEN 1",
               "showid": "5534",
-              "tickets_sold": 1,
+              "tickets_sold": 5,
               "time": "05:30 PM",
               "venue": "Fairyland Cinemas"
             }
           ],
-          "gross": 150,
+          "gross": 750,
           "shows": 1,
-          "tickets_sold": 1
+          "tickets_sold": 5
         },
         "without_gross": {
           "breakdown": [
@@ -1161,11 +1864,11 @@
       },
       "show_breakdown": [
         {
-          "gross": 150,
+          "gross": 750,
           "movie": "OM:Chapter 1",
           "screen": "SCREEN 1",
           "showid": "5534",
-          "tickets_sold": 1,
+          "tickets_sold": 5,
           "time": "05:30 PM",
           "venue": "Fairyland Cinemas"
         },
@@ -1198,7 +1901,7 @@
         }
       ],
       "shows": 4,
-      "tickets_sold": 1
+      "tickets_sold": 5
     },
     "Prempaatta": {
       "gross": 0,
@@ -1256,9 +1959,72 @@
               "tickets_sold": 0,
               "time": "10:15 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Prempaatta",
+              "screen": "SAMUDRA",
+              "showid": "21830",
+              "tickets_sold": 0,
+              "time": "11:30 AM",
+              "venue": "SFC"
+            },
+            {
+              "gross": 0,
+              "movie": "Prempaatta",
+              "screen": "SAMUDRA",
+              "showid": "21831",
+              "tickets_sold": 0,
+              "time": "02:30 PM",
+              "venue": "SFC"
+            },
+            {
+              "gross": 0,
+              "movie": "Prempaatta",
+              "screen": "SAMUDRA",
+              "showid": "21833",
+              "tickets_sold": 0,
+              "time": "07:45 PM",
+              "venue": "SFC"
+            },
+            {
+              "gross": 0,
+              "movie": "Prempaatta",
+              "screen": "SCREEN 2",
+              "showid": "9983",
+              "tickets_sold": 0,
+              "time": "11:30 AM",
+              "venue": "Jose"
+            },
+            {
+              "gross": 0,
+              "movie": "Prempaatta",
+              "screen": "SCREEN 2",
+              "showid": "9984",
+              "tickets_sold": 0,
+              "time": "02:30 PM",
+              "venue": "Jose"
+            },
+            {
+              "gross": 0,
+              "movie": "Prempaatta",
+              "screen": "SCREEN 2",
+              "showid": "9985",
+              "tickets_sold": 0,
+              "time": "06:00 PM",
+              "venue": "Jose"
+            },
+            {
+              "gross": 0,
+              "movie": "Prempaatta",
+              "screen": "SCREEN 2",
+              "showid": "9986",
+              "tickets_sold": 0,
+              "time": "09:00 PM",
+              "venue": "Jose"
             }
           ],
-          "shows": 5,
+          "shows": 12,
           "tickets_sold": 0
         }
       },
@@ -1307,39 +2073,138 @@
           "tickets_sold": 0,
           "time": "10:15 PM",
           "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Prempaatta",
+          "screen": "SAMUDRA",
+          "showid": "21830",
+          "tickets_sold": 0,
+          "time": "11:30 AM",
+          "venue": "SFC"
+        },
+        {
+          "gross": 0,
+          "movie": "Prempaatta",
+          "screen": "SAMUDRA",
+          "showid": "21831",
+          "tickets_sold": 0,
+          "time": "02:30 PM",
+          "venue": "SFC"
+        },
+        {
+          "gross": 0,
+          "movie": "Prempaatta",
+          "screen": "SAMUDRA",
+          "showid": "21833",
+          "tickets_sold": 0,
+          "time": "07:45 PM",
+          "venue": "SFC"
+        },
+        {
+          "gross": 0,
+          "movie": "Prempaatta",
+          "screen": "SCREEN 2",
+          "showid": "9983",
+          "tickets_sold": 0,
+          "time": "11:30 AM",
+          "venue": "Jose"
+        },
+        {
+          "gross": 0,
+          "movie": "Prempaatta",
+          "screen": "SCREEN 2",
+          "showid": "9984",
+          "tickets_sold": 0,
+          "time": "02:30 PM",
+          "venue": "Jose"
+        },
+        {
+          "gross": 0,
+          "movie": "Prempaatta",
+          "screen": "SCREEN 2",
+          "showid": "9985",
+          "tickets_sold": 0,
+          "time": "06:00 PM",
+          "venue": "Jose"
+        },
+        {
+          "gross": 0,
+          "movie": "Prempaatta",
+          "screen": "SCREEN 2",
+          "showid": "9986",
+          "tickets_sold": 0,
+          "time": "09:00 PM",
+          "venue": "Jose"
         }
       ],
-      "shows": 5,
+      "shows": 12,
       "tickets_sold": 0
     },
     "Ramayana": {
-      "gross": 2700,
+      "gross": 75900,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
           "breakdown": [
             {
-              "gross": 1950,
+              "gross": 4500,
               "movie": "Ramayana",
               "screen": "SCREEN 3",
               "showid": "5546",
-              "tickets_sold": 13,
+              "tickets_sold": 30,
               "time": "05:45 PM",
               "venue": "Fairyland Cinemas"
             },
             {
-              "gross": 750,
+              "gross": 1200,
               "movie": "Ramayana",
               "screen": "SCREEN 3",
               "showid": "5547",
-              "tickets_sold": 5,
+              "tickets_sold": 8,
               "time": "09:30 PM",
               "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 300,
+              "movie": "Ramayana",
+              "screen": "SCREEN 3",
+              "showid": "5545",
+              "tickets_sold": 2,
+              "time": "02:00 PM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 15900,
+              "movie": "Ramayana",
+              "screen": "SCREEN 1",
+              "showid": "9782",
+              "tickets_sold": 106,
+              "time": "02:00 PM",
+              "venue": "Sandhya"
+            },
+            {
+              "gross": 50100,
+              "movie": "Ramayana",
+              "screen": "SCREEN 1",
+              "showid": "9783",
+              "tickets_sold": 334,
+              "time": "06:30 PM",
+              "venue": "Sandhya"
+            },
+            {
+              "gross": 3900,
+              "movie": "Ramayana",
+              "screen": "SCREEN 1",
+              "showid": "9789",
+              "tickets_sold": 26,
+              "time": "10:30 PM",
+              "venue": "Sandhya"
             }
           ],
-          "gross": 2700,
-          "shows": 2,
-          "tickets_sold": 18
+          "gross": 75900,
+          "shows": 6,
+          "tickets_sold": 506
         },
         "without_gross": {
           "breakdown": [
@@ -1351,38 +2216,65 @@
               "tickets_sold": 0,
               "time": "10:30 AM",
               "venue": "Fairyland Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "Ramayana",
-              "screen": "SCREEN 3",
-              "showid": "5545",
-              "tickets_sold": 0,
-              "time": "02:00 PM",
-              "venue": "Fairyland Cinemas"
             }
           ],
-          "shows": 2,
+          "shows": 1,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
         {
-          "gross": 1950,
+          "gross": 50100,
+          "movie": "Ramayana",
+          "screen": "SCREEN 1",
+          "showid": "9783",
+          "tickets_sold": 334,
+          "time": "06:30 PM",
+          "venue": "Sandhya"
+        },
+        {
+          "gross": 15900,
+          "movie": "Ramayana",
+          "screen": "SCREEN 1",
+          "showid": "9782",
+          "tickets_sold": 106,
+          "time": "02:00 PM",
+          "venue": "Sandhya"
+        },
+        {
+          "gross": 4500,
           "movie": "Ramayana",
           "screen": "SCREEN 3",
           "showid": "5546",
-          "tickets_sold": 13,
+          "tickets_sold": 30,
           "time": "05:45 PM",
           "venue": "Fairyland Cinemas"
         },
         {
-          "gross": 750,
+          "gross": 3900,
+          "movie": "Ramayana",
+          "screen": "SCREEN 1",
+          "showid": "9789",
+          "tickets_sold": 26,
+          "time": "10:30 PM",
+          "venue": "Sandhya"
+        },
+        {
+          "gross": 1200,
           "movie": "Ramayana",
           "screen": "SCREEN 3",
           "showid": "5547",
-          "tickets_sold": 5,
+          "tickets_sold": 8,
           "time": "09:30 PM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 300,
+          "movie": "Ramayana",
+          "screen": "SCREEN 3",
+          "showid": "5545",
+          "tickets_sold": 2,
+          "time": "02:00 PM",
           "venue": "Fairyland Cinemas"
         },
         {
@@ -1393,57 +2285,66 @@
           "tickets_sold": 0,
           "time": "10:30 AM",
           "venue": "Fairyland Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "Ramayana",
-          "screen": "SCREEN 3",
-          "showid": "5545",
-          "tickets_sold": 0,
-          "time": "02:00 PM",
-          "venue": "Fairyland Cinemas"
         }
       ],
-      "shows": 4,
-      "tickets_sold": 18
+      "shows": 7,
+      "tickets_sold": 506
     },
     "Ramayana (Malayalam)": {
-      "gross": 7200,
+      "gross": 35400,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
           "breakdown": [
             {
-              "gross": 3000,
+              "gross": 7500,
+              "movie": "Ramayana (Malayalam)",
+              "screen": null,
+              "showid": "20744",
+              "tickets_sold": 50,
+              "time": "06:00 PM",
+              "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 3600,
               "movie": "Ramayana 3D (Malayalam)",
               "screen": "Cinema-1",
               "showid": "23687",
-              "tickets_sold": 20,
+              "tickets_sold": 24,
               "time": "07:00 PM",
               "venue": "Davis Theatre"
             },
             {
-              "gross": 300,
+              "gross": 450,
               "movie": "Ramayana (Malayalam)",
               "screen": null,
               "showid": "20742",
-              "tickets_sold": 2,
+              "tickets_sold": 3,
               "time": "11:00 AM",
               "venue": "Puthet Cinemas"
             },
             {
-              "gross": 3900,
-              "movie": "Ramayana (Malayalam)",
-              "screen": null,
-              "showid": "20744",
-              "tickets_sold": 26,
-              "time": "06:00 PM",
-              "venue": "Puthet Cinemas"
+              "gross": 16200,
+              "movie": "Ramayana ( Malayalam )",
+              "screen": "SAVITHA",
+              "showid": "21819",
+              "tickets_sold": 108,
+              "time": "05:30 PM",
+              "venue": "SFC"
+            },
+            {
+              "gross": 7650,
+              "movie": "Ramayana ( Malayalam )",
+              "screen": "SAVITHA",
+              "showid": "21820",
+              "tickets_sold": 51,
+              "time": "09:15 PM",
+              "venue": "SFC"
             }
           ],
-          "gross": 7200,
-          "shows": 3,
-          "tickets_sold": 48
+          "gross": 35400,
+          "shows": 5,
+          "tickets_sold": 236
         },
         "without_gross": {
           "breakdown": [],
@@ -1453,44 +2354,178 @@
       },
       "show_breakdown": [
         {
-          "gross": 3900,
+          "gross": 16200,
+          "movie": "Ramayana ( Malayalam )",
+          "screen": "SAVITHA",
+          "showid": "21819",
+          "tickets_sold": 108,
+          "time": "05:30 PM",
+          "venue": "SFC"
+        },
+        {
+          "gross": 7650,
+          "movie": "Ramayana ( Malayalam )",
+          "screen": "SAVITHA",
+          "showid": "21820",
+          "tickets_sold": 51,
+          "time": "09:15 PM",
+          "venue": "SFC"
+        },
+        {
+          "gross": 7500,
           "movie": "Ramayana (Malayalam)",
           "screen": null,
           "showid": "20744",
-          "tickets_sold": 26,
+          "tickets_sold": 50,
           "time": "06:00 PM",
           "venue": "Puthet Cinemas"
         },
         {
-          "gross": 3000,
+          "gross": 3600,
           "movie": "Ramayana 3D (Malayalam)",
           "screen": "Cinema-1",
           "showid": "23687",
-          "tickets_sold": 20,
+          "tickets_sold": 24,
           "time": "07:00 PM",
           "venue": "Davis Theatre"
         },
         {
-          "gross": 300,
+          "gross": 450,
           "movie": "Ramayana (Malayalam)",
           "screen": null,
           "showid": "20742",
-          "tickets_sold": 2,
+          "tickets_sold": 3,
           "time": "11:00 AM",
           "venue": "Puthet Cinemas"
         }
       ],
+      "shows": 5,
+      "tickets_sold": 236
+    },
+    "Ramayana 3D": {
+      "gross": 3300,
+      "occupancy": null,
+      "seats_type": {
+        "with_gross": {
+          "breakdown": [
+            {
+              "gross": 3300,
+              "movie": "Ramayana 3D",
+              "screen": "SCREEN 1",
+              "showid": "11392",
+              "tickets_sold": 22,
+              "time": "06:00 PM",
+              "venue": "Harihar"
+            }
+          ],
+          "gross": 3300,
+          "shows": 1,
+          "tickets_sold": 22
+        },
+        "without_gross": {
+          "breakdown": [],
+          "shows": 0,
+          "tickets_sold": 0
+        }
+      },
+      "show_breakdown": [
+        {
+          "gross": 3300,
+          "movie": "Ramayana 3D",
+          "screen": "SCREEN 1",
+          "showid": "11392",
+          "tickets_sold": 22,
+          "time": "06:00 PM",
+          "venue": "Harihar"
+        }
+      ],
+      "shows": 1,
+      "tickets_sold": 22
+    },
+    "Ramayana: Part 1": {
+      "gross": 13800,
+      "occupancy": null,
+      "seats_type": {
+        "with_gross": {
+          "breakdown": [
+            {
+              "gross": 4200,
+              "movie": "Ramayana: Part 1",
+              "screen": "SCREEN 1",
+              "showid": "9995",
+              "tickets_sold": 28,
+              "time": "02:00 PM",
+              "venue": "Jose"
+            },
+            {
+              "gross": 4350,
+              "movie": "Ramayana: Part 1",
+              "screen": "SCREEN 1",
+              "showid": "9991",
+              "tickets_sold": 29,
+              "time": "05:30 PM",
+              "venue": "Jose"
+            },
+            {
+              "gross": 5250,
+              "movie": "Ramayana: Part 1",
+              "screen": "SCREEN 1",
+              "showid": "9992",
+              "tickets_sold": 35,
+              "time": "09:00 PM",
+              "venue": "Jose"
+            }
+          ],
+          "gross": 13800,
+          "shows": 3,
+          "tickets_sold": 92
+        },
+        "without_gross": {
+          "breakdown": [],
+          "shows": 0,
+          "tickets_sold": 0
+        }
+      },
+      "show_breakdown": [
+        {
+          "gross": 5250,
+          "movie": "Ramayana: Part 1",
+          "screen": "SCREEN 1",
+          "showid": "9992",
+          "tickets_sold": 35,
+          "time": "09:00 PM",
+          "venue": "Jose"
+        },
+        {
+          "gross": 4350,
+          "movie": "Ramayana: Part 1",
+          "screen": "SCREEN 1",
+          "showid": "9991",
+          "tickets_sold": 29,
+          "time": "05:30 PM",
+          "venue": "Jose"
+        },
+        {
+          "gross": 4200,
+          "movie": "Ramayana: Part 1",
+          "screen": "SCREEN 1",
+          "showid": "9995",
+          "tickets_sold": 28,
+          "time": "02:00 PM",
+          "venue": "Jose"
+        }
+      ],
       "shows": 3,
-      "tickets_sold": 48
+      "tickets_sold": 92
     }
   },
   "verification": {
     "merged_movies": [
       {
         "aliases": [
-          "Cosmic Samson (Malayalam)"
+          "AOT (Malayalam)"
         ],
-        "canonical": "Cosmic Samson (Malayalam)"
+        "canonical": "AOT (Malayalam)"
       },
       {
         "aliases": [
@@ -1499,6 +2534,76 @@
           "Ramayana 3D (Malayalam)"
         ],
         "canonical": "Ramayana (Malayalam)"
+      },
+      {
+        "aliases": [
+          "O.M Operation Mole",
+          "O.M \u2013 OPERATION MOLE",
+          "O.M: Operation Mole"
+        ],
+        "canonical": "O.M Operation Mole"
+      },
+      {
+        "aliases": [
+          "Namit Malhotra's Ramayana",
+          "Namit Malhotras Ramayana"
+        ],
+        "canonical": "Namit Malhotras Ramayana"
+      },
+      {
+        "aliases": [
+          "AOT- Aakasamlo Oka Tara",
+          "Aakasamlo Oka Tara"
+        ],
+        "canonical": "Aakasamlo Oka Tara"
+      },
+      {
+        "aliases": [
+          "Ramayana 3D"
+        ],
+        "canonical": "Ramayana 3D"
+      },
+      {
+        "aliases": [
+          "Hail Mary"
+        ],
+        "canonical": "Hail Mary"
+      },
+      {
+        "aliases": [
+          "Cosmic Samson (Malayalam)"
+        ],
+        "canonical": "Cosmic Samson (Malayalam)"
+      },
+      {
+        "aliases": [
+          "Cosmic Samson"
+        ],
+        "canonical": "Cosmic Samson"
+      },
+      {
+        "aliases": [
+          "OM:Chapter 1"
+        ],
+        "canonical": "OM:Chapter 1"
+      },
+      {
+        "aliases": [
+          "Prempaatta"
+        ],
+        "canonical": "Prempaatta"
+      },
+      {
+        "aliases": [
+          "Ramayana"
+        ],
+        "canonical": "Ramayana"
+      },
+      {
+        "aliases": [
+          "Ramayana: Part 1"
+        ],
+        "canonical": "Ramayana: Part 1"
       },
       {
         "aliases": [
@@ -1511,75 +2616,6 @@
           "Godzilla Minus Zero"
         ],
         "canonical": "Godzilla Minus Zero"
-      },
-      {
-        "aliases": [
-          "Cosmic Samson"
-        ],
-        "canonical": "Cosmic Samson"
-      },
-      {
-        "aliases": [
-          "Ramayana"
-        ],
-        "canonical": "Ramayana"
-      },
-      {
-        "aliases": [
-          "Ramayana 3D"
-        ],
-        "canonical": "Ramayana 3D"
-      },
-      {
-        "aliases": [
-          "AOT- Aakasamlo Oka Tara",
-          "Aakasamlo Oka Tara"
-        ],
-        "canonical": "Aakasamlo Oka Tara"
-      },
-      {
-        "aliases": [
-          "AOT (Malayalam)"
-        ],
-        "canonical": "AOT (Malayalam)"
-      },
-      {
-        "aliases": [
-          "Prempaatta"
-        ],
-        "canonical": "Prempaatta"
-      },
-      {
-        "aliases": [
-          "O.M Operation Mole",
-          "O.M \u2013 OPERATION MOLE",
-          "O.M: Operation Mole"
-        ],
-        "canonical": "O.M Operation Mole"
-      },
-      {
-        "aliases": [
-          "Namit Malhotras Ramayana"
-        ],
-        "canonical": "Namit Malhotras Ramayana"
-      },
-      {
-        "aliases": [
-          "Ramayana: Part 1"
-        ],
-        "canonical": "Ramayana: Part 1"
-      },
-      {
-        "aliases": [
-          "Hail Mary"
-        ],
-        "canonical": "Hail Mary"
-      },
-      {
-        "aliases": [
-          "OM:Chapter 1"
-        ],
-        "canonical": "OM:Chapter 1"
       }
     ]
   }
