@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "last_updated": "2026-11-30T02:20:45.683822+05:30",
+  "last_updated": "2026-11-30T08:01:02.196207+05:30",
   "movies": {
     "AOT": {
       "gross": 0,
@@ -470,7 +470,7 @@
       "tickets_sold": 2
     },
     "Namit Malhotras Ramayana": {
-      "gross": 300,
+      "gross": 600,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
@@ -483,11 +483,20 @@
               "tickets_sold": 2,
               "time": "02:30 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 300,
+              "movie": "Namit Malhotras Ramayana",
+              "screen": "Aiswarya",
+              "showid": "10517",
+              "tickets_sold": 2,
+              "time": "06:00 PM",
+              "venue": "Aiswarya Cinemas"
             }
           ],
-          "gross": 300,
-          "shows": 1,
-          "tickets_sold": 2
+          "gross": 600,
+          "shows": 2,
+          "tickets_sold": 4
         },
         "without_gross": {
           "breakdown": [
@@ -504,22 +513,13 @@
               "gross": 0,
               "movie": "Namit Malhotras Ramayana",
               "screen": "Aiswarya",
-              "showid": "10517",
-              "tickets_sold": 0,
-              "time": "06:00 PM",
-              "venue": "Aiswarya Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "Namit Malhotras Ramayana",
-              "screen": "Aiswarya",
               "showid": "10518",
               "tickets_sold": 0,
               "time": "09:45 PM",
               "venue": "Aiswarya Cinemas"
             }
           ],
-          "shows": 3,
+          "shows": 2,
           "tickets_sold": 0
         }
       },
@@ -531,6 +531,15 @@
           "showid": "10516",
           "tickets_sold": 2,
           "time": "02:30 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 300,
+          "movie": "Namit Malhotras Ramayana",
+          "screen": "Aiswarya",
+          "showid": "10517",
+          "tickets_sold": 2,
+          "time": "06:00 PM",
           "venue": "Aiswarya Cinemas"
         },
         {
@@ -546,15 +555,6 @@
           "gross": 0,
           "movie": "Namit Malhotras Ramayana",
           "screen": "Aiswarya",
-          "showid": "10517",
-          "tickets_sold": 0,
-          "time": "06:00 PM",
-          "venue": "Aiswarya Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "Namit Malhotras Ramayana",
-          "screen": "Aiswarya",
           "showid": "10518",
           "tickets_sold": 0,
           "time": "09:45 PM",
@@ -562,7 +562,7 @@
         }
       ],
       "shows": 4,
-      "tickets_sold": 2
+      "tickets_sold": 4
     },
     "O.M Operation Mole": {
       "gross": 0,
@@ -883,20 +883,11 @@
       "tickets_sold": 0
     },
     "Ramayana": {
-      "gross": 1200,
+      "gross": 2250,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
           "breakdown": [
-            {
-              "gross": 300,
-              "movie": "Ramayana",
-              "screen": "SCREEN 3",
-              "showid": "5550",
-              "tickets_sold": 2,
-              "time": "05:45 PM",
-              "venue": "Fairyland Cinemas"
-            },
             {
               "gross": 900,
               "movie": "Ramayana",
@@ -905,11 +896,20 @@
               "tickets_sold": 6,
               "time": "09:30 PM",
               "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 1350,
+              "movie": "Ramayana",
+              "screen": "SCREEN 3",
+              "showid": "5550",
+              "tickets_sold": 9,
+              "time": "05:45 PM",
+              "venue": "Fairyland Cinemas"
             }
           ],
-          "gross": 1200,
+          "gross": 2250,
           "shows": 2,
-          "tickets_sold": 8
+          "tickets_sold": 15
         },
         "without_gross": {
           "breakdown": [
@@ -938,21 +938,21 @@
       },
       "show_breakdown": [
         {
+          "gross": 1350,
+          "movie": "Ramayana",
+          "screen": "SCREEN 3",
+          "showid": "5550",
+          "tickets_sold": 9,
+          "time": "05:45 PM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
           "gross": 900,
           "movie": "Ramayana",
           "screen": "SCREEN 3",
           "showid": "5551",
           "tickets_sold": 6,
           "time": "09:30 PM",
-          "venue": "Fairyland Cinemas"
-        },
-        {
-          "gross": 300,
-          "movie": "Ramayana",
-          "screen": "SCREEN 3",
-          "showid": "5550",
-          "tickets_sold": 2,
-          "time": "05:45 PM",
           "venue": "Fairyland Cinemas"
         },
         {
@@ -975,24 +975,16 @@
         }
       ],
       "shows": 4,
-      "tickets_sold": 8
+      "tickets_sold": 15
     }
   },
   "verification": {
     "merged_movies": [
       {
         "aliases": [
-          "AOT (Malayalam)"
+          "Cosmic Samson (Malayalam)"
         ],
-        "canonical": "AOT (Malayalam)"
-      },
-      {
-        "aliases": [
-          "Ramayana ( Malayalam )",
-          "Ramayana (Malayalam)",
-          "Ramayana 3D (Malayalam)"
-        ],
-        "canonical": "Ramayana (Malayalam)"
+        "canonical": "Cosmic Samson (Malayalam)"
       },
       {
         "aliases": [
@@ -1004,10 +996,45 @@
       },
       {
         "aliases": [
-          "Namit Malhotra's Ramayana",
-          "Namit Malhotras Ramayana"
+          "Hail Mary"
         ],
-        "canonical": "Namit Malhotras Ramayana"
+        "canonical": "Hail Mary"
+      },
+      {
+        "aliases": [
+          "Godzilla Minus Zero"
+        ],
+        "canonical": "Godzilla Minus Zero"
+      },
+      {
+        "aliases": [
+          "Ramayana 3D"
+        ],
+        "canonical": "Ramayana 3D"
+      },
+      {
+        "aliases": [
+          "Cosmic Samson"
+        ],
+        "canonical": "Cosmic Samson"
+      },
+      {
+        "aliases": [
+          "Ramayana: Part 1"
+        ],
+        "canonical": "Ramayana: Part 1"
+      },
+      {
+        "aliases": [
+          "Ramayana"
+        ],
+        "canonical": "Ramayana"
+      },
+      {
+        "aliases": [
+          "OM:Chapter 1"
+        ],
+        "canonical": "OM:Chapter 1"
       },
       {
         "aliases": [
@@ -1018,33 +1045,9 @@
       },
       {
         "aliases": [
-          "Ramayana 3D"
+          "AOT (Malayalam)"
         ],
-        "canonical": "Ramayana 3D"
-      },
-      {
-        "aliases": [
-          "Hail Mary"
-        ],
-        "canonical": "Hail Mary"
-      },
-      {
-        "aliases": [
-          "Cosmic Samson (Malayalam)"
-        ],
-        "canonical": "Cosmic Samson (Malayalam)"
-      },
-      {
-        "aliases": [
-          "Cosmic Samson"
-        ],
-        "canonical": "Cosmic Samson"
-      },
-      {
-        "aliases": [
-          "OM:Chapter 1"
-        ],
-        "canonical": "OM:Chapter 1"
+        "canonical": "AOT (Malayalam)"
       },
       {
         "aliases": [
@@ -1054,15 +1057,11 @@
       },
       {
         "aliases": [
-          "Ramayana"
+          "Ramayana ( Malayalam )",
+          "Ramayana (Malayalam)",
+          "Ramayana 3D (Malayalam)"
         ],
-        "canonical": "Ramayana"
-      },
-      {
-        "aliases": [
-          "Ramayana: Part 1"
-        ],
-        "canonical": "Ramayana: Part 1"
+        "canonical": "Ramayana (Malayalam)"
       },
       {
         "aliases": [
@@ -1072,9 +1071,10 @@
       },
       {
         "aliases": [
-          "Godzilla Minus Zero"
+          "Namit Malhotra's Ramayana",
+          "Namit Malhotras Ramayana"
         ],
-        "canonical": "Godzilla Minus Zero"
+        "canonical": "Namit Malhotras Ramayana"
       }
     ]
   }
