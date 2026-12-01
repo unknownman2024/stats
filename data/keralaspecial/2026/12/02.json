@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "last_updated": "2026-11-30T17:42:47.637922+05:30",
+  "last_updated": "2026-12-01T08:33:10.434981+05:30",
   "movies": {
     "AOT": {
       "gross": 750,
@@ -322,7 +322,7 @@
       "tickets_sold": 0
     },
     "Hail Mary": {
-      "gross": 600,
+      "gross": 1200,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
@@ -335,11 +335,29 @@
               "tickets_sold": 4,
               "time": "07:15 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 300,
+              "movie": "Hail Mary",
+              "screen": "Dolby Atmos",
+              "showid": "6240",
+              "tickets_sold": 2,
+              "time": "06:30 PM",
+              "venue": "Girija Theatre"
+            },
+            {
+              "gross": 300,
+              "movie": "Hail Mary",
+              "screen": "Dolby Atmos",
+              "showid": "6241",
+              "tickets_sold": 2,
+              "time": "09:30 PM",
+              "venue": "Girija Theatre"
             }
           ],
-          "gross": 600,
-          "shows": 1,
-          "tickets_sold": 4
+          "gross": 1200,
+          "shows": 3,
+          "tickets_sold": 8
         },
         "without_gross": {
           "breakdown": [
@@ -382,23 +400,14 @@
             {
               "gross": 0,
               "movie": "Hail Mary",
-              "screen": "Dolby Atmos",
-              "showid": "6240",
+              "screen": "Screen-3",
+              "showid": "10682",
               "tickets_sold": 0,
-              "time": "06:30 PM",
-              "venue": "Girija Theatre"
-            },
-            {
-              "gross": 0,
-              "movie": "Hail Mary",
-              "screen": "Dolby Atmos",
-              "showid": "6241",
-              "tickets_sold": 0,
-              "time": "09:30 PM",
-              "venue": "Girija Theatre"
+              "time": "10:15 PM",
+              "venue": "Aiswarya Cinemas"
             }
           ],
-          "shows": 6,
+          "shows": 5,
           "tickets_sold": 0
         }
       },
@@ -411,6 +420,24 @@
           "tickets_sold": 4,
           "time": "07:15 PM",
           "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 300,
+          "movie": "Hail Mary",
+          "screen": "Dolby Atmos",
+          "showid": "6240",
+          "tickets_sold": 2,
+          "time": "06:30 PM",
+          "venue": "Girija Theatre"
+        },
+        {
+          "gross": 300,
+          "movie": "Hail Mary",
+          "screen": "Dolby Atmos",
+          "showid": "6241",
+          "tickets_sold": 2,
+          "time": "09:30 PM",
+          "venue": "Girija Theatre"
         },
         {
           "gross": 0,
@@ -451,24 +478,15 @@
         {
           "gross": 0,
           "movie": "Hail Mary",
-          "screen": "Dolby Atmos",
-          "showid": "6240",
+          "screen": "Screen-3",
+          "showid": "10682",
           "tickets_sold": 0,
-          "time": "06:30 PM",
-          "venue": "Girija Theatre"
-        },
-        {
-          "gross": 0,
-          "movie": "Hail Mary",
-          "screen": "Dolby Atmos",
-          "showid": "6241",
-          "tickets_sold": 0,
-          "time": "09:30 PM",
-          "venue": "Girija Theatre"
+          "time": "10:15 PM",
+          "venue": "Aiswarya Cinemas"
         }
       ],
-      "shows": 7,
-      "tickets_sold": 4
+      "shows": 8,
+      "tickets_sold": 8
     },
     "Namit Malhotras Ramayana": {
       "gross": 300,
@@ -976,61 +994,55 @@
       ],
       "shows": 4,
       "tickets_sold": 0
+    },
+    "Ramayana (Malayalam)": {
+      "gross": 1350,
+      "occupancy": null,
+      "seats_type": {
+        "with_gross": {
+          "breakdown": [
+            {
+              "gross": 1350,
+              "movie": "Ramayana 3D (Malayalam)",
+              "screen": "Cinema-1",
+              "showid": "23702",
+              "tickets_sold": 9,
+              "time": "07:00 PM",
+              "venue": "Davis Theatre"
+            }
+          ],
+          "gross": 1350,
+          "shows": 1,
+          "tickets_sold": 9
+        },
+        "without_gross": {
+          "breakdown": [],
+          "shows": 0,
+          "tickets_sold": 0
+        }
+      },
+      "show_breakdown": [
+        {
+          "gross": 1350,
+          "movie": "Ramayana 3D (Malayalam)",
+          "screen": "Cinema-1",
+          "showid": "23702",
+          "tickets_sold": 9,
+          "time": "07:00 PM",
+          "venue": "Davis Theatre"
+        }
+      ],
+      "shows": 1,
+      "tickets_sold": 9
     }
   },
   "verification": {
     "merged_movies": [
       {
         "aliases": [
-          "Ramayana 3D"
+          "Ramayana: Part 1"
         ],
-        "canonical": "Ramayana 3D"
-      },
-      {
-        "aliases": [
-          "O.M Operation Mole",
-          "O.M \u2013 OPERATION MOLE",
-          "O.M: Operation Mole"
-        ],
-        "canonical": "O.M Operation Mole"
-      },
-      {
-        "aliases": [
-          "Godzilla Minus Zero"
-        ],
-        "canonical": "Godzilla Minus Zero"
-      },
-      {
-        "aliases": [
-          "Prempaatta"
-        ],
-        "canonical": "Prempaatta"
-      },
-      {
-        "aliases": [
-          "Ramayana ( Malayalam )",
-          "Ramayana (Malayalam)",
-          "Ramayana 3D (Malayalam)"
-        ],
-        "canonical": "Ramayana (Malayalam)"
-      },
-      {
-        "aliases": [
-          "Hail Mary"
-        ],
-        "canonical": "Hail Mary"
-      },
-      {
-        "aliases": [
-          "AOT"
-        ],
-        "canonical": "AOT"
-      },
-      {
-        "aliases": [
-          "Ramayana"
-        ],
-        "canonical": "Ramayana"
+        "canonical": "Ramayana: Part 1"
       },
       {
         "aliases": [
@@ -1047,21 +1059,49 @@
       },
       {
         "aliases": [
-          "Ramayana: Part 1"
+          "Hail Mary"
         ],
-        "canonical": "Ramayana: Part 1"
+        "canonical": "Hail Mary"
       },
       {
         "aliases": [
-          "Cosmic Samson (Malayalam)"
+          "O.M Operation Mole",
+          "O.M \u2013 OPERATION MOLE",
+          "O.M: Operation Mole"
         ],
-        "canonical": "Cosmic Samson (Malayalam)"
+        "canonical": "O.M Operation Mole"
       },
       {
         "aliases": [
-          "OM:Chapter 1"
+          "Prempaatta"
         ],
-        "canonical": "OM:Chapter 1"
+        "canonical": "Prempaatta"
+      },
+      {
+        "aliases": [
+          "Ramayana 3D"
+        ],
+        "canonical": "Ramayana 3D"
+      },
+      {
+        "aliases": [
+          "AOT (Malayalam)"
+        ],
+        "canonical": "AOT (Malayalam)"
+      },
+      {
+        "aliases": [
+          "AOT"
+        ],
+        "canonical": "AOT"
+      },
+      {
+        "aliases": [
+          "Ramayana ( Malayalam )",
+          "Ramayana (Malayalam)",
+          "Ramayana 3D (Malayalam)"
+        ],
+        "canonical": "Ramayana (Malayalam)"
       },
       {
         "aliases": [
@@ -1072,9 +1112,27 @@
       },
       {
         "aliases": [
-          "AOT (Malayalam)"
+          "OM:Chapter 1"
         ],
-        "canonical": "AOT (Malayalam)"
+        "canonical": "OM:Chapter 1"
+      },
+      {
+        "aliases": [
+          "Ramayana"
+        ],
+        "canonical": "Ramayana"
+      },
+      {
+        "aliases": [
+          "Cosmic Samson (Malayalam)"
+        ],
+        "canonical": "Cosmic Samson (Malayalam)"
+      },
+      {
+        "aliases": [
+          "Godzilla Minus Zero"
+        ],
+        "canonical": "Godzilla Minus Zero"
       }
     ]
   }
