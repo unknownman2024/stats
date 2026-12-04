@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "last_updated": "2026-12-04T00:32:32.370457+05:30",
+  "last_updated": "2026-12-04T15:29:27.252666+05:30",
   "movies": {
     "AOT": {
       "gross": 0,
@@ -208,12 +208,21 @@
       "shows": 7,
       "tickets_sold": 0
     },
-    "Mayan:Chapter 1": {
-      "gross": 1500,
+    "MAYAN Chapter 1": {
+      "gross": 1800,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
           "breakdown": [
+            {
+              "gross": 300,
+              "movie": "Mayan:Chapter 1",
+              "screen": "SCREEN 1",
+              "showid": "5663",
+              "tickets_sold": 2,
+              "time": "02:30 PM",
+              "venue": "Fairyland Cinemas"
+            },
             {
               "gross": 150,
               "movie": "MAYAN Chapter 1",
@@ -230,6 +239,164 @@
               "showid": "10764",
               "tickets_sold": 9,
               "time": "05:45 PM",
+              "venue": "Aiswarya Cinemas"
+            }
+          ],
+          "gross": 1800,
+          "shows": 3,
+          "tickets_sold": 12
+        },
+        "without_gross": {
+          "breakdown": [
+            {
+              "gross": 0,
+              "movie": "Mayan:Chapter 1",
+              "screen": "SCREEN 1",
+              "showid": "5662",
+              "tickets_sold": 0,
+              "time": "11:15 AM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Mayan:Chapter 1",
+              "screen": "SCREEN 1",
+              "showid": "5664",
+              "tickets_sold": 0,
+              "time": "06:15 PM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Mayan:Chapter 1",
+              "screen": "SCREEN 1",
+              "showid": "5698",
+              "tickets_sold": 0,
+              "time": "09:45 PM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "MAYAN Chapter 1",
+              "screen": "Athulya",
+              "showid": "10762",
+              "tickets_sold": 0,
+              "time": "11:00 AM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "MAYAN Chapter 1",
+              "screen": "Aiswarya",
+              "showid": "10761",
+              "tickets_sold": 0,
+              "time": "09:05 PM",
+              "venue": "Aiswarya Cinemas"
+            }
+          ],
+          "shows": 5,
+          "tickets_sold": 0
+        }
+      },
+      "show_breakdown": [
+        {
+          "gross": 1350,
+          "movie": "MAYAN Chapter 1",
+          "screen": "Athulya",
+          "showid": "10764",
+          "tickets_sold": 9,
+          "time": "05:45 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 300,
+          "movie": "Mayan:Chapter 1",
+          "screen": "SCREEN 1",
+          "showid": "5663",
+          "tickets_sold": 2,
+          "time": "02:30 PM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 150,
+          "movie": "MAYAN Chapter 1",
+          "screen": "Aiswarya",
+          "showid": "10759",
+          "tickets_sold": 1,
+          "time": "02:30 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Mayan:Chapter 1",
+          "screen": "SCREEN 1",
+          "showid": "5662",
+          "tickets_sold": 0,
+          "time": "11:15 AM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Mayan:Chapter 1",
+          "screen": "SCREEN 1",
+          "showid": "5664",
+          "tickets_sold": 0,
+          "time": "06:15 PM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Mayan:Chapter 1",
+          "screen": "SCREEN 1",
+          "showid": "5698",
+          "tickets_sold": 0,
+          "time": "09:45 PM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "MAYAN Chapter 1",
+          "screen": "Athulya",
+          "showid": "10762",
+          "tickets_sold": 0,
+          "time": "11:00 AM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "MAYAN Chapter 1",
+          "screen": "Aiswarya",
+          "showid": "10761",
+          "tickets_sold": 0,
+          "time": "09:05 PM",
+          "venue": "Aiswarya Cinemas"
+        }
+      ],
+      "shows": 8,
+      "tickets_sold": 12
+    },
+    "Mayan:Chapter 1": {
+      "gross": 1500,
+      "occupancy": null,
+      "seats_type": {
+        "with_gross": {
+          "breakdown": [
+            {
+              "gross": 1350,
+              "movie": "MAYAN Chapter 1",
+              "screen": "Athulya",
+              "showid": "10764",
+              "tickets_sold": 9,
+              "time": "05:45 PM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 150,
+              "movie": "MAYAN Chapter 1",
+              "screen": "Aiswarya",
+              "showid": "10759",
+              "tickets_sold": 1,
+              "time": "02:30 PM",
               "venue": "Aiswarya Cinemas"
             }
           ],
@@ -644,56 +811,25 @@
     "merged_movies": [
       {
         "aliases": [
-          "Cosmic Samson"
+          "MAYAN Chapter 1",
+          "Maayan \u2013 Chapter 1",
+          "Mayan - Chapter 1",
+          "Mayan:Chapter 1"
         ],
-        "canonical": "Cosmic Samson"
+        "canonical": "MAYAN Chapter 1"
       },
       {
         "aliases": [
-          "Hail Mary"
+          "TRAIN",
+          "Train"
         ],
-        "canonical": "Hail Mary"
-      },
-      {
-        "aliases": [
-          "AOT"
-        ],
-        "canonical": "AOT"
-      },
-      {
-        "aliases": [
-          "Ramayana 3D"
-        ],
-        "canonical": "Ramayana 3D"
+        "canonical": "Train"
       },
       {
         "aliases": [
           "Mayan Beyond The Shadows "
         ],
         "canonical": "Mayan Beyond The Shadows "
-      },
-      {
-        "aliases": [
-          "Many Many Happy Returns",
-          "Many Many Happy Returns "
-        ],
-        "canonical": "Many Many Happy Returns"
-      },
-      {
-        "aliases": [
-          "AOT- Aakasamlo Oka Tara",
-          "Aakasamlo Oka Tara"
-        ],
-        "canonical": "Aakasamlo Oka Tara"
-      },
-      {
-        "aliases": [
-          "MAYAN Chapter 1",
-          "Maayan \u2013 Chapter 1",
-          "Mayan - Chapter 1",
-          "Mayan:Chapter 1"
-        ],
-        "canonical": "Mayan:Chapter 1"
       },
       {
         "aliases": [
@@ -705,35 +841,23 @@
       },
       {
         "aliases": [
-          "O.M Operation Mole",
-          "O.M: Operation Mole"
+          "AOT- Aakasamlo Oka Tara",
+          "Aakasamlo Oka Tara"
         ],
-        "canonical": "O.M Operation Mole"
+        "canonical": "Aakasamlo Oka Tara"
       },
       {
         "aliases": [
-          "Namit Malhotras Ramayana"
+          "Many Many Happy Returns",
+          "Many Many Happy Returns "
         ],
-        "canonical": "Namit Malhotras Ramayana"
+        "canonical": "Many Many Happy Returns"
       },
       {
         "aliases": [
-          "Mayan"
+          "Cosmic Samson"
         ],
-        "canonical": "Mayan"
-      },
-      {
-        "aliases": [
-          "Ramayana"
-        ],
-        "canonical": "Ramayana"
-      },
-      {
-        "aliases": [
-          "TRAIN",
-          "Train"
-        ],
-        "canonical": "Train"
+        "canonical": "Cosmic Samson"
       },
       {
         "aliases": [
@@ -743,9 +867,51 @@
       },
       {
         "aliases": [
+          "AOT"
+        ],
+        "canonical": "AOT"
+      },
+      {
+        "aliases": [
           "Hello Kadhal"
         ],
         "canonical": "Hello Kadhal"
+      },
+      {
+        "aliases": [
+          "Mayan"
+        ],
+        "canonical": "Mayan"
+      },
+      {
+        "aliases": [
+          "O.M Operation Mole"
+        ],
+        "canonical": "O.M Operation Mole"
+      },
+      {
+        "aliases": [
+          "Hail Mary"
+        ],
+        "canonical": "Hail Mary"
+      },
+      {
+        "aliases": [
+          "Ramayana 3D"
+        ],
+        "canonical": "Ramayana 3D"
+      },
+      {
+        "aliases": [
+          "Namit Malhotras Ramayana"
+        ],
+        "canonical": "Namit Malhotras Ramayana"
+      },
+      {
+        "aliases": [
+          "Ramayana"
+        ],
+        "canonical": "Ramayana"
       }
     ]
   }

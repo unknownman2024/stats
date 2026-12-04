@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "last_updated": "2026-12-04T00:32:32.371604+05:30",
+  "last_updated": "2026-12-04T15:29:27.253614+05:30",
   "movies": {
     "AOT": {
       "gross": 0,
@@ -206,6 +206,100 @@
         }
       ],
       "shows": 7,
+      "tickets_sold": 0
+    },
+    "MAYAN Chapter 1": {
+      "gross": 0,
+      "occupancy": null,
+      "seats_type": {
+        "with_gross": {
+          "breakdown": [],
+          "gross": 0,
+          "shows": 0,
+          "tickets_sold": 0
+        },
+        "without_gross": {
+          "breakdown": [
+            {
+              "gross": 0,
+              "movie": "Mayan:Chapter 1",
+              "screen": "SCREEN 1",
+              "showid": "5666",
+              "tickets_sold": 0,
+              "time": "11:15 AM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Mayan:Chapter 1",
+              "screen": "SCREEN 1",
+              "showid": "5667",
+              "tickets_sold": 0,
+              "time": "02:30 PM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Mayan:Chapter 1",
+              "screen": "SCREEN 1",
+              "showid": "5668",
+              "tickets_sold": 0,
+              "time": "06:15 PM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Mayan:Chapter 1",
+              "screen": "SCREEN 1",
+              "showid": "5699",
+              "tickets_sold": 0,
+              "time": "09:45 PM",
+              "venue": "Fairyland Cinemas"
+            }
+          ],
+          "shows": 4,
+          "tickets_sold": 0
+        }
+      },
+      "show_breakdown": [
+        {
+          "gross": 0,
+          "movie": "Mayan:Chapter 1",
+          "screen": "SCREEN 1",
+          "showid": "5666",
+          "tickets_sold": 0,
+          "time": "11:15 AM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Mayan:Chapter 1",
+          "screen": "SCREEN 1",
+          "showid": "5667",
+          "tickets_sold": 0,
+          "time": "02:30 PM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Mayan:Chapter 1",
+          "screen": "SCREEN 1",
+          "showid": "5668",
+          "tickets_sold": 0,
+          "time": "06:15 PM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Mayan:Chapter 1",
+          "screen": "SCREEN 1",
+          "showid": "5699",
+          "tickets_sold": 0,
+          "time": "09:45 PM",
+          "venue": "Fairyland Cinemas"
+        }
+      ],
+      "shows": 4,
       "tickets_sold": 0
     },
     "Mayan:Chapter 1": {
@@ -477,56 +571,25 @@
     "merged_movies": [
       {
         "aliases": [
-          "Cosmic Samson"
+          "MAYAN Chapter 1",
+          "Maayan \u2013 Chapter 1",
+          "Mayan - Chapter 1",
+          "Mayan:Chapter 1"
         ],
-        "canonical": "Cosmic Samson"
+        "canonical": "MAYAN Chapter 1"
       },
       {
         "aliases": [
-          "Hail Mary"
+          "TRAIN",
+          "Train"
         ],
-        "canonical": "Hail Mary"
-      },
-      {
-        "aliases": [
-          "AOT"
-        ],
-        "canonical": "AOT"
-      },
-      {
-        "aliases": [
-          "Ramayana 3D"
-        ],
-        "canonical": "Ramayana 3D"
+        "canonical": "Train"
       },
       {
         "aliases": [
           "Mayan Beyond The Shadows "
         ],
         "canonical": "Mayan Beyond The Shadows "
-      },
-      {
-        "aliases": [
-          "Many Many Happy Returns",
-          "Many Many Happy Returns "
-        ],
-        "canonical": "Many Many Happy Returns"
-      },
-      {
-        "aliases": [
-          "AOT- Aakasamlo Oka Tara",
-          "Aakasamlo Oka Tara"
-        ],
-        "canonical": "Aakasamlo Oka Tara"
-      },
-      {
-        "aliases": [
-          "MAYAN Chapter 1",
-          "Maayan \u2013 Chapter 1",
-          "Mayan - Chapter 1",
-          "Mayan:Chapter 1"
-        ],
-        "canonical": "Mayan:Chapter 1"
       },
       {
         "aliases": [
@@ -538,35 +601,23 @@
       },
       {
         "aliases": [
-          "O.M Operation Mole",
-          "O.M: Operation Mole"
+          "AOT- Aakasamlo Oka Tara",
+          "Aakasamlo Oka Tara"
         ],
-        "canonical": "O.M Operation Mole"
+        "canonical": "Aakasamlo Oka Tara"
       },
       {
         "aliases": [
-          "Namit Malhotras Ramayana"
+          "Many Many Happy Returns",
+          "Many Many Happy Returns "
         ],
-        "canonical": "Namit Malhotras Ramayana"
+        "canonical": "Many Many Happy Returns"
       },
       {
         "aliases": [
-          "Mayan"
+          "Cosmic Samson"
         ],
-        "canonical": "Mayan"
-      },
-      {
-        "aliases": [
-          "Ramayana"
-        ],
-        "canonical": "Ramayana"
-      },
-      {
-        "aliases": [
-          "TRAIN",
-          "Train"
-        ],
-        "canonical": "Train"
+        "canonical": "Cosmic Samson"
       },
       {
         "aliases": [
@@ -576,9 +627,51 @@
       },
       {
         "aliases": [
+          "AOT"
+        ],
+        "canonical": "AOT"
+      },
+      {
+        "aliases": [
           "Hello Kadhal"
         ],
         "canonical": "Hello Kadhal"
+      },
+      {
+        "aliases": [
+          "Mayan"
+        ],
+        "canonical": "Mayan"
+      },
+      {
+        "aliases": [
+          "O.M Operation Mole"
+        ],
+        "canonical": "O.M Operation Mole"
+      },
+      {
+        "aliases": [
+          "Hail Mary"
+        ],
+        "canonical": "Hail Mary"
+      },
+      {
+        "aliases": [
+          "Ramayana 3D"
+        ],
+        "canonical": "Ramayana 3D"
+      },
+      {
+        "aliases": [
+          "Namit Malhotras Ramayana"
+        ],
+        "canonical": "Namit Malhotras Ramayana"
+      },
+      {
+        "aliases": [
+          "Ramayana"
+        ],
+        "canonical": "Ramayana"
       }
     ]
   }
