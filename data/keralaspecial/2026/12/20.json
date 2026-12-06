@@ -1,28 +1,38 @@
 {
   "date": "2026-12-20",
-  "last_updated": "2026-12-06T06:18:28.454301+05:30",
+  "last_updated": "2026-12-06T14:07:13.309046+05:30",
   "movies": {
     "Avengers: Doomsday": {
-      "gross": 0,
+      "gross": 300,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
-          "breakdown": [],
-          "gross": 0,
-          "shows": 0,
-          "tickets_sold": 0
-        },
-        "without_gross": {
           "breakdown": [
             {
-              "gross": 0,
+              "gross": 150,
               "movie": "Avengers: Doomsday",
               "screen": "Aiswarya",
               "showid": "10810",
-              "tickets_sold": 0,
+              "tickets_sold": 1,
               "time": "11:00 AM",
               "venue": "Aiswarya Cinemas"
             },
+            {
+              "gross": 150,
+              "movie": "Avengers: Doomsday",
+              "screen": "Aiswarya",
+              "showid": "10812",
+              "tickets_sold": 1,
+              "time": "05:30 PM",
+              "venue": "Aiswarya Cinemas"
+            }
+          ],
+          "gross": 300,
+          "shows": 2,
+          "tickets_sold": 2
+        },
+        "without_gross": {
+          "breakdown": [
             {
               "gross": 0,
               "movie": "Avengers: Doomsday",
@@ -36,33 +46,33 @@
               "gross": 0,
               "movie": "Avengers: Doomsday",
               "screen": "Aiswarya",
-              "showid": "10812",
-              "tickets_sold": 0,
-              "time": "05:30 PM",
-              "venue": "Aiswarya Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "Avengers: Doomsday",
-              "screen": "Aiswarya",
               "showid": "10813",
               "tickets_sold": 0,
               "time": "08:30 PM",
               "venue": "Aiswarya Cinemas"
             }
           ],
-          "shows": 4,
+          "shows": 2,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
         {
-          "gross": 0,
+          "gross": 150,
           "movie": "Avengers: Doomsday",
           "screen": "Aiswarya",
           "showid": "10810",
-          "tickets_sold": 0,
+          "tickets_sold": 1,
           "time": "11:00 AM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 150,
+          "movie": "Avengers: Doomsday",
+          "screen": "Aiswarya",
+          "showid": "10812",
+          "tickets_sold": 1,
+          "time": "05:30 PM",
           "venue": "Aiswarya Cinemas"
         },
         {
@@ -78,15 +88,6 @@
           "gross": 0,
           "movie": "Avengers: Doomsday",
           "screen": "Aiswarya",
-          "showid": "10812",
-          "tickets_sold": 0,
-          "time": "05:30 PM",
-          "venue": "Aiswarya Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "Avengers: Doomsday",
-          "screen": "Aiswarya",
           "showid": "10813",
           "tickets_sold": 0,
           "time": "08:30 PM",
@@ -94,7 +95,7 @@
         }
       ],
       "shows": 4,
-      "tickets_sold": 0
+      "tickets_sold": 2
     }
   },
   "verification": {
@@ -109,24 +110,10 @@
       },
       {
         "aliases": [
-          "Mayan"
+          "AOT- Aakasamlo Oka Tara",
+          "Aakasamlo Oka Tara"
         ],
-        "canonical": "Mayan"
-      },
-      {
-        "aliases": [
-          "MAYAN Chapter 1",
-          "Maayan \u2013 Chapter 1",
-          "Mayan:Chapter 1"
-        ],
-        "canonical": "Mayan:Chapter 1"
-      },
-      {
-        "aliases": [
-          "Many Many Happy Returns",
-          "Many Many Happy Returns "
-        ],
-        "canonical": "Many Many Happy Returns"
+        "canonical": "Aakasamlo Oka Tara"
       },
       {
         "aliases": [
@@ -136,9 +123,41 @@
       },
       {
         "aliases": [
-          "Cosmic Samson"
+          "Hail Mary"
         ],
-        "canonical": "Cosmic Samson"
+        "canonical": "Hail Mary"
+      },
+      {
+        "aliases": [
+          "MAYAN Chapter 1",
+          "Maayan \u2013 Chapter 1",
+          "Mayan:Chapter 1"
+        ],
+        "canonical": "MAYAN Chapter 1"
+      },
+      {
+        "aliases": [
+          "AOT"
+        ],
+        "canonical": "AOT"
+      },
+      {
+        "aliases": [
+          "Mayan"
+        ],
+        "canonical": "Mayan"
+      },
+      {
+        "aliases": [
+          "Ramayana 3D"
+        ],
+        "canonical": "Ramayana 3D"
+      },
+      {
+        "aliases": [
+          "Train"
+        ],
+        "canonical": "Train"
       },
       {
         "aliases": [
@@ -157,41 +176,21 @@
       },
       {
         "aliases": [
-          "O.M Operation Mole",
-          "O.M: Operation Mole"
+          "Ramayana"
+        ],
+        "canonical": "Ramayana"
+      },
+      {
+        "aliases": [
+          "Many Many Happy Returns"
+        ],
+        "canonical": "Many Many Happy Returns"
+      },
+      {
+        "aliases": [
+          "O.M Operation Mole"
         ],
         "canonical": "O.M Operation Mole"
-      },
-      {
-        "aliases": [
-          "AOT"
-        ],
-        "canonical": "AOT"
-      },
-      {
-        "aliases": [
-          "Hello Kadhal"
-        ],
-        "canonical": "Hello Kadhal"
-      },
-      {
-        "aliases": [
-          "Hail Mary"
-        ],
-        "canonical": "Hail Mary"
-      },
-      {
-        "aliases": [
-          "Unknown"
-        ],
-        "canonical": "Unknown"
-      },
-      {
-        "aliases": [
-          "AOT- Aakasamlo Oka Tara",
-          "Aakasamlo Oka Tara"
-        ],
-        "canonical": "Aakasamlo Oka Tara"
       },
       {
         "aliases": [
@@ -201,21 +200,9 @@
       },
       {
         "aliases": [
-          "Train"
+          "Cosmic Samson"
         ],
-        "canonical": "Train"
-      },
-      {
-        "aliases": [
-          "Ramayana 3D"
-        ],
-        "canonical": "Ramayana 3D"
-      },
-      {
-        "aliases": [
-          "Ramayana"
-        ],
-        "canonical": "Ramayana"
+        "canonical": "Cosmic Samson"
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "last_updated": "2026-12-06T06:18:28.451769+05:30",
+  "last_updated": "2026-12-06T14:07:13.304446+05:30",
   "movies": {
     "AOT": {
       "gross": 4500,
@@ -305,17 +305,17 @@
       "tickets_sold": 0
     },
     "Mayan": {
-      "gross": 1200,
+      "gross": 3300,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
           "breakdown": [
             {
-              "gross": 450,
+              "gross": 2250,
               "movie": "Mayan",
               "screen": null,
               "showid": "20842",
-              "tickets_sold": 3,
+              "tickets_sold": 15,
               "time": "10:00 AM",
               "venue": "Puthet Cinemas"
             },
@@ -329,18 +329,18 @@
               "venue": "Puthet Cinemas"
             },
             {
-              "gross": 300,
+              "gross": 600,
               "movie": "Mayan",
               "screen": null,
               "showid": "20843",
-              "tickets_sold": 2,
+              "tickets_sold": 4,
               "time": "12:45 PM",
               "venue": "Puthet Cinemas"
             }
           ],
-          "gross": 1200,
+          "gross": 3300,
           "shows": 3,
-          "tickets_sold": 8
+          "tickets_sold": 22
         },
         "without_gross": {
           "breakdown": [
@@ -360,12 +360,21 @@
       },
       "show_breakdown": [
         {
-          "gross": 450,
+          "gross": 2250,
           "movie": "Mayan",
           "screen": null,
           "showid": "20842",
-          "tickets_sold": 3,
+          "tickets_sold": 15,
           "time": "10:00 AM",
+          "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 600,
+          "movie": "Mayan",
+          "screen": null,
+          "showid": "20843",
+          "tickets_sold": 4,
+          "time": "12:45 PM",
           "venue": "Puthet Cinemas"
         },
         {
@@ -375,15 +384,6 @@
           "showid": "20846",
           "tickets_sold": 3,
           "time": "09:45 PM",
-          "venue": "Puthet Cinemas"
-        },
-        {
-          "gross": 300,
-          "movie": "Mayan",
-          "screen": null,
-          "showid": "20843",
-          "tickets_sold": 2,
-          "time": "12:45 PM",
           "venue": "Puthet Cinemas"
         },
         {
@@ -397,7 +397,7 @@
         }
       ],
       "shows": 4,
-      "tickets_sold": 8
+      "tickets_sold": 22
     },
     "Mayan:Chapter 1": {
       "gross": 0,
@@ -716,24 +716,10 @@
       },
       {
         "aliases": [
-          "Mayan"
+          "AOT- Aakasamlo Oka Tara",
+          "Aakasamlo Oka Tara"
         ],
-        "canonical": "Mayan"
-      },
-      {
-        "aliases": [
-          "MAYAN Chapter 1",
-          "Maayan \u2013 Chapter 1",
-          "Mayan:Chapter 1"
-        ],
-        "canonical": "Mayan:Chapter 1"
-      },
-      {
-        "aliases": [
-          "Many Many Happy Returns",
-          "Many Many Happy Returns "
-        ],
-        "canonical": "Many Many Happy Returns"
+        "canonical": "Aakasamlo Oka Tara"
       },
       {
         "aliases": [
@@ -743,9 +729,41 @@
       },
       {
         "aliases": [
-          "Cosmic Samson"
+          "Hail Mary"
         ],
-        "canonical": "Cosmic Samson"
+        "canonical": "Hail Mary"
+      },
+      {
+        "aliases": [
+          "MAYAN Chapter 1",
+          "Maayan \u2013 Chapter 1",
+          "Mayan:Chapter 1"
+        ],
+        "canonical": "MAYAN Chapter 1"
+      },
+      {
+        "aliases": [
+          "AOT"
+        ],
+        "canonical": "AOT"
+      },
+      {
+        "aliases": [
+          "Mayan"
+        ],
+        "canonical": "Mayan"
+      },
+      {
+        "aliases": [
+          "Ramayana 3D"
+        ],
+        "canonical": "Ramayana 3D"
+      },
+      {
+        "aliases": [
+          "Train"
+        ],
+        "canonical": "Train"
       },
       {
         "aliases": [
@@ -764,41 +782,21 @@
       },
       {
         "aliases": [
-          "O.M Operation Mole",
-          "O.M: Operation Mole"
+          "Ramayana"
+        ],
+        "canonical": "Ramayana"
+      },
+      {
+        "aliases": [
+          "Many Many Happy Returns"
+        ],
+        "canonical": "Many Many Happy Returns"
+      },
+      {
+        "aliases": [
+          "O.M Operation Mole"
         ],
         "canonical": "O.M Operation Mole"
-      },
-      {
-        "aliases": [
-          "AOT"
-        ],
-        "canonical": "AOT"
-      },
-      {
-        "aliases": [
-          "Hello Kadhal"
-        ],
-        "canonical": "Hello Kadhal"
-      },
-      {
-        "aliases": [
-          "Hail Mary"
-        ],
-        "canonical": "Hail Mary"
-      },
-      {
-        "aliases": [
-          "Unknown"
-        ],
-        "canonical": "Unknown"
-      },
-      {
-        "aliases": [
-          "AOT- Aakasamlo Oka Tara",
-          "Aakasamlo Oka Tara"
-        ],
-        "canonical": "Aakasamlo Oka Tara"
       },
       {
         "aliases": [
@@ -808,21 +806,9 @@
       },
       {
         "aliases": [
-          "Train"
+          "Cosmic Samson"
         ],
-        "canonical": "Train"
-      },
-      {
-        "aliases": [
-          "Ramayana 3D"
-        ],
-        "canonical": "Ramayana 3D"
-      },
-      {
-        "aliases": [
-          "Ramayana"
-        ],
-        "canonical": "Ramayana"
+        "canonical": "Cosmic Samson"
       }
     ]
   }
