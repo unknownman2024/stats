@@ -1,22 +1,13 @@
 {
   "date": "2026-12-19",
-  "last_updated": "2026-12-06T14:07:13.308448+05:30",
+  "last_updated": "2026-12-06T23:12:30.548600+05:30",
   "movies": {
     "Avengers: Doomsday": {
-      "gross": 900,
+      "gross": 1200,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
           "breakdown": [
-            {
-              "gross": 300,
-              "movie": "Avengers: Doomsday",
-              "screen": "Aiswarya",
-              "showid": "10807",
-              "tickets_sold": 2,
-              "time": "02:00 PM",
-              "venue": "Aiswarya Cinemas"
-            },
             {
               "gross": 600,
               "movie": "Avengers: Doomsday",
@@ -25,11 +16,20 @@
               "tickets_sold": 4,
               "time": "05:30 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 600,
+              "movie": "Avengers: Doomsday",
+              "screen": "Aiswarya",
+              "showid": "10807",
+              "tickets_sold": 4,
+              "time": "02:00 PM",
+              "venue": "Aiswarya Cinemas"
             }
           ],
-          "gross": 900,
+          "gross": 1200,
           "shows": 2,
-          "tickets_sold": 6
+          "tickets_sold": 8
         },
         "without_gross": {
           "breakdown": [
@@ -67,11 +67,11 @@
           "venue": "Aiswarya Cinemas"
         },
         {
-          "gross": 300,
+          "gross": 600,
           "movie": "Avengers: Doomsday",
           "screen": "Aiswarya",
           "showid": "10807",
-          "tickets_sold": 2,
+          "tickets_sold": 4,
           "time": "02:00 PM",
           "venue": "Aiswarya Cinemas"
         },
@@ -95,32 +95,11 @@
         }
       ],
       "shows": 4,
-      "tickets_sold": 6
+      "tickets_sold": 8
     }
   },
   "verification": {
     "merged_movies": [
-      {
-        "aliases": [
-          "Mayan - Beyond The Shadows",
-          "Mayan Beyond The Shadows ",
-          "Mayan: Beyond the Shadows"
-        ],
-        "canonical": "Mayan: Beyond the Shadows"
-      },
-      {
-        "aliases": [
-          "AOT- Aakasamlo Oka Tara",
-          "Aakasamlo Oka Tara"
-        ],
-        "canonical": "Aakasamlo Oka Tara"
-      },
-      {
-        "aliases": [
-          "Avengers: Doomsday"
-        ],
-        "canonical": "Avengers: Doomsday"
-      },
       {
         "aliases": [
           "Hail Mary"
@@ -130,28 +109,28 @@
       {
         "aliases": [
           "MAYAN Chapter 1",
-          "Maayan \u2013 Chapter 1",
           "Mayan:Chapter 1"
         ],
         "canonical": "MAYAN Chapter 1"
       },
       {
         "aliases": [
-          "AOT"
+          "Ramayana (Malayalam)",
+          "Ramayana 3D (Malayalam)"
         ],
-        "canonical": "AOT"
+        "canonical": "Ramayana (Malayalam)"
       },
       {
         "aliases": [
-          "Mayan"
+          "AOT- Aakasamlo Oka Tara"
         ],
-        "canonical": "Mayan"
+        "canonical": "AOT- Aakasamlo Oka Tara"
       },
       {
         "aliases": [
-          "Ramayana 3D"
+          "Avengers: Doomsday"
         ],
-        "canonical": "Ramayana 3D"
+        "canonical": "Avengers: Doomsday"
       },
       {
         "aliases": [
@@ -161,18 +140,16 @@
       },
       {
         "aliases": [
-          "Ramayana ( Malayalam )",
-          "Ramayana (Malayalam)",
-          "Ramayana 3D (Malayalam)"
+          "Mayan - Beyond The Shadows",
+          "Mayan Beyond The Shadows "
         ],
-        "canonical": "Ramayana (Malayalam)"
+        "canonical": "Mayan Beyond The Shadows "
       },
       {
         "aliases": [
-          "Namit Malhotra's Ramayana",
-          "Namit Malhotras Ramayana"
+          "AOT"
         ],
-        "canonical": "Namit Malhotras Ramayana"
+        "canonical": "AOT"
       },
       {
         "aliases": [
@@ -182,27 +159,33 @@
       },
       {
         "aliases": [
-          "Many Many Happy Returns"
-        ],
-        "canonical": "Many Many Happy Returns"
-      },
-      {
-        "aliases": [
           "O.M Operation Mole"
         ],
         "canonical": "O.M Operation Mole"
       },
       {
         "aliases": [
-          "Ramayana: Part 1"
+          "Many Many Happy Returns"
         ],
-        "canonical": "Ramayana: Part 1"
+        "canonical": "Many Many Happy Returns"
+      },
+      {
+        "aliases": [
+          "Mayan"
+        ],
+        "canonical": "Mayan"
       },
       {
         "aliases": [
           "Cosmic Samson"
         ],
         "canonical": "Cosmic Samson"
+      },
+      {
+        "aliases": [
+          "Namit Malhotras Ramayana"
+        ],
+        "canonical": "Namit Malhotras Ramayana"
       }
     ]
   }
