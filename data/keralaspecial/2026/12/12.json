@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "last_updated": "2026-12-10T13:37:06.148364+05:30",
+  "last_updated": "2026-12-11T07:26:45.194028+05:30",
   "movies": {
     "AOT": {
       "gross": 0,
@@ -43,24 +43,33 @@
       "tickets_sold": 0
     },
     "Hail Mary": {
-      "gross": 450,
+      "gross": 2250,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
           "breakdown": [
             {
-              "gross": 450,
+              "gross": 750,
               "movie": "Hail Mary",
               "screen": "Dolby Atmos",
               "showid": "6279",
-              "tickets_sold": 3,
+              "tickets_sold": 5,
               "time": "03:00 PM",
+              "venue": "Girija Theatre"
+            },
+            {
+              "gross": 1500,
+              "movie": "Hail Mary",
+              "screen": "Dolby Atmos",
+              "showid": "6281",
+              "tickets_sold": 10,
+              "time": "09:30 PM",
               "venue": "Girija Theatre"
             }
           ],
-          "gross": 450,
-          "shows": 1,
-          "tickets_sold": 3
+          "gross": 2250,
+          "shows": 2,
+          "tickets_sold": 15
         },
         "without_gross": {
           "breakdown": [
@@ -108,28 +117,28 @@
               "tickets_sold": 0,
               "time": "09:15 PM",
               "venue": "Fairyland Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "Hail Mary",
-              "screen": "Dolby Atmos",
-              "showid": "6281",
-              "tickets_sold": 0,
-              "time": "09:30 PM",
-              "venue": "Girija Theatre"
             }
           ],
-          "shows": 6,
+          "shows": 5,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
         {
-          "gross": 450,
+          "gross": 1500,
+          "movie": "Hail Mary",
+          "screen": "Dolby Atmos",
+          "showid": "6281",
+          "tickets_sold": 10,
+          "time": "09:30 PM",
+          "venue": "Girija Theatre"
+        },
+        {
+          "gross": 750,
           "movie": "Hail Mary",
           "screen": "Dolby Atmos",
           "showid": "6279",
-          "tickets_sold": 3,
+          "tickets_sold": 5,
           "time": "03:00 PM",
           "venue": "Girija Theatre"
         },
@@ -177,19 +186,104 @@
           "tickets_sold": 0,
           "time": "09:15 PM",
           "venue": "Fairyland Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "Hail Mary",
-          "screen": "Dolby Atmos",
-          "showid": "6281",
-          "tickets_sold": 0,
-          "time": "09:30 PM",
-          "venue": "Girija Theatre"
         }
       ],
       "shows": 7,
-      "tickets_sold": 3
+      "tickets_sold": 15
+    },
+    "Mayan": {
+      "gross": 21450,
+      "occupancy": null,
+      "seats_type": {
+        "with_gross": {
+          "breakdown": [
+            {
+              "gross": 14250,
+              "movie": "Mayan",
+              "screen": null,
+              "showid": "20904",
+              "tickets_sold": 95,
+              "time": "10:00 AM",
+              "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 1500,
+              "movie": "Mayan",
+              "screen": null,
+              "showid": "20905",
+              "tickets_sold": 10,
+              "time": "12:45 PM",
+              "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 900,
+              "movie": "Mayan",
+              "screen": null,
+              "showid": "20906",
+              "tickets_sold": 6,
+              "time": "03:30 PM",
+              "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 4800,
+              "movie": "Mayan",
+              "screen": null,
+              "showid": "20908",
+              "tickets_sold": 32,
+              "time": "09:45 PM",
+              "venue": "Puthet Cinemas"
+            }
+          ],
+          "gross": 21450,
+          "shows": 4,
+          "tickets_sold": 143
+        },
+        "without_gross": {
+          "breakdown": [],
+          "shows": 0,
+          "tickets_sold": 0
+        }
+      },
+      "show_breakdown": [
+        {
+          "gross": 14250,
+          "movie": "Mayan",
+          "screen": null,
+          "showid": "20904",
+          "tickets_sold": 95,
+          "time": "10:00 AM",
+          "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 4800,
+          "movie": "Mayan",
+          "screen": null,
+          "showid": "20908",
+          "tickets_sold": 32,
+          "time": "09:45 PM",
+          "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 1500,
+          "movie": "Mayan",
+          "screen": null,
+          "showid": "20905",
+          "tickets_sold": 10,
+          "time": "12:45 PM",
+          "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 900,
+          "movie": "Mayan",
+          "screen": null,
+          "showid": "20906",
+          "tickets_sold": 6,
+          "time": "03:30 PM",
+          "venue": "Puthet Cinemas"
+        }
+      ],
+      "shows": 4,
+      "tickets_sold": 143
     },
     "Mayan Chapter 1": {
       "gross": 750,
@@ -395,7 +489,7 @@
       "tickets_sold": 5
     },
     "Mayan:Chapter 1": {
-      "gross": 300,
+      "gross": 13050,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
@@ -408,32 +502,104 @@
               "tickets_sold": 2,
               "time": "08:30 PM",
               "venue": "Aiswarya Cinemas"
-            }
-          ],
-          "gross": 300,
-          "shows": 1,
-          "tickets_sold": 2
-        },
-        "without_gross": {
-          "breakdown": [
+            },
             {
-              "gross": 0,
+              "gross": 450,
               "movie": "MAYAN Chapter 1",
               "screen": "Aiswarya",
               "showid": "10912",
-              "tickets_sold": 0,
+              "tickets_sold": 3,
               "time": "11:00 AM",
               "venue": "Aiswarya Cinemas"
             },
             {
-              "gross": 0,
+              "gross": 300,
               "movie": "MAYAN Chapter 1",
               "screen": "Aiswarya",
               "showid": "10913",
-              "tickets_sold": 0,
+              "tickets_sold": 2,
               "time": "02:00 PM",
               "venue": "Aiswarya Cinemas"
             },
+            {
+              "gross": 1200,
+              "movie": "MAYAN Chapter 1",
+              "screen": "Cinema-3",
+              "showid": "23798",
+              "tickets_sold": 8,
+              "time": "12:00 PM",
+              "venue": "Davis Theatre"
+            },
+            {
+              "gross": 1200,
+              "movie": "MAYAN Chapter 1",
+              "screen": "Cinema-3",
+              "showid": "23799",
+              "tickets_sold": 8,
+              "time": "03:00 PM",
+              "venue": "Davis Theatre"
+            },
+            {
+              "gross": 1950,
+              "movie": "MAYAN Chapter 1",
+              "screen": "Cinema-2",
+              "showid": "23794",
+              "tickets_sold": 13,
+              "time": "06:30 PM",
+              "venue": "Davis Theatre"
+            },
+            {
+              "gross": 1800,
+              "movie": "MAYAN Chapter 1",
+              "screen": "Cinema-2",
+              "showid": "23796",
+              "tickets_sold": 12,
+              "time": "09:30 PM",
+              "venue": "Davis Theatre"
+            },
+            {
+              "gross": 1950,
+              "movie": "Mayan:Chapter 1",
+              "screen": "SCREEN 1",
+              "showid": "5823",
+              "tickets_sold": 13,
+              "time": "06:15 PM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 1350,
+              "movie": "Mayan:Chapter 1",
+              "screen": "SCREEN 1",
+              "showid": "5824",
+              "tickets_sold": 9,
+              "time": "09:30 PM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 1050,
+              "movie": "Mayan Chapter 1",
+              "screen": "Dolby Atmos",
+              "showid": "6278",
+              "tickets_sold": 7,
+              "time": "12:00 PM",
+              "venue": "Girija Theatre"
+            },
+            {
+              "gross": 1500,
+              "movie": "Mayan Chapter 1",
+              "screen": "Dolby Atmos",
+              "showid": "6280",
+              "tickets_sold": 10,
+              "time": "06:30 PM",
+              "venue": "Girija Theatre"
+            }
+          ],
+          "gross": 13050,
+          "shows": 11,
+          "tickets_sold": 87
+        },
+        "without_gross": {
+          "breakdown": [
             {
               "gross": 0,
               "movie": "MAYAN Chapter 1",
@@ -442,6 +608,24 @@
               "tickets_sold": 0,
               "time": "05:30 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Mayan:Chapter 1",
+              "screen": "SCREEN 1",
+              "showid": "5821",
+              "tickets_sold": 0,
+              "time": "11:00 AM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Mayan:Chapter 1",
+              "screen": "SCREEN 1",
+              "showid": "5822",
+              "tickets_sold": 0,
+              "time": "02:15 PM",
+              "venue": "Fairyland Cinemas"
             }
           ],
           "shows": 3,
@@ -449,6 +633,87 @@
         }
       },
       "show_breakdown": [
+        {
+          "gross": 1950,
+          "movie": "MAYAN Chapter 1",
+          "screen": "Cinema-2",
+          "showid": "23794",
+          "tickets_sold": 13,
+          "time": "06:30 PM",
+          "venue": "Davis Theatre"
+        },
+        {
+          "gross": 1950,
+          "movie": "Mayan:Chapter 1",
+          "screen": "SCREEN 1",
+          "showid": "5823",
+          "tickets_sold": 13,
+          "time": "06:15 PM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 1800,
+          "movie": "MAYAN Chapter 1",
+          "screen": "Cinema-2",
+          "showid": "23796",
+          "tickets_sold": 12,
+          "time": "09:30 PM",
+          "venue": "Davis Theatre"
+        },
+        {
+          "gross": 1500,
+          "movie": "Mayan Chapter 1",
+          "screen": "Dolby Atmos",
+          "showid": "6280",
+          "tickets_sold": 10,
+          "time": "06:30 PM",
+          "venue": "Girija Theatre"
+        },
+        {
+          "gross": 1350,
+          "movie": "Mayan:Chapter 1",
+          "screen": "SCREEN 1",
+          "showid": "5824",
+          "tickets_sold": 9,
+          "time": "09:30 PM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 1200,
+          "movie": "MAYAN Chapter 1",
+          "screen": "Cinema-3",
+          "showid": "23798",
+          "tickets_sold": 8,
+          "time": "12:00 PM",
+          "venue": "Davis Theatre"
+        },
+        {
+          "gross": 1200,
+          "movie": "MAYAN Chapter 1",
+          "screen": "Cinema-3",
+          "showid": "23799",
+          "tickets_sold": 8,
+          "time": "03:00 PM",
+          "venue": "Davis Theatre"
+        },
+        {
+          "gross": 1050,
+          "movie": "Mayan Chapter 1",
+          "screen": "Dolby Atmos",
+          "showid": "6278",
+          "tickets_sold": 7,
+          "time": "12:00 PM",
+          "venue": "Girija Theatre"
+        },
+        {
+          "gross": 450,
+          "movie": "MAYAN Chapter 1",
+          "screen": "Aiswarya",
+          "showid": "10912",
+          "tickets_sold": 3,
+          "time": "11:00 AM",
+          "venue": "Aiswarya Cinemas"
+        },
         {
           "gross": 300,
           "movie": "MAYAN Chapter 1",
@@ -459,20 +724,11 @@
           "venue": "Aiswarya Cinemas"
         },
         {
-          "gross": 0,
-          "movie": "MAYAN Chapter 1",
-          "screen": "Aiswarya",
-          "showid": "10912",
-          "tickets_sold": 0,
-          "time": "11:00 AM",
-          "venue": "Aiswarya Cinemas"
-        },
-        {
-          "gross": 0,
+          "gross": 300,
           "movie": "MAYAN Chapter 1",
           "screen": "Aiswarya",
           "showid": "10913",
-          "tickets_sold": 0,
+          "tickets_sold": 2,
           "time": "02:00 PM",
           "venue": "Aiswarya Cinemas"
         },
@@ -484,10 +740,28 @@
           "tickets_sold": 0,
           "time": "05:30 PM",
           "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Mayan:Chapter 1",
+          "screen": "SCREEN 1",
+          "showid": "5821",
+          "tickets_sold": 0,
+          "time": "11:00 AM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Mayan:Chapter 1",
+          "screen": "SCREEN 1",
+          "showid": "5822",
+          "tickets_sold": 0,
+          "time": "02:15 PM",
+          "venue": "Fairyland Cinemas"
         }
       ],
-      "shows": 4,
-      "tickets_sold": 2
+      "shows": 14,
+      "tickets_sold": 87
     },
     "Namit Malhotras Ramayana": {
       "gross": 0,
@@ -527,6 +801,82 @@
         }
       ],
       "shows": 1,
+      "tickets_sold": 0
+    },
+    "PAATHIRA KURUKAN": {
+      "gross": 0,
+      "occupancy": null,
+      "seats_type": {
+        "with_gross": {
+          "breakdown": [],
+          "gross": 0,
+          "shows": 0,
+          "tickets_sold": 0
+        },
+        "without_gross": {
+          "breakdown": [
+            {
+              "gross": 0,
+              "movie": "Pathira Kurukkan",
+              "screen": "SCREEN 4",
+              "showid": "5861",
+              "tickets_sold": 0,
+              "time": "11:15 AM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Pathira Kurukkan",
+              "screen": "SCREEN 4",
+              "showid": "5862",
+              "tickets_sold": 0,
+              "time": "02:30 PM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Pathira Kurukkan",
+              "screen": "SCREEN 4",
+              "showid": "5864",
+              "tickets_sold": 0,
+              "time": "09:30 PM",
+              "venue": "Fairyland Cinemas"
+            }
+          ],
+          "shows": 3,
+          "tickets_sold": 0
+        }
+      },
+      "show_breakdown": [
+        {
+          "gross": 0,
+          "movie": "Pathira Kurukkan",
+          "screen": "SCREEN 4",
+          "showid": "5861",
+          "tickets_sold": 0,
+          "time": "11:15 AM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Pathira Kurukkan",
+          "screen": "SCREEN 4",
+          "showid": "5862",
+          "tickets_sold": 0,
+          "time": "02:30 PM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Pathira Kurukkan",
+          "screen": "SCREEN 4",
+          "showid": "5864",
+          "tickets_sold": 0,
+          "time": "09:30 PM",
+          "venue": "Fairyland Cinemas"
+        }
+      ],
+      "shows": 3,
       "tickets_sold": 0
     },
     "Pathira Kurukkan": {
@@ -681,6 +1031,46 @@
       "shows": 3,
       "tickets_sold": 0
     },
+    "Ramayana (Malayalam)": {
+      "gross": 1200,
+      "occupancy": null,
+      "seats_type": {
+        "with_gross": {
+          "breakdown": [
+            {
+              "gross": 1200,
+              "movie": "Ramayana (Malayalam)",
+              "screen": null,
+              "showid": "20907",
+              "tickets_sold": 8,
+              "time": "06:15 PM",
+              "venue": "Puthet Cinemas"
+            }
+          ],
+          "gross": 1200,
+          "shows": 1,
+          "tickets_sold": 8
+        },
+        "without_gross": {
+          "breakdown": [],
+          "shows": 0,
+          "tickets_sold": 0
+        }
+      },
+      "show_breakdown": [
+        {
+          "gross": 1200,
+          "movie": "Ramayana (Malayalam)",
+          "screen": null,
+          "showid": "20907",
+          "tickets_sold": 8,
+          "time": "06:15 PM",
+          "venue": "Puthet Cinemas"
+        }
+      ],
+      "shows": 1,
+      "tickets_sold": 8
+    },
     "Thevar": {
       "gross": 0,
       "occupancy": null,
@@ -744,23 +1134,23 @@
     "merged_movies": [
       {
         "aliases": [
-          "AOT"
+          "PAATHIRA KURUKAN",
+          "Pathira Kurukkan",
+          "Pathira Kutukkan"
         ],
-        "canonical": "AOT"
+        "canonical": "PAATHIRA KURUKAN"
       },
       {
         "aliases": [
-          "Ramayana ( Malayalam )",
-          "Ramayana (Malayalam)"
+          "Ramayana: Part 1"
         ],
-        "canonical": "Ramayana (Malayalam)"
+        "canonical": "Ramayana: Part 1"
       },
       {
         "aliases": [
-          "AOT- Aakasamlo Oka Tara",
-          "Aakasamlo Oka Tara"
+          "Ramayana"
         ],
-        "canonical": "Aakasamlo Oka Tara"
+        "canonical": "Ramayana"
       },
       {
         "aliases": [
@@ -769,45 +1159,7 @@
           "Mayan Chapter 1",
           "Mayan:Chapter 1"
         ],
-        "canonical": "Mayan Chapter 1"
-      },
-      {
-        "aliases": [
-          "PAATHIRA KURUKAN",
-          "Pathira Kurukkan"
-        ],
-        "canonical": "Pathira Kurukkan"
-      },
-      {
-        "aliases": [
-          "Thevar"
-        ],
-        "canonical": "Thevar"
-      },
-      {
-        "aliases": [
-          "Sangarabharanam"
-        ],
-        "canonical": "Sangarabharanam"
-      },
-      {
-        "aliases": [
-          "Many Many Happy Returns"
-        ],
-        "canonical": "Many Many Happy Returns"
-      },
-      {
-        "aliases": [
-          "Avengers: Doomsday"
-        ],
-        "canonical": "Avengers: Doomsday"
-      },
-      {
-        "aliases": [
-          "Namit Malhotra's Ramayana",
-          "Namit Malhotras Ramayana"
-        ],
-        "canonical": "Namit Malhotras Ramayana"
+        "canonical": "Mayan:Chapter 1"
       },
       {
         "aliases": [
@@ -819,21 +1171,16 @@
       },
       {
         "aliases": [
-          "Mr"
+          "Namit Malhotra's Ramayana",
+          "Namit Malhotras Ramayana"
         ],
-        "canonical": "Mr"
+        "canonical": "Namit Malhotras Ramayana"
       },
       {
         "aliases": [
-          "Pinnale"
+          "Thevar"
         ],
-        "canonical": "Pinnale"
-      },
-      {
-        "aliases": [
-          "Mayan"
-        ],
-        "canonical": "Mayan"
+        "canonical": "Thevar"
       },
       {
         "aliases": [
@@ -843,9 +1190,16 @@
       },
       {
         "aliases": [
-          "Train"
+          "Mr & Mrs Grey"
         ],
-        "canonical": "Train"
+        "canonical": "Mr & Mrs Grey"
+      },
+      {
+        "aliases": [
+          "Ramayana ( Malayalam )",
+          "Ramayana (Malayalam)"
+        ],
+        "canonical": "Ramayana (Malayalam)"
       },
       {
         "aliases": [
@@ -855,15 +1209,10 @@
       },
       {
         "aliases": [
-          "Ramayana"
+          "AOT- Aakasamlo Oka Tara",
+          "Aakasamlo Oka Tara"
         ],
-        "canonical": "Ramayana"
-      },
-      {
-        "aliases": [
-          "Ramayana: Part 1"
-        ],
-        "canonical": "Ramayana: Part 1"
+        "canonical": "Aakasamlo Oka Tara"
       },
       {
         "aliases": [
@@ -873,15 +1222,57 @@
       },
       {
         "aliases": [
-          "Gentleman"
+          "Sangarabharanam"
         ],
-        "canonical": "Gentleman"
+        "canonical": "Sangarabharanam"
       },
       {
         "aliases": [
           "Hail Mary"
         ],
         "canonical": "Hail Mary"
+      },
+      {
+        "aliases": [
+          "Gentleman"
+        ],
+        "canonical": "Gentleman"
+      },
+      {
+        "aliases": [
+          "Mayan"
+        ],
+        "canonical": "Mayan"
+      },
+      {
+        "aliases": [
+          "Avengers: Doomsday"
+        ],
+        "canonical": "Avengers: Doomsday"
+      },
+      {
+        "aliases": [
+          "AOT"
+        ],
+        "canonical": "AOT"
+      },
+      {
+        "aliases": [
+          "Pinnale"
+        ],
+        "canonical": "Pinnale"
+      },
+      {
+        "aliases": [
+          "Magic Moment"
+        ],
+        "canonical": "Magic Moment"
+      },
+      {
+        "aliases": [
+          "Mr"
+        ],
+        "canonical": "Mr"
       }
     ]
   }
