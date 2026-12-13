@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "last_updated": "2026-12-12T14:44:42.824649+05:30",
+  "last_updated": "2026-12-13T06:59:57.074718+05:30",
   "movies": {
     "AOT": {
       "gross": 0,
@@ -155,14 +155,24 @@
       "tickets_sold": 0
     },
     "MAYAN Chapter 1": {
-      "gross": 0,
+      "gross": 300,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
-          "breakdown": [],
-          "gross": 0,
-          "shows": 0,
-          "tickets_sold": 0
+          "breakdown": [
+            {
+              "gross": 300,
+              "movie": "Mayan:Chapter 1",
+              "screen": "SCREEN 1",
+              "showid": "5831",
+              "tickets_sold": 2,
+              "time": "06:15 PM",
+              "venue": "Fairyland Cinemas"
+            }
+          ],
+          "gross": 300,
+          "shows": 1,
+          "tickets_sold": 2
         },
         "without_gross": {
           "breakdown": [
@@ -182,15 +192,6 @@
               "showid": "5830",
               "tickets_sold": 0,
               "time": "02:15 PM",
-              "venue": "Fairyland Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "Mayan:Chapter 1",
-              "screen": "SCREEN 1",
-              "showid": "5831",
-              "tickets_sold": 0,
-              "time": "06:15 PM",
               "venue": "Fairyland Cinemas"
             },
             {
@@ -239,11 +240,20 @@
               "venue": "Aiswarya Cinemas"
             }
           ],
-          "shows": 8,
+          "shows": 7,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
+        {
+          "gross": 300,
+          "movie": "Mayan:Chapter 1",
+          "screen": "SCREEN 1",
+          "showid": "5831",
+          "tickets_sold": 2,
+          "time": "06:15 PM",
+          "venue": "Fairyland Cinemas"
+        },
         {
           "gross": 0,
           "movie": "Mayan:Chapter 1",
@@ -260,15 +270,6 @@
           "showid": "5830",
           "tickets_sold": 0,
           "time": "02:15 PM",
-          "venue": "Fairyland Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "Mayan:Chapter 1",
-          "screen": "SCREEN 1",
-          "showid": "5831",
-          "tickets_sold": 0,
-          "time": "06:15 PM",
           "venue": "Fairyland Cinemas"
         },
         {
@@ -318,7 +319,7 @@
         }
       ],
       "shows": 8,
-      "tickets_sold": 0
+      "tickets_sold": 2
     },
     "Mayan Chapter 1": {
       "gross": 0,
@@ -984,9 +985,9 @@
     "merged_movies": [
       {
         "aliases": [
-          "Makkal Kaavalan"
+          "Ramayana"
         ],
-        "canonical": "Makkal Kaavalan"
+        "canonical": "Ramayana"
       },
       {
         "aliases": [
@@ -995,53 +996,7 @@
           "Mayan Chapter 1",
           "Mayan:Chapter 1"
         ],
-        "canonical": "Mayan Chapter 1"
-      },
-      {
-        "aliases": [
-          "Pinnale"
-        ],
-        "canonical": "Pinnale"
-      },
-      {
-        "aliases": [
-          "Mayan - Beyond The Shadows",
-          "Mayan Beyond The Shadows ",
-          "Mayan: Beyond the Shadows"
-        ],
-        "canonical": "Mayan: Beyond the Shadows"
-      },
-      {
-        "aliases": [
-          "Ramayana ( Malayalam )",
-          "Ramayana (Malayalam)"
-        ],
-        "canonical": "Ramayana (Malayalam)"
-      },
-      {
-        "aliases": [
-          "Ramayana 3D"
-        ],
-        "canonical": "Ramayana 3D"
-      },
-      {
-        "aliases": [
-          "Hail Mary"
-        ],
-        "canonical": "Hail Mary"
-      },
-      {
-        "aliases": [
-          "PAATHIRA KURUKAN",
-          "Pathira Kurukkan"
-        ],
-        "canonical": "Pathira Kurukkan"
-      },
-      {
-        "aliases": [
-          "Mayan"
-        ],
-        "canonical": "Mayan"
+        "canonical": "MAYAN Chapter 1"
       },
       {
         "aliases": [
@@ -1052,21 +1007,63 @@
       },
       {
         "aliases": [
-          "Sangarabharanam"
+          "Avengers: Doomsday",
+          "Avengers:Doomsday"
         ],
-        "canonical": "Sangarabharanam"
+        "canonical": "Avengers:Doomsday"
       },
       {
         "aliases": [
-          "Ramayana: Part 1"
+          "Gentleman"
         ],
-        "canonical": "Ramayana: Part 1"
+        "canonical": "Gentleman"
       },
       {
         "aliases": [
-          "America Aavi"
+          "Mayan - Beyond The Shadows",
+          "Mayan Beyond The Shadows ",
+          "Mayan: Beyond the Shadows"
         ],
-        "canonical": "America Aavi"
+        "canonical": "Mayan Beyond The Shadows "
+      },
+      {
+        "aliases": [
+          "Ramayana ( Malayalam )",
+          "Ramayana (Malayalam)"
+        ],
+        "canonical": "Ramayana (Malayalam)"
+      },
+      {
+        "aliases": [
+          "PAATHIRA KURUKAN",
+          "Pathira Kurukkan",
+          "Pathira Kutukkan"
+        ],
+        "canonical": "Pathira Kurukkan"
+      },
+      {
+        "aliases": [
+          "Pinnale"
+        ],
+        "canonical": "Pinnale"
+      },
+      {
+        "aliases": [
+          "Ramayana 3D"
+        ],
+        "canonical": "Ramayana 3D"
+      },
+      {
+        "aliases": [
+          "Makkal Kaavalan"
+        ],
+        "canonical": "Makkal Kaavalan"
+      },
+      {
+        "aliases": [
+          "Thevar"
+        ],
+        "canonical": "Thevar"
       },
       {
         "aliases": [
@@ -1077,22 +1074,21 @@
       },
       {
         "aliases": [
+          "America Aavi"
+        ],
+        "canonical": "America Aavi"
+      },
+      {
+        "aliases": [
           "AOT"
         ],
         "canonical": "AOT"
       },
       {
         "aliases": [
-          "Thevar"
+          "Mayan"
         ],
-        "canonical": "Thevar"
-      },
-      {
-        "aliases": [
-          "Avengers: Doomsday",
-          "Avengers:Doomsday"
-        ],
-        "canonical": "Avengers:Doomsday"
+        "canonical": "Mayan"
       },
       {
         "aliases": [
@@ -1102,9 +1098,15 @@
       },
       {
         "aliases": [
-          "Ramayana"
+          "Ramayana: Part 1"
         ],
-        "canonical": "Ramayana"
+        "canonical": "Ramayana: Part 1"
+      },
+      {
+        "aliases": [
+          "Hail Mary"
+        ],
+        "canonical": "Hail Mary"
       }
     ]
   }
