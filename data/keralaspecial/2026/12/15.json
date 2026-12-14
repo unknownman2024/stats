@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "last_updated": "2026-12-13T20:28:37.965486+05:30",
+  "last_updated": "2026-12-14T11:04:14.127836+05:30",
   "movies": {
     "AOT": {
       "gross": 0,
@@ -191,26 +191,36 @@
       "tickets_sold": 0
     },
     "MAYAN Chapter 1": {
-      "gross": 0,
+      "gross": 1050,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
-          "breakdown": [],
-          "gross": 0,
-          "shows": 0,
-          "tickets_sold": 0
-        },
-        "without_gross": {
           "breakdown": [
             {
-              "gross": 0,
+              "gross": 300,
               "movie": "Mayan:Chapter 1",
               "screen": "SCREEN 1",
               "showid": "5833",
-              "tickets_sold": 0,
+              "tickets_sold": 2,
               "time": "11:00 AM",
               "venue": "Fairyland Cinemas"
             },
+            {
+              "gross": 750,
+              "movie": "Mayan Chapter 1",
+              "screen": "Dolby Atmos",
+              "showid": "6292",
+              "tickets_sold": 5,
+              "time": "06:30 PM",
+              "venue": "Girija Theatre"
+            }
+          ],
+          "gross": 1050,
+          "shows": 2,
+          "tickets_sold": 7
+        },
+        "without_gross": {
+          "breakdown": [
             {
               "gross": 0,
               "movie": "Mayan:Chapter 1",
@@ -273,19 +283,55 @@
               "tickets_sold": 0,
               "time": "08:30 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "MAYAN Chapter 1",
+              "screen": "Cinema-3",
+              "showid": "23812",
+              "tickets_sold": 0,
+              "time": "06:30 PM",
+              "venue": "Davis Theatre"
+            },
+            {
+              "gross": 0,
+              "movie": "MAYAN Chapter 1",
+              "screen": "Cinema-3",
+              "showid": "23813",
+              "tickets_sold": 0,
+              "time": "09:30 PM",
+              "venue": "Davis Theatre"
+            },
+            {
+              "gross": 0,
+              "movie": "Mayan Chapter 1",
+              "screen": "Dolby Atmos",
+              "showid": "6290",
+              "tickets_sold": 0,
+              "time": "12:00 PM",
+              "venue": "Girija Theatre"
             }
           ],
-          "shows": 8,
+          "shows": 10,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
         {
-          "gross": 0,
+          "gross": 750,
+          "movie": "Mayan Chapter 1",
+          "screen": "Dolby Atmos",
+          "showid": "6292",
+          "tickets_sold": 5,
+          "time": "06:30 PM",
+          "venue": "Girija Theatre"
+        },
+        {
+          "gross": 300,
           "movie": "Mayan:Chapter 1",
           "screen": "SCREEN 1",
           "showid": "5833",
-          "tickets_sold": 0,
+          "tickets_sold": 2,
           "time": "11:00 AM",
           "venue": "Fairyland Cinemas"
         },
@@ -351,10 +397,37 @@
           "tickets_sold": 0,
           "time": "08:30 PM",
           "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "MAYAN Chapter 1",
+          "screen": "Cinema-3",
+          "showid": "23812",
+          "tickets_sold": 0,
+          "time": "06:30 PM",
+          "venue": "Davis Theatre"
+        },
+        {
+          "gross": 0,
+          "movie": "MAYAN Chapter 1",
+          "screen": "Cinema-3",
+          "showid": "23813",
+          "tickets_sold": 0,
+          "time": "09:30 PM",
+          "venue": "Davis Theatre"
+        },
+        {
+          "gross": 0,
+          "movie": "Mayan Chapter 1",
+          "screen": "Dolby Atmos",
+          "showid": "6290",
+          "tickets_sold": 0,
+          "time": "12:00 PM",
+          "venue": "Girija Theatre"
         }
       ],
-      "shows": 8,
-      "tickets_sold": 0
+      "shows": 12,
+      "tickets_sold": 7
     },
     "Mayan Chapter 1": {
       "gross": 0,
@@ -1092,16 +1165,20 @@
     "merged_movies": [
       {
         "aliases": [
-          "Avengers: Doomsday",
-          "Avengers:Doomsday"
+          "MAYAN Chapter 1",
+          "Maayan - Chapter 1",
+          "Mayan Chapter 1",
+          "Mayan:Chapter 1"
         ],
-        "canonical": "Avengers:Doomsday"
+        "canonical": "MAYAN Chapter 1"
       },
       {
         "aliases": [
-          "Mayan"
+          "Mayan - Beyond The Shadows",
+          "Mayan Beyond The Shadows ",
+          "Mayan: Beyond the Shadows"
         ],
-        "canonical": "Mayan"
+        "canonical": "Mayan Beyond The Shadows "
       },
       {
         "aliases": [
@@ -1111,15 +1188,42 @@
       },
       {
         "aliases": [
-          "America Aavi"
-        ],
-        "canonical": "America Aavi"
-      },
-      {
-        "aliases": [
           "Cosmic Samson"
         ],
         "canonical": "Cosmic Samson"
+      },
+      {
+        "aliases": [
+          "Avengers: Doomsday",
+          "Avengers:Doomsday"
+        ],
+        "canonical": "Avengers:Doomsday"
+      },
+      {
+        "aliases": [
+          "Ramayana ( Malayalam )",
+          "Ramayana (Malayalam)"
+        ],
+        "canonical": "Ramayana (Malayalam)"
+      },
+      {
+        "aliases": [
+          "Mayan"
+        ],
+        "canonical": "Mayan"
+      },
+      {
+        "aliases": [
+          "Unknown"
+        ],
+        "canonical": "Unknown"
+      },
+      {
+        "aliases": [
+          "Pathira Kurukkan",
+          "Pathira Kutukkan"
+        ],
+        "canonical": "Pathira Kutukkan"
       },
       {
         "aliases": [
@@ -1129,44 +1233,9 @@
       },
       {
         "aliases": [
-          "Ramayana: Part 1"
+          "Ramayana 3D"
         ],
-        "canonical": "Ramayana: Part 1"
-      },
-      {
-        "aliases": [
-          "MAYAN Chapter 1",
-          "Maayan - Chapter 1",
-          "Mayan Chapter 1",
-          "Mayan:Chapter 1"
-        ],
-        "canonical": "Mayan:Chapter 1"
-      },
-      {
-        "aliases": [
-          "Pathira Kurukkan"
-        ],
-        "canonical": "Pathira Kurukkan"
-      },
-      {
-        "aliases": [
-          "Pinnale"
-        ],
-        "canonical": "Pinnale"
-      },
-      {
-        "aliases": [
-          "Mayan - Beyond The Shadows",
-          "Mayan Beyond The Shadows ",
-          "Mayan: Beyond the Shadows"
-        ],
-        "canonical": "Mayan: Beyond the Shadows"
-      },
-      {
-        "aliases": [
-          "Hail Mary"
-        ],
-        "canonical": "Hail Mary"
+        "canonical": "Ramayana 3D"
       },
       {
         "aliases": [
@@ -1182,21 +1251,40 @@
       },
       {
         "aliases": [
-          "Unknown"
+          "Magic Moment"
         ],
-        "canonical": "Unknown"
+        "canonical": "Magic Moment"
       },
       {
         "aliases": [
-          "Ramayana (Malayalam)"
+          "AOT- Aakasamlo Oka Tara",
+          "Aakasamlo Oka Tara"
         ],
-        "canonical": "Ramayana (Malayalam)"
+        "canonical": "Aakasamlo Oka Tara"
       },
       {
         "aliases": [
-          "AOT- Aakasamlo Oka Tara"
+          "Ramayana: Part 1"
         ],
-        "canonical": "AOT- Aakasamlo Oka Tara"
+        "canonical": "Ramayana: Part 1"
+      },
+      {
+        "aliases": [
+          "America Aavi"
+        ],
+        "canonical": "America Aavi"
+      },
+      {
+        "aliases": [
+          "Hail Mary"
+        ],
+        "canonical": "Hail Mary"
+      },
+      {
+        "aliases": [
+          "Makkal Kaavalan"
+        ],
+        "canonical": "Makkal Kaavalan"
       }
     ]
   }
