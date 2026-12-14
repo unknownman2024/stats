@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "last_updated": "2026-12-14T11:04:14.129810+05:30",
+  "last_updated": "2026-12-15T04:48:38.492548+05:30",
   "movies": {
     "AOT": {
       "gross": 450,
@@ -43,26 +43,36 @@
       "tickets_sold": 3
     },
     "Hail Mary": {
-      "gross": 0,
+      "gross": 1650,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
-          "breakdown": [],
-          "gross": 0,
-          "shows": 0,
-          "tickets_sold": 0
-        },
-        "without_gross": {
           "breakdown": [
             {
-              "gross": 0,
+              "gross": 1350,
               "movie": "Hail Mary",
               "screen": "Athulya",
               "showid": "10952",
-              "tickets_sold": 0,
+              "tickets_sold": 9,
               "time": "11:00 AM",
               "venue": "Aiswarya Cinemas"
             },
+            {
+              "gross": 300,
+              "movie": "Hail Mary",
+              "screen": "Dolby Atmos",
+              "showid": "6295",
+              "tickets_sold": 2,
+              "time": "03:00 PM",
+              "venue": "Girija Theatre"
+            }
+          ],
+          "gross": 1650,
+          "shows": 2,
+          "tickets_sold": 11
+        },
+        "without_gross": {
+          "breakdown": [
             {
               "gross": 0,
               "movie": "Hail Mary",
@@ -103,34 +113,34 @@
               "gross": 0,
               "movie": "Hail Mary",
               "screen": "Dolby Atmos",
-              "showid": "6295",
-              "tickets_sold": 0,
-              "time": "03:00 PM",
-              "venue": "Girija Theatre"
-            },
-            {
-              "gross": 0,
-              "movie": "Hail Mary",
-              "screen": "Dolby Atmos",
               "showid": "6297",
               "tickets_sold": 0,
               "time": "09:30 PM",
               "venue": "Girija Theatre"
             }
           ],
-          "shows": 7,
+          "shows": 5,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
         {
-          "gross": 0,
+          "gross": 1350,
           "movie": "Hail Mary",
           "screen": "Athulya",
           "showid": "10952",
-          "tickets_sold": 0,
+          "tickets_sold": 9,
           "time": "11:00 AM",
           "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 300,
+          "movie": "Hail Mary",
+          "screen": "Dolby Atmos",
+          "showid": "6295",
+          "tickets_sold": 2,
+          "time": "03:00 PM",
+          "venue": "Girija Theatre"
         },
         {
           "gross": 0,
@@ -172,15 +182,6 @@
           "gross": 0,
           "movie": "Hail Mary",
           "screen": "Dolby Atmos",
-          "showid": "6295",
-          "tickets_sold": 0,
-          "time": "03:00 PM",
-          "venue": "Girija Theatre"
-        },
-        {
-          "gross": 0,
-          "movie": "Hail Mary",
-          "screen": "Dolby Atmos",
           "showid": "6297",
           "tickets_sold": 0,
           "time": "09:30 PM",
@@ -188,7 +189,7 @@
         }
       ],
       "shows": 7,
-      "tickets_sold": 0
+      "tickets_sold": 11
     },
     "MAYAN Chapter 1": {
       "gross": 0,
@@ -852,9 +853,18 @@
               "tickets_sold": 0,
               "time": "08:30 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Namit Malhotras Ramayana",
+              "screen": "Athulya",
+              "showid": "11003",
+              "tickets_sold": 0,
+              "time": "02:00 PM",
+              "venue": "Aiswarya Cinemas"
             }
           ],
-          "shows": 1,
+          "shows": 2,
           "tickets_sold": 0
         }
       },
@@ -867,9 +877,18 @@
           "tickets_sold": 0,
           "time": "08:30 PM",
           "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Namit Malhotras Ramayana",
+          "screen": "Athulya",
+          "showid": "11003",
+          "tickets_sold": 0,
+          "time": "02:00 PM",
+          "venue": "Aiswarya Cinemas"
         }
       ],
-      "shows": 1,
+      "shows": 2,
       "tickets_sold": 0
     },
     "PAATHIRA KURUKAN": {
@@ -1163,12 +1182,44 @@
     "merged_movies": [
       {
         "aliases": [
+          "Hail Mary"
+        ],
+        "canonical": "Hail Mary"
+      },
+      {
+        "aliases": [
+          "Avengers: Doomsday",
+          "Avengers: Doomsday 3D",
+          "Avengers:Doomsday"
+        ],
+        "canonical": "Avengers:Doomsday"
+      },
+      {
+        "aliases": [
+          "Makkal Kaavalan"
+        ],
+        "canonical": "Makkal Kaavalan"
+      },
+      {
+        "aliases": [
           "MAYAN Chapter 1",
           "Maayan - Chapter 1",
           "Mayan Chapter 1",
           "Mayan:Chapter 1"
         ],
-        "canonical": "MAYAN Chapter 1"
+        "canonical": "Mayan:Chapter 1"
+      },
+      {
+        "aliases": [
+          "Thevar"
+        ],
+        "canonical": "Thevar"
+      },
+      {
+        "aliases": [
+          "Namit Malhotras Ramayana"
+        ],
+        "canonical": "Namit Malhotras Ramayana"
       },
       {
         "aliases": [
@@ -1180,85 +1231,10 @@
       },
       {
         "aliases": [
-          "Ramayana"
-        ],
-        "canonical": "Ramayana"
-      },
-      {
-        "aliases": [
-          "Cosmic Samson"
-        ],
-        "canonical": "Cosmic Samson"
-      },
-      {
-        "aliases": [
-          "Avengers: Doomsday",
-          "Avengers:Doomsday"
-        ],
-        "canonical": "Avengers:Doomsday"
-      },
-      {
-        "aliases": [
           "Ramayana ( Malayalam )",
           "Ramayana (Malayalam)"
         ],
         "canonical": "Ramayana (Malayalam)"
-      },
-      {
-        "aliases": [
-          "Mayan"
-        ],
-        "canonical": "Mayan"
-      },
-      {
-        "aliases": [
-          "Unknown"
-        ],
-        "canonical": "Unknown"
-      },
-      {
-        "aliases": [
-          "Pathira Kurukkan",
-          "Pathira Kutukkan"
-        ],
-        "canonical": "Pathira Kutukkan"
-      },
-      {
-        "aliases": [
-          "Thevar"
-        ],
-        "canonical": "Thevar"
-      },
-      {
-        "aliases": [
-          "Ramayana 3D"
-        ],
-        "canonical": "Ramayana 3D"
-      },
-      {
-        "aliases": [
-          "Namit Malhotras Ramayana"
-        ],
-        "canonical": "Namit Malhotras Ramayana"
-      },
-      {
-        "aliases": [
-          "AOT"
-        ],
-        "canonical": "AOT"
-      },
-      {
-        "aliases": [
-          "Magic Moment"
-        ],
-        "canonical": "Magic Moment"
-      },
-      {
-        "aliases": [
-          "AOT- Aakasamlo Oka Tara",
-          "Aakasamlo Oka Tara"
-        ],
-        "canonical": "Aakasamlo Oka Tara"
       },
       {
         "aliases": [
@@ -1274,15 +1250,39 @@
       },
       {
         "aliases": [
-          "Hail Mary"
+          "Aakasamlo Oka Tara"
         ],
-        "canonical": "Hail Mary"
+        "canonical": "Aakasamlo Oka Tara"
       },
       {
         "aliases": [
-          "Makkal Kaavalan"
+          "Pathira Kurukkan"
         ],
-        "canonical": "Makkal Kaavalan"
+        "canonical": "Pathira Kurukkan"
+      },
+      {
+        "aliases": [
+          "Ramayana 3D"
+        ],
+        "canonical": "Ramayana 3D"
+      },
+      {
+        "aliases": [
+          "Dune: Part Three"
+        ],
+        "canonical": "Dune: Part Three"
+      },
+      {
+        "aliases": [
+          "Ramayana"
+        ],
+        "canonical": "Ramayana"
+      },
+      {
+        "aliases": [
+          "Mayan"
+        ],
+        "canonical": "Mayan"
       }
     ]
   }
