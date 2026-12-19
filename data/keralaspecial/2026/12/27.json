@@ -1,13 +1,22 @@
 {
   "date": "2026-12-27",
-  "last_updated": "2026-12-19T09:48:08.623621+05:30",
+  "last_updated": "2026-12-19T15:46:15.355681+05:30",
   "movies": {
     "Athimanoharam": {
-      "gross": 20250,
+      "gross": 29400,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
           "breakdown": [
+            {
+              "gross": 8850,
+              "movie": "Athimanoharam",
+              "screen": null,
+              "showid": "21052",
+              "tickets_sold": 59,
+              "time": "05:00 PM",
+              "venue": "Puthet Cinemas"
+            },
             {
               "gross": 2100,
               "movie": "Athimanoharam",
@@ -36,12 +45,21 @@
               "venue": "Davis Theatre"
             },
             {
-              "gross": 1950,
+              "gross": 2250,
               "movie": "Athimanoharam",
               "screen": null,
               "showid": "21050",
-              "tickets_sold": 13,
+              "tickets_sold": 15,
               "time": "10:00 AM",
+              "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 2700,
+              "movie": "Athimanoharam",
+              "screen": null,
+              "showid": "21051",
+              "tickets_sold": 18,
+              "time": "01:30 PM",
               "venue": "Puthet Cinemas"
             },
             {
@@ -54,40 +72,22 @@
               "venue": "Davis Theatre"
             },
             {
-              "gross": 5100,
-              "movie": "Athimanoharam",
-              "screen": null,
-              "showid": "21052",
-              "tickets_sold": 34,
-              "time": "05:00 PM",
-              "venue": "Puthet Cinemas"
-            },
-            {
-              "gross": 1200,
+              "gross": 2550,
               "movie": "Athimanoharam",
               "screen": null,
               "showid": "21053",
-              "tickets_sold": 8,
+              "tickets_sold": 17,
               "time": "08:30 PM",
               "venue": "Puthet Cinemas"
             },
             {
-              "gross": 1050,
+              "gross": 2700,
               "movie": "Athimanoharam",
               "screen": "Dolby Atmos",
               "showid": "6321",
-              "tickets_sold": 7,
+              "tickets_sold": 18,
               "time": "06:30 PM",
               "venue": "Girija Theatre"
-            },
-            {
-              "gross": 1950,
-              "movie": "Athimanoharam",
-              "screen": null,
-              "showid": "21051",
-              "tickets_sold": 13,
-              "time": "01:30 PM",
-              "venue": "Puthet Cinemas"
             },
             {
               "gross": 600,
@@ -106,11 +106,29 @@
               "tickets_sold": 4,
               "time": "11:30 AM",
               "venue": "Girija Theatre"
+            },
+            {
+              "gross": 1200,
+              "movie": "Athimanoharam",
+              "screen": "Aiswarya",
+              "showid": "11137",
+              "tickets_sold": 8,
+              "time": "02:15 PM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 150,
+              "movie": "Athimanoharam",
+              "screen": "Dolby Atmos",
+              "showid": "6320",
+              "tickets_sold": 1,
+              "time": "03:00 PM",
+              "venue": "Girija Theatre"
             }
           ],
-          "gross": 20250,
-          "shows": 11,
-          "tickets_sold": 135
+          "gross": 29400,
+          "shows": 13,
+          "tickets_sold": 196
         },
         "without_gross": {
           "breakdown": [
@@ -136,28 +154,10 @@
               "gross": 0,
               "movie": "Athimanoharam",
               "screen": "Aiswarya",
-              "showid": "11137",
-              "tickets_sold": 0,
-              "time": "02:15 PM",
-              "venue": "Aiswarya Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "Athimanoharam",
-              "screen": "Aiswarya",
               "showid": "11138",
               "tickets_sold": 0,
               "time": "05:45 PM",
               "venue": "Aiswarya Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "Athimanoharam",
-              "screen": "Dolby Atmos",
-              "showid": "6320",
-              "tickets_sold": 0,
-              "time": "03:00 PM",
-              "venue": "Girija Theatre"
             },
             {
               "gross": 0,
@@ -169,18 +169,54 @@
               "venue": "Girija Theatre"
             }
           ],
-          "shows": 6,
+          "shows": 4,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
         {
-          "gross": 5100,
+          "gross": 8850,
           "movie": "Athimanoharam",
           "screen": null,
           "showid": "21052",
-          "tickets_sold": 34,
+          "tickets_sold": 59,
           "time": "05:00 PM",
+          "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 2700,
+          "movie": "Athimanoharam",
+          "screen": null,
+          "showid": "21051",
+          "tickets_sold": 18,
+          "time": "01:30 PM",
+          "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 2700,
+          "movie": "Athimanoharam",
+          "screen": "Dolby Atmos",
+          "showid": "6321",
+          "tickets_sold": 18,
+          "time": "06:30 PM",
+          "venue": "Girija Theatre"
+        },
+        {
+          "gross": 2550,
+          "movie": "Athimanoharam",
+          "screen": null,
+          "showid": "21053",
+          "tickets_sold": 17,
+          "time": "08:30 PM",
+          "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 2250,
+          "movie": "Athimanoharam",
+          "screen": null,
+          "showid": "21050",
+          "tickets_sold": 15,
+          "time": "10:00 AM",
           "venue": "Puthet Cinemas"
         },
         {
@@ -211,24 +247,6 @@
           "venue": "Davis Theatre"
         },
         {
-          "gross": 1950,
-          "movie": "Athimanoharam",
-          "screen": null,
-          "showid": "21050",
-          "tickets_sold": 13,
-          "time": "10:00 AM",
-          "venue": "Puthet Cinemas"
-        },
-        {
-          "gross": 1950,
-          "movie": "Athimanoharam",
-          "screen": null,
-          "showid": "21051",
-          "tickets_sold": 13,
-          "time": "01:30 PM",
-          "venue": "Puthet Cinemas"
-        },
-        {
           "gross": 1800,
           "movie": "Athimanoharam",
           "screen": "Cinema-1",
@@ -240,20 +258,11 @@
         {
           "gross": 1200,
           "movie": "Athimanoharam",
-          "screen": null,
-          "showid": "21053",
+          "screen": "Aiswarya",
+          "showid": "11137",
           "tickets_sold": 8,
-          "time": "08:30 PM",
-          "venue": "Puthet Cinemas"
-        },
-        {
-          "gross": 1050,
-          "movie": "Athimanoharam",
-          "screen": "Dolby Atmos",
-          "showid": "6321",
-          "tickets_sold": 7,
-          "time": "06:30 PM",
-          "venue": "Girija Theatre"
+          "time": "02:15 PM",
+          "venue": "Aiswarya Cinemas"
         },
         {
           "gross": 600,
@@ -271,6 +280,15 @@
           "showid": "6319",
           "tickets_sold": 4,
           "time": "11:30 AM",
+          "venue": "Girija Theatre"
+        },
+        {
+          "gross": 150,
+          "movie": "Athimanoharam",
+          "screen": "Dolby Atmos",
+          "showid": "6320",
+          "tickets_sold": 1,
+          "time": "03:00 PM",
           "venue": "Girija Theatre"
         },
         {
@@ -295,28 +313,10 @@
           "gross": 0,
           "movie": "Athimanoharam",
           "screen": "Aiswarya",
-          "showid": "11137",
-          "tickets_sold": 0,
-          "time": "02:15 PM",
-          "venue": "Aiswarya Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "Athimanoharam",
-          "screen": "Aiswarya",
           "showid": "11138",
           "tickets_sold": 0,
           "time": "05:45 PM",
           "venue": "Aiswarya Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "Athimanoharam",
-          "screen": "Dolby Atmos",
-          "showid": "6320",
-          "tickets_sold": 0,
-          "time": "03:00 PM",
-          "venue": "Girija Theatre"
         },
         {
           "gross": 0,
@@ -329,26 +329,16 @@
         }
       ],
       "shows": 17,
-      "tickets_sold": 135
+      "tickets_sold": 196
     }
   },
   "verification": {
     "merged_movies": [
       {
         "aliases": [
-          "Avengers Doomsday 3D",
-          "Avengers: Doomsday",
-          "Avengers: Doomsday ( TAMIL )",
-          "Avengers: Doomsday 3D",
-          "Avengers:Doomsday"
+          "Mayan"
         ],
-        "canonical": "Avengers:Doomsday"
-      },
-      {
-        "aliases": [
-          "Love Bite"
-        ],
-        "canonical": "Love Bite"
+        "canonical": "Mayan"
       },
       {
         "aliases": [
@@ -360,15 +350,30 @@
       },
       {
         "aliases": [
+          "Avengers Doomsday 3D",
+          "Avengers: Doomsday",
+          "Avengers: Doomsday 3D",
+          "Avengers:Doomsday"
+        ],
+        "canonical": "Avengers:Doomsday"
+      },
+      {
+        "aliases": [
+          "Athimanoharam"
+        ],
+        "canonical": "Athimanoharam"
+      },
+      {
+        "aliases": [
           "Avengers: Doomsday (Infinity Vision)"
         ],
         "canonical": "Avengers: Doomsday (Infinity Vision)"
       },
       {
         "aliases": [
-          "Hail Mary"
+          "Avengers: Doomsday ( TAMIL )"
         ],
-        "canonical": "Hail Mary"
+        "canonical": "Avengers: Doomsday ( TAMIL )"
       },
       {
         "aliases": [
@@ -379,30 +384,30 @@
       },
       {
         "aliases": [
-          "MAYAN Chapter 1",
-          "Maayan - Chapter 1",
-          "Mayan Chapter 1",
-          "Mayan:Chapter 1"
-        ],
-        "canonical": "Mayan Chapter 1"
-      },
-      {
-        "aliases": [
-          "Mayan"
-        ],
-        "canonical": "Mayan"
-      },
-      {
-        "aliases": [
           "Unknown"
         ],
         "canonical": "Unknown"
       },
       {
         "aliases": [
-          "Athimanoharam"
+          "MAYAN Chapter 1",
+          "Maayan - Chapter 1",
+          "Mayan Chapter 1",
+          "Mayan:Chapter 1"
         ],
-        "canonical": "Athimanoharam"
+        "canonical": "Mayan:Chapter 1"
+      },
+      {
+        "aliases": [
+          "Hail Mary"
+        ],
+        "canonical": "Hail Mary"
+      },
+      {
+        "aliases": [
+          "Love Bite"
+        ],
+        "canonical": "Love Bite"
       }
     ]
   }
