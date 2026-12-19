@@ -1,9 +1,9 @@
 {
   "date": "2026-12-25",
-  "last_updated": "2026-12-20T00:47:16.449966+05:30",
+  "last_updated": "2026-12-20T04:00:13.710848+05:30",
   "movies": {
     "Athimanoharam": {
-      "gross": 154950,
+      "gross": 156150,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
@@ -18,12 +18,21 @@
               "venue": "Puthet Cinemas"
             },
             {
-              "gross": 20550,
+              "gross": 21150,
               "movie": "Athimanoharam",
               "screen": null,
               "showid": "21043",
-              "tickets_sold": 137,
+              "tickets_sold": 141,
               "time": "08:30 PM",
+              "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 20250,
+              "movie": "Athimanoharam",
+              "screen": null,
+              "showid": "21041",
+              "tickets_sold": 135,
+              "time": "01:30 PM",
               "venue": "Puthet Cinemas"
             },
             {
@@ -36,15 +45,6 @@
               "venue": "Girija Theatre"
             },
             {
-              "gross": 19650,
-              "movie": "Athimanoharam",
-              "screen": null,
-              "showid": "21041",
-              "tickets_sold": 131,
-              "time": "01:30 PM",
-              "venue": "Puthet Cinemas"
-            },
-            {
               "gross": 16800,
               "movie": "Athimanoharam",
               "screen": null,
@@ -52,15 +52,6 @@
               "tickets_sold": 112,
               "time": "10:00 AM",
               "venue": "Puthet Cinemas"
-            },
-            {
-              "gross": 7350,
-              "movie": "Athimanoharam",
-              "screen": "Cinema-1",
-              "showid": "23864",
-              "tickets_sold": 49,
-              "time": "03:00 PM",
-              "venue": "Davis Theatre"
             },
             {
               "gross": 9450,
@@ -81,13 +72,13 @@
               "venue": "Davis Theatre"
             },
             {
-              "gross": 5550,
+              "gross": 7350,
               "movie": "Athimanoharam",
-              "screen": "Dolby Atmos",
-              "showid": "6314",
-              "tickets_sold": 37,
-              "time": "10:00 PM",
-              "venue": "Girija Theatre"
+              "screen": "Cinema-1",
+              "showid": "23864",
+              "tickets_sold": 49,
+              "time": "03:00 PM",
+              "venue": "Davis Theatre"
             },
             {
               "gross": 6000,
@@ -96,6 +87,15 @@
               "showid": "6312",
               "tickets_sold": 40,
               "time": "03:00 PM",
+              "venue": "Girija Theatre"
+            },
+            {
+              "gross": 5550,
+              "movie": "Athimanoharam",
+              "screen": "Dolby Atmos",
+              "showid": "6314",
+              "tickets_sold": 37,
+              "time": "10:00 PM",
               "venue": "Girija Theatre"
             },
             {
@@ -162,9 +162,9 @@
               "venue": "Aiswarya Cinemas"
             }
           ],
-          "gross": 154950,
+          "gross": 156150,
           "shows": 17,
-          "tickets_sold": 1033
+          "tickets_sold": 1041
         },
         "without_gross": {
           "breakdown": [],
@@ -183,20 +183,20 @@
           "venue": "Puthet Cinemas"
         },
         {
-          "gross": 20550,
+          "gross": 21150,
           "movie": "Athimanoharam",
           "screen": null,
           "showid": "21043",
-          "tickets_sold": 137,
+          "tickets_sold": 141,
           "time": "08:30 PM",
           "venue": "Puthet Cinemas"
         },
         {
-          "gross": 19650,
+          "gross": 20250,
           "movie": "Athimanoharam",
           "screen": null,
           "showid": "21041",
-          "tickets_sold": 131,
+          "tickets_sold": 135,
           "time": "01:30 PM",
           "venue": "Puthet Cinemas"
         },
@@ -328,11 +328,39 @@
         }
       ],
       "shows": 17,
-      "tickets_sold": 1033
+      "tickets_sold": 1041
     }
   },
   "verification": {
     "merged_movies": [
+      {
+        "aliases": [
+          "Unknown"
+        ],
+        "canonical": "Unknown"
+      },
+      {
+        "aliases": [
+          "Avengers Doomsday 3D",
+          "Avengers: Doomsday",
+          "Avengers: Doomsday 3D",
+          "Avengers:Doomsday"
+        ],
+        "canonical": "Avengers:Doomsday"
+      },
+      {
+        "aliases": [
+          "Mayan Beyond The Shadows ",
+          "Mayan: Beyond the Shadows"
+        ],
+        "canonical": "Mayan Beyond The Shadows "
+      },
+      {
+        "aliases": [
+          "Avengers: Doomsday ( TAMIL )"
+        ],
+        "canonical": "Avengers: Doomsday ( TAMIL )"
+      },
       {
         "aliases": [
           "MAYAN Chapter 1",
@@ -350,6 +378,30 @@
       },
       {
         "aliases": [
+          "King"
+        ],
+        "canonical": "King"
+      },
+      {
+        "aliases": [
+          "Mayan"
+        ],
+        "canonical": "Mayan"
+      },
+      {
+        "aliases": [
+          "Athimanoharam"
+        ],
+        "canonical": "Athimanoharam"
+      },
+      {
+        "aliases": [
+          "Love Bite"
+        ],
+        "canonical": "Love Bite"
+      },
+      {
+        "aliases": [
           "DUNE Part Three",
           "Dune : Part Three",
           "Dune: Part Three"
@@ -361,58 +413,6 @@
           "Hail Mary"
         ],
         "canonical": "Hail Mary"
-      },
-      {
-        "aliases": [
-          "Avengers Doomsday 3D",
-          "Avengers: Doomsday",
-          "Avengers: Doomsday 3D",
-          "Avengers:Doomsday"
-        ],
-        "canonical": "Avengers:Doomsday"
-      },
-      {
-        "aliases": [
-          "Athimanoharam"
-        ],
-        "canonical": "Athimanoharam"
-      },
-      {
-        "aliases": [
-          "Avengers: Doomsday ( TAMIL )"
-        ],
-        "canonical": "Avengers: Doomsday ( TAMIL )"
-      },
-      {
-        "aliases": [
-          "Mayan"
-        ],
-        "canonical": "Mayan"
-      },
-      {
-        "aliases": [
-          "Unknown"
-        ],
-        "canonical": "Unknown"
-      },
-      {
-        "aliases": [
-          "Mayan Beyond The Shadows ",
-          "Mayan: Beyond the Shadows"
-        ],
-        "canonical": "Mayan Beyond The Shadows "
-      },
-      {
-        "aliases": [
-          "Love Bite"
-        ],
-        "canonical": "Love Bite"
-      },
-      {
-        "aliases": [
-          "King"
-        ],
-        "canonical": "King"
       }
     ]
   }
