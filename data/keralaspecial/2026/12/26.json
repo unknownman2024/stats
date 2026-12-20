@@ -1,9 +1,9 @@
 {
   "date": "2026-12-26",
-  "last_updated": "2026-12-20T04:00:13.711465+05:30",
+  "last_updated": "2026-12-20T06:53:35.255890+05:30",
   "movies": {
     "Athimanoharam": {
-      "gross": 73650,
+      "gross": 75150,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
@@ -72,11 +72,11 @@
               "venue": "Davis Theatre"
             },
             {
-              "gross": 3300,
+              "gross": 3900,
               "movie": "Athimanoharam",
               "screen": "Aiswarya",
               "showid": "11134",
-              "tickets_sold": 22,
+              "tickets_sold": 26,
               "time": "05:45 PM",
               "venue": "Aiswarya Cinemas"
             },
@@ -99,11 +99,11 @@
               "venue": "Aiswarya Cinemas"
             },
             {
-              "gross": 2250,
+              "gross": 3150,
               "movie": "Athimanoharam",
               "screen": null,
               "showid": "21049",
-              "tickets_sold": 15,
+              "tickets_sold": 21,
               "time": "11:55 PM",
               "venue": "Puthet Cinemas"
             },
@@ -153,9 +153,9 @@
               "venue": "Davis Theatre"
             }
           ],
-          "gross": 73650,
+          "gross": 75150,
           "shows": 16,
-          "tickets_sold": 491
+          "tickets_sold": 501
         },
         "without_gross": {
           "breakdown": [
@@ -229,6 +229,15 @@
           "venue": "Girija Theatre"
         },
         {
+          "gross": 3900,
+          "movie": "Athimanoharam",
+          "screen": "Aiswarya",
+          "showid": "11134",
+          "tickets_sold": 26,
+          "time": "05:45 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
           "gross": 3300,
           "movie": "Athimanoharam",
           "screen": "Cinema-1",
@@ -238,13 +247,13 @@
           "venue": "Davis Theatre"
         },
         {
-          "gross": 3300,
+          "gross": 3150,
           "movie": "Athimanoharam",
-          "screen": "Aiswarya",
-          "showid": "11134",
-          "tickets_sold": 22,
-          "time": "05:45 PM",
-          "venue": "Aiswarya Cinemas"
+          "screen": null,
+          "showid": "21049",
+          "tickets_sold": 21,
+          "time": "11:55 PM",
+          "venue": "Puthet Cinemas"
         },
         {
           "gross": 2400,
@@ -263,15 +272,6 @@
           "tickets_sold": 16,
           "time": "02:15 PM",
           "venue": "Aiswarya Cinemas"
-        },
-        {
-          "gross": 2250,
-          "movie": "Athimanoharam",
-          "screen": null,
-          "showid": "21049",
-          "tickets_sold": 15,
-          "time": "11:55 PM",
-          "venue": "Puthet Cinemas"
         },
         {
           "gross": 1650,
@@ -329,77 +329,17 @@
         }
       ],
       "shows": 17,
-      "tickets_sold": 491
+      "tickets_sold": 501
     }
   },
   "verification": {
     "merged_movies": [
       {
         "aliases": [
-          "Unknown"
-        ],
-        "canonical": "Unknown"
-      },
-      {
-        "aliases": [
-          "Avengers Doomsday 3D",
-          "Avengers: Doomsday",
-          "Avengers: Doomsday 3D",
-          "Avengers:Doomsday"
-        ],
-        "canonical": "Avengers:Doomsday"
-      },
-      {
-        "aliases": [
           "Mayan Beyond The Shadows ",
           "Mayan: Beyond the Shadows"
         ],
-        "canonical": "Mayan Beyond The Shadows "
-      },
-      {
-        "aliases": [
-          "Avengers: Doomsday ( TAMIL )"
-        ],
-        "canonical": "Avengers: Doomsday ( TAMIL )"
-      },
-      {
-        "aliases": [
-          "MAYAN Chapter 1",
-          "Maayan - Chapter 1",
-          "Mayan Chapter 1",
-          "Mayan:Chapter 1"
-        ],
-        "canonical": "Mayan Chapter 1"
-      },
-      {
-        "aliases": [
-          "Avengers: Doomsday (Infinity Vision)"
-        ],
-        "canonical": "Avengers: Doomsday (Infinity Vision)"
-      },
-      {
-        "aliases": [
-          "King"
-        ],
-        "canonical": "King"
-      },
-      {
-        "aliases": [
-          "Mayan"
-        ],
-        "canonical": "Mayan"
-      },
-      {
-        "aliases": [
-          "Athimanoharam"
-        ],
-        "canonical": "Athimanoharam"
-      },
-      {
-        "aliases": [
-          "Love Bite"
-        ],
-        "canonical": "Love Bite"
+        "canonical": "Mayan: Beyond the Shadows"
       },
       {
         "aliases": [
@@ -411,9 +351,64 @@
       },
       {
         "aliases": [
+          "Love Bite"
+        ],
+        "canonical": "Love Bite"
+      },
+      {
+        "aliases": [
+          "Unknown"
+        ],
+        "canonical": "Unknown"
+      },
+      {
+        "aliases": [
+          "MAYAN Chapter 1",
+          "Maayan - Chapter 1",
+          "Mayan Chapter 1",
+          "Mayan:Chapter 1"
+        ],
+        "canonical": "MAYAN Chapter 1"
+      },
+      {
+        "aliases": [
+          "King"
+        ],
+        "canonical": "King"
+      },
+      {
+        "aliases": [
+          "Avengers Doomsday 3D",
+          "Avengers: Doomsday",
+          "Avengers: Doomsday ( TAMIL )",
+          "Avengers: Doomsday 3D",
+          "Avengers:Doomsday"
+        ],
+        "canonical": "Avengers:Doomsday"
+      },
+      {
+        "aliases": [
+          "Mayan"
+        ],
+        "canonical": "Mayan"
+      },
+      {
+        "aliases": [
+          "Avengers: Doomsday (Infinity Vision)"
+        ],
+        "canonical": "Avengers: Doomsday (Infinity Vision)"
+      },
+      {
+        "aliases": [
           "Hail Mary"
         ],
         "canonical": "Hail Mary"
+      },
+      {
+        "aliases": [
+          "Athimanoharam"
+        ],
+        "canonical": "Athimanoharam"
       }
     ]
   }
