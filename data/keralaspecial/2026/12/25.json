@@ -1,9 +1,9 @@
 {
   "date": "2026-12-25",
-  "last_updated": "2026-12-20T23:41:40.313382+05:30",
+  "last_updated": "2026-12-21T03:23:51.643084+05:30",
   "movies": {
     "Athimanoharam": {
-      "gross": 219000,
+      "gross": 220200,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
@@ -18,15 +18,6 @@
               "venue": "Puthet Cinemas"
             },
             {
-              "gross": 23400,
-              "movie": "Athimanoharam",
-              "screen": null,
-              "showid": "21041",
-              "tickets_sold": 156,
-              "time": "01:30 PM",
-              "venue": "Puthet Cinemas"
-            },
-            {
               "gross": 24300,
               "movie": "Athimanoharam",
               "screen": "Dolby Atmos",
@@ -34,6 +25,15 @@
               "tickets_sold": 162,
               "time": "06:30 PM",
               "venue": "Girija Theatre"
+            },
+            {
+              "gross": 23400,
+              "movie": "Athimanoharam",
+              "screen": null,
+              "showid": "21041",
+              "tickets_sold": 156,
+              "time": "01:30 PM",
+              "venue": "Puthet Cinemas"
             },
             {
               "gross": 23400,
@@ -90,24 +90,6 @@
               "venue": "Girija Theatre"
             },
             {
-              "gross": 8250,
-              "movie": "Athimanoharam",
-              "screen": "Cinema-1",
-              "showid": "23865",
-              "tickets_sold": 55,
-              "time": "06:30 PM",
-              "venue": "Davis Theatre"
-            },
-            {
-              "gross": 7800,
-              "movie": "Athimanoharam",
-              "screen": "Cinema-1",
-              "showid": "23864",
-              "tickets_sold": 52,
-              "time": "03:00 PM",
-              "venue": "Davis Theatre"
-            },
-            {
               "gross": 9450,
               "movie": "Athimanoharam",
               "screen": "Dolby Atmos",
@@ -117,12 +99,21 @@
               "venue": "Girija Theatre"
             },
             {
-              "gross": 4800,
+              "gross": 8250,
               "movie": "Athimanoharam",
               "screen": "Cinema-1",
-              "showid": "23863",
-              "tickets_sold": 32,
-              "time": "11:30 AM",
+              "showid": "23865",
+              "tickets_sold": 55,
+              "time": "06:30 PM",
+              "venue": "Davis Theatre"
+            },
+            {
+              "gross": 9000,
+              "movie": "Athimanoharam",
+              "screen": "Cinema-1",
+              "showid": "23864",
+              "tickets_sold": 60,
+              "time": "03:00 PM",
               "venue": "Davis Theatre"
             },
             {
@@ -132,6 +123,15 @@
               "showid": "23866",
               "tickets_sold": 42,
               "time": "10:15 PM",
+              "venue": "Davis Theatre"
+            },
+            {
+              "gross": 4800,
+              "movie": "Athimanoharam",
+              "screen": "Cinema-1",
+              "showid": "23863",
+              "tickets_sold": 32,
+              "time": "11:30 AM",
               "venue": "Davis Theatre"
             },
             {
@@ -162,9 +162,9 @@
               "venue": "Girija Theatre"
             }
           ],
-          "gross": 219000,
+          "gross": 220200,
           "shows": 17,
-          "tickets_sold": 1460
+          "tickets_sold": 1468
         },
         "without_gross": {
           "breakdown": [],
@@ -264,21 +264,21 @@
           "venue": "Girija Theatre"
         },
         {
+          "gross": 9000,
+          "movie": "Athimanoharam",
+          "screen": "Cinema-1",
+          "showid": "23864",
+          "tickets_sold": 60,
+          "time": "03:00 PM",
+          "venue": "Davis Theatre"
+        },
+        {
           "gross": 8250,
           "movie": "Athimanoharam",
           "screen": "Cinema-1",
           "showid": "23865",
           "tickets_sold": 55,
           "time": "06:30 PM",
-          "venue": "Davis Theatre"
-        },
-        {
-          "gross": 7800,
-          "movie": "Athimanoharam",
-          "screen": "Cinema-1",
-          "showid": "23864",
-          "tickets_sold": 52,
-          "time": "03:00 PM",
           "venue": "Davis Theatre"
         },
         {
@@ -328,13 +328,14 @@
         }
       ],
       "shows": 17,
-      "tickets_sold": 1460
+      "tickets_sold": 1468
     }
   },
   "verification": {
     "merged_movies": [
       {
         "aliases": [
+          "Avengers Doomsday 3D",
           "Avengers: Doomsday",
           "Avengers: Doomsday ( TAMIL )",
           "Avengers: Doomsday 3D",
@@ -345,10 +346,25 @@
       {
         "aliases": [
           "MAYAN Chapter 1",
+          "Maayan - Chapter 1",
           "Mayan Chapter 1",
           "Mayan:Chapter 1"
         ],
-        "canonical": "MAYAN Chapter 1"
+        "canonical": "Mayan:Chapter 1"
+      },
+      {
+        "aliases": [
+          "Unknown"
+        ],
+        "canonical": "Unknown"
+      },
+      {
+        "aliases": [
+          "DUNE Part Three",
+          "Dune : Part Three",
+          "Dune: Part Three"
+        ],
+        "canonical": "DUNE Part Three"
       },
       {
         "aliases": [
@@ -358,15 +374,28 @@
       },
       {
         "aliases": [
-          "Mayan"
-        ],
-        "canonical": "Mayan"
-      },
-      {
-        "aliases": [
           "King"
         ],
         "canonical": "King"
+      },
+      {
+        "aliases": [
+          "Mayan Beyond The Shadows ",
+          "Mayan: Beyond the Shadows"
+        ],
+        "canonical": "Mayan Beyond The Shadows "
+      },
+      {
+        "aliases": [
+          "Avengers: Doomsday (Infinity Vision)"
+        ],
+        "canonical": "Avengers: Doomsday (Infinity Vision)"
+      },
+      {
+        "aliases": [
+          "Mayan"
+        ],
+        "canonical": "Mayan"
       },
       {
         "aliases": [
@@ -379,18 +408,6 @@
           "Athimanoharam"
         ],
         "canonical": "Athimanoharam"
-      },
-      {
-        "aliases": [
-          "Unknown"
-        ],
-        "canonical": "Unknown"
-      },
-      {
-        "aliases": [
-          "Dune: Part Three"
-        ],
-        "canonical": "Dune: Part Three"
       }
     ]
   }

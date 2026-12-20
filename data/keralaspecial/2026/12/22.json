@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "last_updated": "2026-12-20T23:41:40.315207+05:30",
+  "last_updated": "2026-12-21T03:23:51.645668+05:30",
   "movies": {
     "Avengers: Doomsday": {
       "gross": 17550,
@@ -212,15 +212,6 @@
               "venue": "Aiswarya Cinemas"
             },
             {
-              "gross": 1050,
-              "movie": "Avengers:Doomsday",
-              "screen": "SCREEN 3",
-              "showid": "5976",
-              "tickets_sold": 7,
-              "time": "02:15 PM",
-              "venue": "Fairyland Cinemas"
-            },
-            {
               "gross": 1350,
               "movie": "Avengers: Doomsday",
               "screen": null,
@@ -228,6 +219,15 @@
               "tickets_sold": 9,
               "time": "08:15 PM",
               "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 1050,
+              "movie": "Avengers:Doomsday",
+              "screen": "SCREEN 3",
+              "showid": "5976",
+              "tickets_sold": 7,
+              "time": "02:15 PM",
+              "venue": "Fairyland Cinemas"
             },
             {
               "gross": 300,
@@ -1444,14 +1444,24 @@
       "tickets_sold": 0
     },
     "Mayan:Chapter 1": {
-      "gross": 0,
+      "gross": 150,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
-          "breakdown": [],
-          "gross": 0,
-          "shows": 0,
-          "tickets_sold": 0
+          "breakdown": [
+            {
+              "gross": 150,
+              "movie": "MAYAN Chapter 1",
+              "screen": "Screen-1",
+              "showid": "11107",
+              "tickets_sold": 1,
+              "time": "01:45 PM",
+              "venue": "Aiswarya Cinemas"
+            }
+          ],
+          "gross": 150,
+          "shows": 1,
+          "tickets_sold": 1
         },
         "without_gross": {
           "breakdown": [
@@ -1504,15 +1514,6 @@
               "gross": 0,
               "movie": "MAYAN Chapter 1",
               "screen": "Screen-1",
-              "showid": "11107",
-              "tickets_sold": 0,
-              "time": "01:45 PM",
-              "venue": "Aiswarya Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "MAYAN Chapter 1",
-              "screen": "Screen-1",
               "showid": "11108",
               "tickets_sold": 0,
               "time": "04:30 PM",
@@ -1537,11 +1538,20 @@
               "venue": "Aiswarya Cinemas"
             }
           ],
-          "shows": 9,
+          "shows": 8,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
+        {
+          "gross": 150,
+          "movie": "MAYAN Chapter 1",
+          "screen": "Screen-1",
+          "showid": "11107",
+          "tickets_sold": 1,
+          "time": "01:45 PM",
+          "venue": "Aiswarya Cinemas"
+        },
         {
           "gross": 0,
           "movie": "Mayan:Chapter 1",
@@ -1591,15 +1601,6 @@
           "gross": 0,
           "movie": "MAYAN Chapter 1",
           "screen": "Screen-1",
-          "showid": "11107",
-          "tickets_sold": 0,
-          "time": "01:45 PM",
-          "venue": "Aiswarya Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "MAYAN Chapter 1",
-          "screen": "Screen-1",
           "showid": "11108",
           "tickets_sold": 0,
           "time": "04:30 PM",
@@ -1625,13 +1626,14 @@
         }
       ],
       "shows": 9,
-      "tickets_sold": 0
+      "tickets_sold": 1
     }
   },
   "verification": {
     "merged_movies": [
       {
         "aliases": [
+          "Avengers Doomsday 3D",
           "Avengers: Doomsday",
           "Avengers: Doomsday ( TAMIL )",
           "Avengers: Doomsday 3D",
@@ -1642,10 +1644,25 @@
       {
         "aliases": [
           "MAYAN Chapter 1",
+          "Maayan - Chapter 1",
           "Mayan Chapter 1",
           "Mayan:Chapter 1"
         ],
-        "canonical": "MAYAN Chapter 1"
+        "canonical": "Mayan:Chapter 1"
+      },
+      {
+        "aliases": [
+          "Unknown"
+        ],
+        "canonical": "Unknown"
+      },
+      {
+        "aliases": [
+          "DUNE Part Three",
+          "Dune : Part Three",
+          "Dune: Part Three"
+        ],
+        "canonical": "DUNE Part Three"
       },
       {
         "aliases": [
@@ -1655,15 +1672,28 @@
       },
       {
         "aliases": [
-          "Mayan"
-        ],
-        "canonical": "Mayan"
-      },
-      {
-        "aliases": [
           "King"
         ],
         "canonical": "King"
+      },
+      {
+        "aliases": [
+          "Mayan Beyond The Shadows ",
+          "Mayan: Beyond the Shadows"
+        ],
+        "canonical": "Mayan Beyond The Shadows "
+      },
+      {
+        "aliases": [
+          "Avengers: Doomsday (Infinity Vision)"
+        ],
+        "canonical": "Avengers: Doomsday (Infinity Vision)"
+      },
+      {
+        "aliases": [
+          "Mayan"
+        ],
+        "canonical": "Mayan"
       },
       {
         "aliases": [
@@ -1676,18 +1706,6 @@
           "Athimanoharam"
         ],
         "canonical": "Athimanoharam"
-      },
-      {
-        "aliases": [
-          "Unknown"
-        ],
-        "canonical": "Unknown"
-      },
-      {
-        "aliases": [
-          "Dune: Part Three"
-        ],
-        "canonical": "Dune: Part Three"
       }
     ]
   }

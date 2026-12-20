@@ -1,9 +1,9 @@
 {
   "date": "2026-12-26",
-  "last_updated": "2026-12-20T23:41:40.313933+05:30",
+  "last_updated": "2026-12-21T03:23:51.643876+05:30",
   "movies": {
     "Athimanoharam": {
-      "gross": 108000,
+      "gross": 109350,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
@@ -36,11 +36,11 @@
               "venue": "Puthet Cinemas"
             },
             {
-              "gross": 10650,
+              "gross": 12000,
               "movie": "Athimanoharam",
               "screen": null,
               "showid": "21045",
-              "tickets_sold": 71,
+              "tickets_sold": 80,
               "time": "10:00 AM",
               "venue": "Puthet Cinemas"
             },
@@ -61,6 +61,15 @@
               "tickets_sold": 36,
               "time": "05:45 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 4500,
+              "movie": "Athimanoharam",
+              "screen": null,
+              "showid": "21049",
+              "tickets_sold": 30,
+              "time": "11:55 PM",
+              "venue": "Puthet Cinemas"
             },
             {
               "gross": 3900,
@@ -88,15 +97,6 @@
               "tickets_sold": 24,
               "time": "10:15 PM",
               "venue": "Davis Theatre"
-            },
-            {
-              "gross": 4500,
-              "movie": "Athimanoharam",
-              "screen": null,
-              "showid": "21049",
-              "tickets_sold": 30,
-              "time": "11:55 PM",
-              "venue": "Puthet Cinemas"
             },
             {
               "gross": 3000,
@@ -162,9 +162,9 @@
               "venue": "Girija Theatre"
             }
           ],
-          "gross": 108000,
+          "gross": 109350,
           "shows": 17,
-          "tickets_sold": 720
+          "tickets_sold": 729
         },
         "without_gross": {
           "breakdown": [],
@@ -201,11 +201,11 @@
           "venue": "Puthet Cinemas"
         },
         {
-          "gross": 10650,
+          "gross": 12000,
           "movie": "Athimanoharam",
           "screen": null,
           "showid": "21045",
-          "tickets_sold": 71,
+          "tickets_sold": 80,
           "time": "10:00 AM",
           "venue": "Puthet Cinemas"
         },
@@ -328,13 +328,14 @@
         }
       ],
       "shows": 17,
-      "tickets_sold": 720
+      "tickets_sold": 729
     }
   },
   "verification": {
     "merged_movies": [
       {
         "aliases": [
+          "Avengers Doomsday 3D",
           "Avengers: Doomsday",
           "Avengers: Doomsday ( TAMIL )",
           "Avengers: Doomsday 3D",
@@ -345,10 +346,25 @@
       {
         "aliases": [
           "MAYAN Chapter 1",
+          "Maayan - Chapter 1",
           "Mayan Chapter 1",
           "Mayan:Chapter 1"
         ],
-        "canonical": "MAYAN Chapter 1"
+        "canonical": "Mayan:Chapter 1"
+      },
+      {
+        "aliases": [
+          "Unknown"
+        ],
+        "canonical": "Unknown"
+      },
+      {
+        "aliases": [
+          "DUNE Part Three",
+          "Dune : Part Three",
+          "Dune: Part Three"
+        ],
+        "canonical": "DUNE Part Three"
       },
       {
         "aliases": [
@@ -358,15 +374,28 @@
       },
       {
         "aliases": [
-          "Mayan"
-        ],
-        "canonical": "Mayan"
-      },
-      {
-        "aliases": [
           "King"
         ],
         "canonical": "King"
+      },
+      {
+        "aliases": [
+          "Mayan Beyond The Shadows ",
+          "Mayan: Beyond the Shadows"
+        ],
+        "canonical": "Mayan Beyond The Shadows "
+      },
+      {
+        "aliases": [
+          "Avengers: Doomsday (Infinity Vision)"
+        ],
+        "canonical": "Avengers: Doomsday (Infinity Vision)"
+      },
+      {
+        "aliases": [
+          "Mayan"
+        ],
+        "canonical": "Mayan"
       },
       {
         "aliases": [
@@ -379,18 +408,6 @@
           "Athimanoharam"
         ],
         "canonical": "Athimanoharam"
-      },
-      {
-        "aliases": [
-          "Unknown"
-        ],
-        "canonical": "Unknown"
-      },
-      {
-        "aliases": [
-          "Dune: Part Three"
-        ],
-        "canonical": "Dune: Part Three"
       }
     ]
   }
