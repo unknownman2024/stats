@@ -1,7 +1,174 @@
 {
   "date": "2026-12-22",
-  "last_updated": "2026-12-20T06:53:35.257740+05:30",
+  "last_updated": "2026-12-20T12:31:31.412515+05:30",
   "movies": {
+    "Avengers: Doomsday": {
+      "gross": 17550,
+      "occupancy": null,
+      "seats_type": {
+        "with_gross": {
+          "breakdown": [
+            {
+              "gross": 8550,
+              "movie": "Avengers: Doomsday",
+              "screen": null,
+              "showid": "21000",
+              "tickets_sold": 57,
+              "time": "10:30 AM",
+              "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 4650,
+              "movie": "Avengers: Doomsday",
+              "screen": null,
+              "showid": "21001",
+              "tickets_sold": 31,
+              "time": "01:45 PM",
+              "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 2400,
+              "movie": "Avengers: Doomsday",
+              "screen": null,
+              "showid": "21002",
+              "tickets_sold": 16,
+              "time": "05:00 PM",
+              "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 450,
+              "movie": "Avengers: Doomsday",
+              "screen": null,
+              "showid": "21003",
+              "tickets_sold": 3,
+              "time": "08:15 PM",
+              "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 1500,
+              "movie": "Avengers: Doomsday",
+              "screen": "Aiswarya",
+              "showid": "11085",
+              "tickets_sold": 10,
+              "time": "11:00 AM",
+              "venue": "Aiswarya Cinemas"
+            }
+          ],
+          "gross": 17550,
+          "shows": 5,
+          "tickets_sold": 117
+        },
+        "without_gross": {
+          "breakdown": [
+            {
+              "gross": 0,
+              "movie": "Avengers: Doomsday",
+              "screen": "Aiswarya",
+              "showid": "11086",
+              "tickets_sold": 0,
+              "time": "02:00 PM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Avengers: Doomsday",
+              "screen": "Aiswarya",
+              "showid": "11087",
+              "tickets_sold": 0,
+              "time": "05:30 PM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Avengers: Doomsday",
+              "screen": "Aiswarya",
+              "showid": "11088",
+              "tickets_sold": 0,
+              "time": "08:30 PM",
+              "venue": "Aiswarya Cinemas"
+            }
+          ],
+          "shows": 3,
+          "tickets_sold": 0
+        }
+      },
+      "show_breakdown": [
+        {
+          "gross": 8550,
+          "movie": "Avengers: Doomsday",
+          "screen": null,
+          "showid": "21000",
+          "tickets_sold": 57,
+          "time": "10:30 AM",
+          "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 4650,
+          "movie": "Avengers: Doomsday",
+          "screen": null,
+          "showid": "21001",
+          "tickets_sold": 31,
+          "time": "01:45 PM",
+          "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 2400,
+          "movie": "Avengers: Doomsday",
+          "screen": null,
+          "showid": "21002",
+          "tickets_sold": 16,
+          "time": "05:00 PM",
+          "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 1500,
+          "movie": "Avengers: Doomsday",
+          "screen": "Aiswarya",
+          "showid": "11085",
+          "tickets_sold": 10,
+          "time": "11:00 AM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 450,
+          "movie": "Avengers: Doomsday",
+          "screen": null,
+          "showid": "21003",
+          "tickets_sold": 3,
+          "time": "08:15 PM",
+          "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Avengers: Doomsday",
+          "screen": "Aiswarya",
+          "showid": "11086",
+          "tickets_sold": 0,
+          "time": "02:00 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Avengers: Doomsday",
+          "screen": "Aiswarya",
+          "showid": "11087",
+          "tickets_sold": 0,
+          "time": "05:30 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Avengers: Doomsday",
+          "screen": "Aiswarya",
+          "showid": "11088",
+          "tickets_sold": 0,
+          "time": "08:30 PM",
+          "venue": "Aiswarya Cinemas"
+        }
+      ],
+      "shows": 8,
+      "tickets_sold": 117
+    },
     "Avengers:Doomsday": {
       "gross": 15900,
       "occupancy": null,
@@ -1076,27 +1243,6 @@
     "merged_movies": [
       {
         "aliases": [
-          "Mayan Beyond The Shadows ",
-          "Mayan: Beyond the Shadows"
-        ],
-        "canonical": "Mayan: Beyond the Shadows"
-      },
-      {
-        "aliases": [
-          "DUNE Part Three",
-          "Dune : Part Three",
-          "Dune: Part Three"
-        ],
-        "canonical": "DUNE Part Three"
-      },
-      {
-        "aliases": [
-          "Love Bite"
-        ],
-        "canonical": "Love Bite"
-      },
-      {
-        "aliases": [
           "Unknown"
         ],
         "canonical": "Unknown"
@@ -1112,15 +1258,41 @@
       },
       {
         "aliases": [
+          "Avengers: Doomsday",
+          "Avengers: Doomsday ( TAMIL )"
+        ],
+        "canonical": "Avengers: Doomsday"
+      },
+      {
+        "aliases": [
+          "Athimanoharam"
+        ],
+        "canonical": "Athimanoharam"
+      },
+      {
+        "aliases": [
+          "DUNE Part Three",
+          "Dune : Part Three",
+          "Dune: Part Three"
+        ],
+        "canonical": "DUNE Part Three"
+      },
+      {
+        "aliases": [
           "King"
         ],
         "canonical": "King"
       },
       {
         "aliases": [
+          "Mayan Beyond The Shadows ",
+          "Mayan: Beyond the Shadows"
+        ],
+        "canonical": "Mayan Beyond The Shadows "
+      },
+      {
+        "aliases": [
           "Avengers Doomsday 3D",
-          "Avengers: Doomsday",
-          "Avengers: Doomsday ( TAMIL )",
           "Avengers: Doomsday 3D",
           "Avengers:Doomsday"
         ],
@@ -1146,9 +1318,9 @@
       },
       {
         "aliases": [
-          "Athimanoharam"
+          "Love Bite"
         ],
-        "canonical": "Athimanoharam"
+        "canonical": "Love Bite"
       }
     ]
   }
