@@ -1,16 +1,35 @@
 {
   "date": "2026-12-28",
-  "last_updated": "2026-12-21T12:32:25.836781+05:30",
+  "last_updated": "2026-12-21T22:39:14.446863+05:30",
   "movies": {
     "Athimanoharam": {
-      "gross": 0,
+      "gross": 1050,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
-          "breakdown": [],
-          "gross": 0,
-          "shows": 0,
-          "tickets_sold": 0
+          "breakdown": [
+            {
+              "gross": 600,
+              "movie": "Athimanoharam",
+              "screen": "Aiswarya",
+              "showid": "11142",
+              "tickets_sold": 4,
+              "time": "05:45 PM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 450,
+              "movie": "Athimanoharam",
+              "screen": "SCREEN 1",
+              "showid": "6037",
+              "tickets_sold": 3,
+              "time": "06:00 PM",
+              "venue": "Fairyland Cinemas"
+            }
+          ],
+          "gross": 1050,
+          "shows": 2,
+          "tickets_sold": 7
         },
         "without_gross": {
           "breakdown": [
@@ -36,26 +55,62 @@
               "gross": 0,
               "movie": "Athimanoharam",
               "screen": "Aiswarya",
-              "showid": "11142",
+              "showid": "11143",
               "tickets_sold": 0,
-              "time": "05:45 PM",
+              "time": "09:15 PM",
               "venue": "Aiswarya Cinemas"
             },
             {
               "gross": 0,
               "movie": "Athimanoharam",
-              "screen": "Aiswarya",
-              "showid": "11143",
+              "screen": "SCREEN 1",
+              "showid": "6035",
               "tickets_sold": 0,
-              "time": "09:15 PM",
-              "venue": "Aiswarya Cinemas"
+              "time": "10:45 AM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Athimanoharam",
+              "screen": "SCREEN 1",
+              "showid": "6036",
+              "tickets_sold": 0,
+              "time": "02:15 PM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Athimanoharam",
+              "screen": "SCREEN 1",
+              "showid": "6038",
+              "tickets_sold": 0,
+              "time": "09:45 PM",
+              "venue": "Fairyland Cinemas"
             }
           ],
-          "shows": 4,
+          "shows": 6,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
+        {
+          "gross": 600,
+          "movie": "Athimanoharam",
+          "screen": "Aiswarya",
+          "showid": "11142",
+          "tickets_sold": 4,
+          "time": "05:45 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 450,
+          "movie": "Athimanoharam",
+          "screen": "SCREEN 1",
+          "showid": "6037",
+          "tickets_sold": 3,
+          "time": "06:00 PM",
+          "venue": "Fairyland Cinemas"
+        },
         {
           "gross": 0,
           "movie": "Athimanoharam",
@@ -78,43 +133,58 @@
           "gross": 0,
           "movie": "Athimanoharam",
           "screen": "Aiswarya",
-          "showid": "11142",
+          "showid": "11143",
           "tickets_sold": 0,
-          "time": "05:45 PM",
+          "time": "09:15 PM",
           "venue": "Aiswarya Cinemas"
         },
         {
           "gross": 0,
           "movie": "Athimanoharam",
-          "screen": "Aiswarya",
-          "showid": "11143",
+          "screen": "SCREEN 1",
+          "showid": "6035",
           "tickets_sold": 0,
-          "time": "09:15 PM",
-          "venue": "Aiswarya Cinemas"
+          "time": "10:45 AM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Athimanoharam",
+          "screen": "SCREEN 1",
+          "showid": "6036",
+          "tickets_sold": 0,
+          "time": "02:15 PM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Athimanoharam",
+          "screen": "SCREEN 1",
+          "showid": "6038",
+          "tickets_sold": 0,
+          "time": "09:45 PM",
+          "venue": "Fairyland Cinemas"
         }
       ],
-      "shows": 4,
-      "tickets_sold": 0
+      "shows": 8,
+      "tickets_sold": 7
     }
   },
   "verification": {
     "merged_movies": [
       {
         "aliases": [
-          "DUNE Part Three",
-          "Dune : Part Three",
-          "Dune: Part Three"
+          "Mayan"
         ],
-        "canonical": "DUNE Part Three"
+        "canonical": "Mayan"
       },
       {
         "aliases": [
           "MAYAN Chapter 1",
-          "Maayan - Chapter 1",
           "Mayan Chapter 1",
           "Mayan:Chapter 1"
         ],
-        "canonical": "Mayan Chapter 1"
+        "canonical": "Mayan:Chapter 1"
       },
       {
         "aliases": [
@@ -124,25 +194,11 @@
       },
       {
         "aliases": [
-          "Avengers Doomsday 3D",
           "Avengers: Doomsday",
           "Avengers: Doomsday 3D",
           "Avengers:Doomsday"
         ],
         "canonical": "Avengers:Doomsday"
-      },
-      {
-        "aliases": [
-          "Avengers: Doomsday ( TAMIL )"
-        ],
-        "canonical": "Avengers: Doomsday ( TAMIL )"
-      },
-      {
-        "aliases": [
-          "Mayan Beyond The Shadows ",
-          "Mayan: Beyond the Shadows"
-        ],
-        "canonical": "Mayan: Beyond the Shadows"
       },
       {
         "aliases": [
@@ -152,21 +208,39 @@
       },
       {
         "aliases": [
-          "Mayan"
+          "Avengers: Doomsday ( TAMIL )"
         ],
-        "canonical": "Mayan"
+        "canonical": "Avengers: Doomsday ( TAMIL )"
       },
       {
         "aliases": [
-          "Love Bite"
+          "Dune: Part Three"
         ],
-        "canonical": "Love Bite"
+        "canonical": "Dune: Part Three"
       },
       {
         "aliases": [
           "Athimanoharam"
         ],
         "canonical": "Athimanoharam"
+      },
+      {
+        "aliases": [
+          "Unknown"
+        ],
+        "canonical": "Unknown"
+      },
+      {
+        "aliases": [
+          "Mayan: Beyond the Shadows"
+        ],
+        "canonical": "Mayan: Beyond the Shadows"
+      },
+      {
+        "aliases": [
+          "Love Bite"
+        ],
+        "canonical": "Love Bite"
       },
       {
         "aliases": [
