@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "last_updated": "2026-12-21T03:23:51.647583+05:30",
+  "last_updated": "2026-12-21T06:27:51.793727+05:30",
   "movies": {
     "Avengers: Doomsday": {
       "gross": 12150,
@@ -894,14 +894,24 @@
       "tickets_sold": 6
     },
     "Mayan Chapter 1": {
-      "gross": 0,
+      "gross": 900,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
-          "breakdown": [],
-          "gross": 0,
-          "shows": 0,
-          "tickets_sold": 0
+          "breakdown": [
+            {
+              "gross": 900,
+              "movie": "Mayan:Chapter 1",
+              "screen": "SCREEN 2",
+              "showid": "5993",
+              "tickets_sold": 6,
+              "time": "06:00 PM",
+              "venue": "Fairyland Cinemas"
+            }
+          ],
+          "gross": 900,
+          "shows": 1,
+          "tickets_sold": 6
         },
         "without_gross": {
           "breakdown": [
@@ -972,26 +982,26 @@
               "gross": 0,
               "movie": "Mayan:Chapter 1",
               "screen": "SCREEN 2",
-              "showid": "5993",
-              "tickets_sold": 0,
-              "time": "06:00 PM",
-              "venue": "Fairyland Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "Mayan:Chapter 1",
-              "screen": "SCREEN 2",
               "showid": "5994",
               "tickets_sold": 0,
               "time": "09:30 PM",
               "venue": "Fairyland Cinemas"
             }
           ],
-          "shows": 9,
+          "shows": 8,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
+        {
+          "gross": 900,
+          "movie": "Mayan:Chapter 1",
+          "screen": "SCREEN 2",
+          "showid": "5993",
+          "tickets_sold": 6,
+          "time": "06:00 PM",
+          "venue": "Fairyland Cinemas"
+        },
         {
           "gross": 0,
           "movie": "MAYAN Chapter 1",
@@ -1059,15 +1069,6 @@
           "gross": 0,
           "movie": "Mayan:Chapter 1",
           "screen": "SCREEN 2",
-          "showid": "5993",
-          "tickets_sold": 0,
-          "time": "06:00 PM",
-          "venue": "Fairyland Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "Mayan:Chapter 1",
-          "screen": "SCREEN 2",
           "showid": "5994",
           "tickets_sold": 0,
           "time": "09:30 PM",
@@ -1075,7 +1076,7 @@
         }
       ],
       "shows": 9,
-      "tickets_sold": 0
+      "tickets_sold": 6
     },
     "Mayan:Chapter 1": {
       "gross": 900,
@@ -1269,7 +1270,6 @@
         "aliases": [
           "Avengers Doomsday 3D",
           "Avengers: Doomsday",
-          "Avengers: Doomsday ( TAMIL )",
           "Avengers: Doomsday 3D",
           "Avengers:Doomsday"
         ],
@@ -1277,18 +1277,16 @@
       },
       {
         "aliases": [
-          "MAYAN Chapter 1",
-          "Maayan - Chapter 1",
-          "Mayan Chapter 1",
-          "Mayan:Chapter 1"
+          "Mayan Beyond The Shadows ",
+          "Mayan: Beyond the Shadows"
         ],
-        "canonical": "Mayan:Chapter 1"
+        "canonical": "Mayan Beyond The Shadows "
       },
       {
         "aliases": [
-          "Unknown"
+          "Avengers: Doomsday ( TAMIL )"
         ],
-        "canonical": "Unknown"
+        "canonical": "Avengers: Doomsday ( TAMIL )"
       },
       {
         "aliases": [
@@ -1300,9 +1298,12 @@
       },
       {
         "aliases": [
-          "Hail Mary"
+          "MAYAN Chapter 1",
+          "Maayan - Chapter 1",
+          "Mayan Chapter 1",
+          "Mayan:Chapter 1"
         ],
-        "canonical": "Hail Mary"
+        "canonical": "Mayan Chapter 1"
       },
       {
         "aliases": [
@@ -1312,16 +1313,15 @@
       },
       {
         "aliases": [
-          "Mayan Beyond The Shadows ",
-          "Mayan: Beyond the Shadows"
+          "Unknown"
         ],
-        "canonical": "Mayan Beyond The Shadows "
+        "canonical": "Unknown"
       },
       {
         "aliases": [
-          "Avengers: Doomsday (Infinity Vision)"
+          "Athimanoharam"
         ],
-        "canonical": "Avengers: Doomsday (Infinity Vision)"
+        "canonical": "Athimanoharam"
       },
       {
         "aliases": [
@@ -1331,15 +1331,21 @@
       },
       {
         "aliases": [
+          "Hail Mary"
+        ],
+        "canonical": "Hail Mary"
+      },
+      {
+        "aliases": [
           "Love Bite"
         ],
         "canonical": "Love Bite"
       },
       {
         "aliases": [
-          "Athimanoharam"
+          "Avengers: Doomsday (Infinity Vision)"
         ],
-        "canonical": "Athimanoharam"
+        "canonical": "Avengers: Doomsday (Infinity Vision)"
       }
     ]
   }
