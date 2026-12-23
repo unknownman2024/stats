@@ -1,9 +1,9 @@
 {
   "date": "2026-12-28",
-  "last_updated": "2026-12-23T12:26:24.113227+05:30",
+  "last_updated": "2026-12-23T20:12:53.794678+05:30",
   "movies": {
     "Athimanoharam": {
-      "gross": 1050,
+      "gross": 2400,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
@@ -18,18 +18,18 @@
               "venue": "Aiswarya Cinemas"
             },
             {
-              "gross": 450,
+              "gross": 1800,
               "movie": "Athimanoharam",
               "screen": "SCREEN 1",
               "showid": "6037",
-              "tickets_sold": 3,
+              "tickets_sold": 12,
               "time": "06:00 PM",
               "venue": "Fairyland Cinemas"
             }
           ],
-          "gross": 1050,
+          "gross": 2400,
           "shows": 2,
-          "tickets_sold": 7
+          "tickets_sold": 16
         },
         "without_gross": {
           "breakdown": [
@@ -94,6 +94,15 @@
       },
       "show_breakdown": [
         {
+          "gross": 1800,
+          "movie": "Athimanoharam",
+          "screen": "SCREEN 1",
+          "showid": "6037",
+          "tickets_sold": 12,
+          "time": "06:00 PM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
           "gross": 600,
           "movie": "Athimanoharam",
           "screen": "Aiswarya",
@@ -101,15 +110,6 @@
           "tickets_sold": 4,
           "time": "05:45 PM",
           "venue": "Aiswarya Cinemas"
-        },
-        {
-          "gross": 450,
-          "movie": "Athimanoharam",
-          "screen": "SCREEN 1",
-          "showid": "6037",
-          "tickets_sold": 3,
-          "time": "06:00 PM",
-          "venue": "Fairyland Cinemas"
         },
         {
           "gross": 0,
@@ -167,52 +167,18 @@
         }
       ],
       "shows": 8,
-      "tickets_sold": 7
+      "tickets_sold": 16
     }
   },
   "verification": {
     "merged_movies": [
       {
         "aliases": [
-          "Love Bite"
-        ],
-        "canonical": "Love Bite"
-      },
-      {
-        "aliases": [
-          "Avengers Doomsday 3D",
-          "Avengers: Doomsday",
-          "Avengers: Doomsday 3D",
-          "Avengers:Doomsday"
-        ],
-        "canonical": "Avengers:Doomsday"
-      },
-      {
-        "aliases": [
-          "Thagappan"
-        ],
-        "canonical": "Thagappan"
-      },
-      {
-        "aliases": [
           "MAYAN Chapter 1",
-          "Maayan - Chapter 1",
           "Mayan Chapter 1",
           "Mayan:Chapter 1"
         ],
         "canonical": "Mayan:Chapter 1"
-      },
-      {
-        "aliases": [
-          "Unknown"
-        ],
-        "canonical": "Unknown"
-      },
-      {
-        "aliases": [
-          "Avengers: Doomsday ( TAMIL )"
-        ],
-        "canonical": "Avengers: Doomsday ( TAMIL )"
       },
       {
         "aliases": [
@@ -228,30 +194,37 @@
       },
       {
         "aliases": [
-          "DUNE Part Three",
-          "Dune : Part Three",
+          "King"
+        ],
+        "canonical": "King"
+      },
+      {
+        "aliases": [
           "Dune: Part Three"
         ],
-        "canonical": "DUNE Part Three"
+        "canonical": "Dune: Part Three"
+      },
+      {
+        "aliases": [
+          "Avengers Doomsday 3D",
+          "Avengers: Doomsday",
+          "Avengers: Doomsday 3D",
+          "Avengers:Doomsday"
+        ],
+        "canonical": "Avengers:Doomsday"
       },
       {
         "aliases": [
           "Mayan Beyond The Shadows ",
           "Mayan: Beyond the Shadows"
         ],
-        "canonical": "Mayan Beyond The Shadows "
+        "canonical": "Mayan: Beyond the Shadows"
       },
       {
         "aliases": [
-          "Hail Mary"
+          "Thagappan"
         ],
-        "canonical": "Hail Mary"
-      },
-      {
-        "aliases": [
-          "King"
-        ],
-        "canonical": "King"
+        "canonical": "Thagappan"
       }
     ]
   }
