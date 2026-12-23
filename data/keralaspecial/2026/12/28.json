@@ -1,13 +1,22 @@
 {
   "date": "2026-12-28",
-  "last_updated": "2026-12-23T20:12:53.794678+05:30",
+  "last_updated": "2026-12-24T01:58:58.509524+05:30",
   "movies": {
     "Athimanoharam": {
-      "gross": 2400,
+      "gross": 4950,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
           "breakdown": [
+            {
+              "gross": 1800,
+              "movie": "Athimanoharam",
+              "screen": "SCREEN 1",
+              "showid": "6037",
+              "tickets_sold": 12,
+              "time": "06:00 PM",
+              "venue": "Fairyland Cinemas"
+            },
             {
               "gross": 600,
               "movie": "Athimanoharam",
@@ -18,18 +27,36 @@
               "venue": "Aiswarya Cinemas"
             },
             {
-              "gross": 1800,
+              "gross": 900,
               "movie": "Athimanoharam",
-              "screen": "SCREEN 1",
-              "showid": "6037",
-              "tickets_sold": 12,
-              "time": "06:00 PM",
-              "venue": "Fairyland Cinemas"
+              "screen": null,
+              "showid": "21106",
+              "tickets_sold": 6,
+              "time": "10:00 AM",
+              "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 600,
+              "movie": "Athimanoharam",
+              "screen": null,
+              "showid": "21107",
+              "tickets_sold": 4,
+              "time": "01:30 PM",
+              "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 1050,
+              "movie": "Athimanoharam",
+              "screen": null,
+              "showid": "21108",
+              "tickets_sold": 7,
+              "time": "05:00 PM",
+              "venue": "Puthet Cinemas"
             }
           ],
-          "gross": 2400,
-          "shows": 2,
-          "tickets_sold": 16
+          "gross": 4950,
+          "shows": 5,
+          "tickets_sold": 33
         },
         "without_gross": {
           "breakdown": [
@@ -86,9 +113,18 @@
               "tickets_sold": 0,
               "time": "09:45 PM",
               "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Athimanoharam",
+              "screen": null,
+              "showid": "21109",
+              "tickets_sold": 0,
+              "time": "08:30 PM",
+              "venue": "Puthet Cinemas"
             }
           ],
-          "shows": 6,
+          "shows": 7,
           "tickets_sold": 0
         }
       },
@@ -103,6 +139,24 @@
           "venue": "Fairyland Cinemas"
         },
         {
+          "gross": 1050,
+          "movie": "Athimanoharam",
+          "screen": null,
+          "showid": "21108",
+          "tickets_sold": 7,
+          "time": "05:00 PM",
+          "venue": "Puthet Cinemas"
+        },
+        {
+          "gross": 900,
+          "movie": "Athimanoharam",
+          "screen": null,
+          "showid": "21106",
+          "tickets_sold": 6,
+          "time": "10:00 AM",
+          "venue": "Puthet Cinemas"
+        },
+        {
           "gross": 600,
           "movie": "Athimanoharam",
           "screen": "Aiswarya",
@@ -110,6 +164,15 @@
           "tickets_sold": 4,
           "time": "05:45 PM",
           "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 600,
+          "movie": "Athimanoharam",
+          "screen": null,
+          "showid": "21107",
+          "tickets_sold": 4,
+          "time": "01:30 PM",
+          "venue": "Puthet Cinemas"
         },
         {
           "gross": 0,
@@ -164,27 +227,43 @@
           "tickets_sold": 0,
           "time": "09:45 PM",
           "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Athimanoharam",
+          "screen": null,
+          "showid": "21109",
+          "tickets_sold": 0,
+          "time": "08:30 PM",
+          "venue": "Puthet Cinemas"
         }
       ],
-      "shows": 8,
-      "tickets_sold": 16
+      "shows": 12,
+      "tickets_sold": 33
     }
   },
   "verification": {
     "merged_movies": [
       {
         "aliases": [
-          "MAYAN Chapter 1",
-          "Mayan Chapter 1",
-          "Mayan:Chapter 1"
-        ],
-        "canonical": "Mayan:Chapter 1"
-      },
-      {
-        "aliases": [
           "Mayan"
         ],
         "canonical": "Mayan"
+      },
+      {
+        "aliases": [
+          "Avengers Doomsday 3D",
+          "Avengers: Doomsday",
+          "Avengers:Doomsday"
+        ],
+        "canonical": "Avengers:Doomsday"
+      },
+      {
+        "aliases": [
+          "KING",
+          "King"
+        ],
+        "canonical": "KING"
       },
       {
         "aliases": [
@@ -194,31 +273,23 @@
       },
       {
         "aliases": [
-          "King"
-        ],
-        "canonical": "King"
-      },
-      {
-        "aliases": [
-          "Dune: Part Three"
-        ],
-        "canonical": "Dune: Part Three"
-      },
-      {
-        "aliases": [
-          "Avengers Doomsday 3D",
-          "Avengers: Doomsday",
-          "Avengers: Doomsday 3D",
-          "Avengers:Doomsday"
-        ],
-        "canonical": "Avengers:Doomsday"
-      },
-      {
-        "aliases": [
-          "Mayan Beyond The Shadows ",
           "Mayan: Beyond the Shadows"
         ],
         "canonical": "Mayan: Beyond the Shadows"
+      },
+      {
+        "aliases": [
+          "King [Hindi]"
+        ],
+        "canonical": "King [Hindi]"
+      },
+      {
+        "aliases": [
+          "MAYAN Chapter 1",
+          "Maayan - Chapter 1",
+          "Mayan:Chapter 1"
+        ],
+        "canonical": "MAYAN Chapter 1"
       },
       {
         "aliases": [
