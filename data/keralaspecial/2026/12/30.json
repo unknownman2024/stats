@@ -1,16 +1,26 @@
 {
   "date": "2026-12-30",
-  "last_updated": "2026-12-24T12:37:51.224300+05:30",
+  "last_updated": "2026-12-24T20:33:41.054101+05:30",
   "movies": {
     "Athimanoharam": {
-      "gross": 0,
+      "gross": 1050,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
-          "breakdown": [],
-          "gross": 0,
-          "shows": 0,
-          "tickets_sold": 0
+          "breakdown": [
+            {
+              "gross": 1050,
+              "movie": "Athimanoharam",
+              "screen": "Dolby Atmos",
+              "showid": "6356",
+              "tickets_sold": 7,
+              "time": "06:30 PM",
+              "venue": "Girija Theatre"
+            }
+          ],
+          "gross": 1050,
+          "shows": 1,
+          "tickets_sold": 7
         },
         "without_gross": {
           "breakdown": [
@@ -49,13 +59,49 @@
               "tickets_sold": 0,
               "time": "09:45 PM",
               "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Athimanoharam",
+              "screen": "Dolby Atmos",
+              "showid": "6354",
+              "tickets_sold": 0,
+              "time": "11:30 AM",
+              "venue": "Girija Theatre"
+            },
+            {
+              "gross": 0,
+              "movie": "Athimanoharam",
+              "screen": "Dolby Atmos",
+              "showid": "6355",
+              "tickets_sold": 0,
+              "time": "03:00 PM",
+              "venue": "Girija Theatre"
+            },
+            {
+              "gross": 0,
+              "movie": "Athimanoharam",
+              "screen": "Dolby Atmos",
+              "showid": "6357",
+              "tickets_sold": 0,
+              "time": "10:00 PM",
+              "venue": "Girija Theatre"
             }
           ],
-          "shows": 4,
+          "shows": 7,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
+        {
+          "gross": 1050,
+          "movie": "Athimanoharam",
+          "screen": "Dolby Atmos",
+          "showid": "6356",
+          "tickets_sold": 7,
+          "time": "06:30 PM",
+          "venue": "Girija Theatre"
+        },
         {
           "gross": 0,
           "movie": "Athimanoharam",
@@ -91,25 +137,68 @@
           "tickets_sold": 0,
           "time": "09:45 PM",
           "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Athimanoharam",
+          "screen": "Dolby Atmos",
+          "showid": "6354",
+          "tickets_sold": 0,
+          "time": "11:30 AM",
+          "venue": "Girija Theatre"
+        },
+        {
+          "gross": 0,
+          "movie": "Athimanoharam",
+          "screen": "Dolby Atmos",
+          "showid": "6355",
+          "tickets_sold": 0,
+          "time": "03:00 PM",
+          "venue": "Girija Theatre"
+        },
+        {
+          "gross": 0,
+          "movie": "Athimanoharam",
+          "screen": "Dolby Atmos",
+          "showid": "6357",
+          "tickets_sold": 0,
+          "time": "10:00 PM",
+          "venue": "Girija Theatre"
         }
       ],
-      "shows": 4,
-      "tickets_sold": 0
+      "shows": 8,
+      "tickets_sold": 7
     }
   },
   "verification": {
     "merged_movies": [
       {
         "aliases": [
-          "Athimanoharam"
+          "MAYAN Chapter 1",
+          "Mayan:Chapter 1"
         ],
-        "canonical": "Athimanoharam"
+        "canonical": "MAYAN Chapter 1"
       },
       {
         "aliases": [
-          "King [Hindi]"
+          "Irandu Vaanam"
         ],
-        "canonical": "King [Hindi]"
+        "canonical": "Irandu Vaanam"
+      },
+      {
+        "aliases": [
+          "Avengers: Doomsday",
+          "Avengers: Doomsday 3D",
+          "Avengers:Doomsday"
+        ],
+        "canonical": "Avengers:Doomsday"
+      },
+      {
+        "aliases": [
+          "KING",
+          "King"
+        ],
+        "canonical": "King"
       },
       {
         "aliases": [
@@ -119,26 +208,9 @@
       },
       {
         "aliases": [
-          "Avengers Doomsday 3D",
-          "Avengers: Doomsday",
-          "Avengers: Doomsday 3D",
-          "Avengers:Doomsday"
+          "Athimanoharam"
         ],
-        "canonical": "Avengers:Doomsday"
-      },
-      {
-        "aliases": [
-          "Mayan: Beyond the Shadows"
-        ],
-        "canonical": "Mayan: Beyond the Shadows"
-      },
-      {
-        "aliases": [
-          "MAYAN Chapter 1",
-          "Maayan - Chapter 1",
-          "Mayan:Chapter 1"
-        ],
-        "canonical": "MAYAN Chapter 1"
+        "canonical": "Athimanoharam"
       },
       {
         "aliases": [
@@ -148,10 +220,15 @@
       },
       {
         "aliases": [
-          "KING",
-          "King"
+          "Mayan: Beyond the Shadows"
         ],
-        "canonical": "KING"
+        "canonical": "Mayan: Beyond the Shadows"
+      },
+      {
+        "aliases": [
+          "King [Hindi]"
+        ],
+        "canonical": "King [Hindi]"
       }
     ]
   }
