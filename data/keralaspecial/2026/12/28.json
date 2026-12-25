@@ -1,9 +1,9 @@
 {
   "date": "2026-12-28",
-  "last_updated": "2026-12-25T02:19:39.003317+05:30",
+  "last_updated": "2026-12-25T06:37:43.102312+05:30",
   "movies": {
     "Athimanoharam": {
-      "gross": 45900,
+      "gross": 46200,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
@@ -36,11 +36,11 @@
               "venue": "Puthet Cinemas"
             },
             {
-              "gross": 5250,
+              "gross": 5550,
               "movie": "Athimanoharam",
               "screen": null,
               "showid": "21106",
-              "tickets_sold": 35,
+              "tickets_sold": 37,
               "time": "10:00 AM",
               "venue": "Puthet Cinemas"
             },
@@ -99,9 +99,9 @@
               "venue": "Aiswarya Cinemas"
             }
           ],
-          "gross": 45900,
+          "gross": 46200,
           "shows": 10,
-          "tickets_sold": 306
+          "tickets_sold": 308
         },
         "without_gross": {
           "breakdown": [
@@ -184,21 +184,21 @@
           "venue": "Puthet Cinemas"
         },
         {
-          "gross": 5250,
+          "gross": 5550,
           "movie": "Athimanoharam",
           "screen": null,
-          "showid": "21107",
-          "tickets_sold": 35,
-          "time": "01:30 PM",
+          "showid": "21106",
+          "tickets_sold": 37,
+          "time": "10:00 AM",
           "venue": "Puthet Cinemas"
         },
         {
           "gross": 5250,
           "movie": "Athimanoharam",
           "screen": null,
-          "showid": "21106",
+          "showid": "21107",
           "tickets_sold": 35,
-          "time": "10:00 AM",
+          "time": "01:30 PM",
           "venue": "Puthet Cinemas"
         },
         {
@@ -311,29 +311,37 @@
         }
       ],
       "shows": 16,
-      "tickets_sold": 306
+      "tickets_sold": 308
     }
   },
   "verification": {
     "merged_movies": [
       {
         "aliases": [
+          "MAYAN Chapter 1",
+          "Maayan - Chapter 1",
+          "Mayan:Chapter 1"
+        ],
+        "canonical": "Mayan:Chapter 1"
+      },
+      {
+        "aliases": [
+          "King [Hindi]"
+        ],
+        "canonical": "King [Hindi]"
+      },
+      {
+        "aliases": [
+          "Thagappan"
+        ],
+        "canonical": "Thagappan"
+      },
+      {
+        "aliases": [
           "KING",
           "King"
         ],
-        "canonical": "KING"
-      },
-      {
-        "aliases": [
-          "Irandu Vaanam"
-        ],
-        "canonical": "Irandu Vaanam"
-      },
-      {
-        "aliases": [
-          "Athimanoharam"
-        ],
-        "canonical": "Athimanoharam"
+        "canonical": "King"
       },
       {
         "aliases": [
@@ -346,23 +354,9 @@
       },
       {
         "aliases": [
-          "King [Hindi]"
+          "Athimanoharam"
         ],
-        "canonical": "King [Hindi]"
-      },
-      {
-        "aliases": [
-          "MAYAN Chapter 1",
-          "Maayan - Chapter 1",
-          "Mayan:Chapter 1"
-        ],
-        "canonical": "MAYAN Chapter 1"
-      },
-      {
-        "aliases": [
-          "Mayan: Beyond the Shadows"
-        ],
-        "canonical": "Mayan: Beyond the Shadows"
+        "canonical": "Athimanoharam"
       },
       {
         "aliases": [
@@ -372,15 +366,21 @@
       },
       {
         "aliases": [
-          "Thagappan"
-        ],
-        "canonical": "Thagappan"
-      },
-      {
-        "aliases": [
           "Unknown"
         ],
         "canonical": "Unknown"
+      },
+      {
+        "aliases": [
+          "Mayan: Beyond the Shadows"
+        ],
+        "canonical": "Mayan: Beyond the Shadows"
+      },
+      {
+        "aliases": [
+          "Irandu Vaanam"
+        ],
+        "canonical": "Irandu Vaanam"
       }
     ]
   }
