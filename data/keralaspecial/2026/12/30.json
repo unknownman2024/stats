@@ -1,19 +1,19 @@
 {
   "date": "2026-12-30",
-  "last_updated": "2026-12-27T22:20:28.115694+05:30",
+  "last_updated": "2026-12-28T02:46:46.818979+05:30",
   "movies": {
     "Athimanoharam": {
-      "gross": 25200,
+      "gross": 25500,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
           "breakdown": [
             {
-              "gross": 12000,
+              "gross": 12300,
               "movie": "Athimanoharam",
               "screen": null,
               "showid": "21143",
-              "tickets_sold": 80,
+              "tickets_sold": 82,
               "time": "08:30 PM",
               "venue": "Puthet Cinemas"
             },
@@ -63,15 +63,6 @@
               "venue": "Girija Theatre"
             },
             {
-              "gross": 300,
-              "movie": "Athimanoharam",
-              "screen": "Aiswarya",
-              "showid": "11253",
-              "tickets_sold": 2,
-              "time": "10:45 AM",
-              "venue": "Aiswarya Cinemas"
-            },
-            {
               "gross": 750,
               "movie": "Athimanoharam",
               "screen": null,
@@ -79,11 +70,20 @@
               "tickets_sold": 5,
               "time": "10:00 AM",
               "venue": "Puthet Cinemas"
+            },
+            {
+              "gross": 300,
+              "movie": "Athimanoharam",
+              "screen": "Aiswarya",
+              "showid": "11253",
+              "tickets_sold": 2,
+              "time": "10:45 AM",
+              "venue": "Aiswarya Cinemas"
             }
           ],
-          "gross": 25200,
+          "gross": 25500,
           "shows": 8,
-          "tickets_sold": 168
+          "tickets_sold": 170
         },
         "without_gross": {
           "breakdown": [
@@ -220,11 +220,11 @@
       },
       "show_breakdown": [
         {
-          "gross": 12000,
+          "gross": 12300,
           "movie": "Athimanoharam",
           "screen": null,
           "showid": "21143",
-          "tickets_sold": 80,
+          "tickets_sold": 82,
           "time": "08:30 PM",
           "venue": "Puthet Cinemas"
         },
@@ -419,7 +419,7 @@
         }
       ],
       "shows": 22,
-      "tickets_sold": 168
+      "tickets_sold": 170
     },
     "Avengers:Doomsday": {
       "gross": 0,
@@ -1060,9 +1060,18 @@
               "tickets_sold": 0,
               "time": "07:15 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "MAYAN Chapter 1",
+              "screen": "Screen-3",
+              "showid": "11301",
+              "tickets_sold": 0,
+              "time": "10:15 PM",
+              "venue": "Aiswarya Cinemas"
             }
           ],
-          "shows": 3,
+          "shows": 4,
           "tickets_sold": 0
         }
       },
@@ -1093,9 +1102,18 @@
           "tickets_sold": 0,
           "time": "07:15 PM",
           "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "MAYAN Chapter 1",
+          "screen": "Screen-3",
+          "showid": "11301",
+          "tickets_sold": 0,
+          "time": "10:15 PM",
+          "venue": "Aiswarya Cinemas"
         }
       ],
-      "shows": 3,
+      "shows": 4,
       "tickets_sold": 0
     }
   },
@@ -1103,17 +1121,25 @@
     "merged_movies": [
       {
         "aliases": [
-          "Irandu Vaanam"
-        ],
-        "canonical": "Irandu Vaanam"
-      },
-      {
-        "aliases": [
+          "Avengers Doomsday 3D",
           "Avengers: Doomsday",
           "Avengers: Doomsday 3D",
           "Avengers:Doomsday"
         ],
         "canonical": "Avengers:Doomsday"
+      },
+      {
+        "aliases": [
+          "KING",
+          "King"
+        ],
+        "canonical": "KING"
+      },
+      {
+        "aliases": [
+          "Mayan: Beyond the Shadows"
+        ],
+        "canonical": "Mayan: Beyond the Shadows"
       },
       {
         "aliases": [
@@ -1124,21 +1150,10 @@
       {
         "aliases": [
           "MAYAN Chapter 1",
+          "Maayan - Chapter 1",
           "Mayan:Chapter 1"
         ],
-        "canonical": "MAYAN Chapter 1"
-      },
-      {
-        "aliases": [
-          "King"
-        ],
-        "canonical": "King"
-      },
-      {
-        "aliases": [
-          "Athimanoharam"
-        ],
-        "canonical": "Athimanoharam"
+        "canonical": "Mayan:Chapter 1"
       },
       {
         "aliases": [
@@ -1148,9 +1163,15 @@
       },
       {
         "aliases": [
-          "Mayan: Beyond the Shadows"
+          "Athimanoharam"
         ],
-        "canonical": "Mayan: Beyond the Shadows"
+        "canonical": "Athimanoharam"
+      },
+      {
+        "aliases": [
+          "Irandu Vaanam"
+        ],
+        "canonical": "Irandu Vaanam"
       },
       {
         "aliases": [
