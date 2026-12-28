@@ -1,16 +1,26 @@
 {
   "date": "2026-12-31",
-  "last_updated": "2026-12-28T07:06:28.636643+05:30",
+  "last_updated": "2026-12-28T14:57:59.904531+05:30",
   "movies": {
     "Athimanoharam": {
-      "gross": 0,
+      "gross": 300,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
-          "breakdown": [],
-          "gross": 0,
-          "shows": 0,
-          "tickets_sold": 0
+          "breakdown": [
+            {
+              "gross": 300,
+              "movie": "Athimanoharam",
+              "screen": "SCREEN 1",
+              "showid": "6131",
+              "tickets_sold": 2,
+              "time": "02:15 PM",
+              "venue": "Fairyland Cinemas"
+            }
+          ],
+          "gross": 300,
+          "shows": 1,
+          "tickets_sold": 2
         },
         "without_gross": {
           "breakdown": [
@@ -49,13 +59,49 @@
               "tickets_sold": 0,
               "time": "09:00 PM",
               "venue": "Davis Theatre"
+            },
+            {
+              "gross": 0,
+              "movie": "Athimanoharam",
+              "screen": "SCREEN 1",
+              "showid": "6130",
+              "tickets_sold": 0,
+              "time": "10:45 AM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Athimanoharam",
+              "screen": "SCREEN 1",
+              "showid": "6132",
+              "tickets_sold": 0,
+              "time": "06:00 PM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Athimanoharam",
+              "screen": "SCREEN 1",
+              "showid": "6133",
+              "tickets_sold": 0,
+              "time": "09:45 PM",
+              "venue": "Fairyland Cinemas"
             }
           ],
-          "shows": 4,
+          "shows": 7,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
+        {
+          "gross": 300,
+          "movie": "Athimanoharam",
+          "screen": "SCREEN 1",
+          "showid": "6131",
+          "tickets_sold": 2,
+          "time": "02:15 PM",
+          "venue": "Fairyland Cinemas"
+        },
         {
           "gross": 0,
           "movie": "Athimanoharam",
@@ -91,14 +137,48 @@
           "tickets_sold": 0,
           "time": "09:00 PM",
           "venue": "Davis Theatre"
+        },
+        {
+          "gross": 0,
+          "movie": "Athimanoharam",
+          "screen": "SCREEN 1",
+          "showid": "6130",
+          "tickets_sold": 0,
+          "time": "10:45 AM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Athimanoharam",
+          "screen": "SCREEN 1",
+          "showid": "6132",
+          "tickets_sold": 0,
+          "time": "06:00 PM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Athimanoharam",
+          "screen": "SCREEN 1",
+          "showid": "6133",
+          "tickets_sold": 0,
+          "time": "09:45 PM",
+          "venue": "Fairyland Cinemas"
         }
       ],
-      "shows": 4,
-      "tickets_sold": 0
+      "shows": 8,
+      "tickets_sold": 2
     }
   },
   "verification": {
     "merged_movies": [
+      {
+        "aliases": [
+          "MAYAN Chapter 1",
+          "Maayan - Chapter 1"
+        ],
+        "canonical": "MAYAN Chapter 1"
+      },
       {
         "aliases": [
           "Athimanoharam"
@@ -107,45 +187,24 @@
       },
       {
         "aliases": [
+          "KING",
+          "King"
+        ],
+        "canonical": "King"
+      },
+      {
+        "aliases": [
           "Avengers Doomsday 3D",
           "Avengers: Doomsday",
-          "Avengers: Doomsday 3D",
           "Avengers:Doomsday"
         ],
         "canonical": "Avengers:Doomsday"
       },
       {
         "aliases": [
-          "KING",
-          "King"
-        ],
-        "canonical": "KING"
-      },
-      {
-        "aliases": [
           "Mayan: Beyond the Shadows"
         ],
         "canonical": "Mayan: Beyond the Shadows"
-      },
-      {
-        "aliases": [
-          "Unknown"
-        ],
-        "canonical": "Unknown"
-      },
-      {
-        "aliases": [
-          "MAYAN Chapter 1",
-          "Maayan - Chapter 1",
-          "Mayan:Chapter 1"
-        ],
-        "canonical": "Mayan:Chapter 1"
-      },
-      {
-        "aliases": [
-          "Mayan"
-        ],
-        "canonical": "Mayan"
       },
       {
         "aliases": [
@@ -158,6 +217,12 @@
           "Irandu Vaanam"
         ],
         "canonical": "Irandu Vaanam"
+      },
+      {
+        "aliases": [
+          "Mayan"
+        ],
+        "canonical": "Mayan"
       }
     ]
   }
