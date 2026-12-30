@@ -1,31 +1,13 @@
 {
   "date": "2027-01-02",
-  "last_updated": "2026-12-30T21:21:46.709522+05:30",
+  "last_updated": "2026-12-31T03:22:39.430033+05:30",
   "movies": {
     "Athimanoharam": {
-      "gross": 2250,
+      "gross": 4800,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
           "breakdown": [
-            {
-              "gross": 300,
-              "movie": "Athimanoharam",
-              "screen": "SCREEN 1",
-              "showid": "6147",
-              "tickets_sold": 2,
-              "time": "05:45 PM",
-              "venue": "Fairyland Cinemas"
-            },
-            {
-              "gross": 450,
-              "movie": "Athimanoharam",
-              "screen": "Athulya",
-              "showid": "11379",
-              "tickets_sold": 3,
-              "time": "10:45 AM",
-              "venue": "Aiswarya Cinemas"
-            },
             {
               "gross": 750,
               "movie": "Athimanoharam",
@@ -34,6 +16,33 @@
               "tickets_sold": 5,
               "time": "05:45 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 1200,
+              "movie": "Athimanoharam",
+              "screen": "Athulya",
+              "showid": "11379",
+              "tickets_sold": 8,
+              "time": "10:45 AM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 450,
+              "movie": "Athimanoharam",
+              "screen": "Dolby Atmos",
+              "showid": "6369",
+              "tickets_sold": 3,
+              "time": "10:00 PM",
+              "venue": "Girija Theatre"
+            },
+            {
+              "gross": 900,
+              "movie": "Athimanoharam",
+              "screen": "SCREEN 1",
+              "showid": "6147",
+              "tickets_sold": 6,
+              "time": "05:45 PM",
+              "venue": "Fairyland Cinemas"
             },
             {
               "gross": 300,
@@ -45,18 +54,18 @@
               "venue": "Girija Theatre"
             },
             {
-              "gross": 450,
+              "gross": 1200,
               "movie": "Athimanoharam",
               "screen": "Dolby Atmos",
-              "showid": "6369",
-              "tickets_sold": 3,
-              "time": "10:00 PM",
+              "showid": "6366",
+              "tickets_sold": 8,
+              "time": "11:30 AM",
               "venue": "Girija Theatre"
             }
           ],
-          "gross": 2250,
-          "shows": 5,
-          "tickets_sold": 15
+          "gross": 4800,
+          "shows": 6,
+          "tickets_sold": 32
         },
         "without_gross": {
           "breakdown": [
@@ -109,26 +118,44 @@
               "gross": 0,
               "movie": "Athimanoharam",
               "screen": "Dolby Atmos",
-              "showid": "6366",
-              "tickets_sold": 0,
-              "time": "11:30 AM",
-              "venue": "Girija Theatre"
-            },
-            {
-              "gross": 0,
-              "movie": "Athimanoharam",
-              "screen": "Dolby Atmos",
               "showid": "6367",
               "tickets_sold": 0,
               "time": "03:00 PM",
               "venue": "Girija Theatre"
             }
           ],
-          "shows": 7,
+          "shows": 6,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
+        {
+          "gross": 1200,
+          "movie": "Athimanoharam",
+          "screen": "Athulya",
+          "showid": "11379",
+          "tickets_sold": 8,
+          "time": "10:45 AM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 1200,
+          "movie": "Athimanoharam",
+          "screen": "Dolby Atmos",
+          "showid": "6366",
+          "tickets_sold": 8,
+          "time": "11:30 AM",
+          "venue": "Girija Theatre"
+        },
+        {
+          "gross": 900,
+          "movie": "Athimanoharam",
+          "screen": "SCREEN 1",
+          "showid": "6147",
+          "tickets_sold": 6,
+          "time": "05:45 PM",
+          "venue": "Fairyland Cinemas"
+        },
         {
           "gross": 750,
           "movie": "Athimanoharam",
@@ -141,29 +168,11 @@
         {
           "gross": 450,
           "movie": "Athimanoharam",
-          "screen": "Athulya",
-          "showid": "11379",
-          "tickets_sold": 3,
-          "time": "10:45 AM",
-          "venue": "Aiswarya Cinemas"
-        },
-        {
-          "gross": 450,
-          "movie": "Athimanoharam",
           "screen": "Dolby Atmos",
           "showid": "6369",
           "tickets_sold": 3,
           "time": "10:00 PM",
           "venue": "Girija Theatre"
-        },
-        {
-          "gross": 300,
-          "movie": "Athimanoharam",
-          "screen": "SCREEN 1",
-          "showid": "6147",
-          "tickets_sold": 2,
-          "time": "05:45 PM",
-          "venue": "Fairyland Cinemas"
         },
         {
           "gross": 300,
@@ -223,15 +232,6 @@
           "gross": 0,
           "movie": "Athimanoharam",
           "screen": "Dolby Atmos",
-          "showid": "6366",
-          "tickets_sold": 0,
-          "time": "11:30 AM",
-          "venue": "Girija Theatre"
-        },
-        {
-          "gross": 0,
-          "movie": "Athimanoharam",
-          "screen": "Dolby Atmos",
           "showid": "6367",
           "tickets_sold": 0,
           "time": "03:00 PM",
@@ -239,7 +239,7 @@
         }
       ],
       "shows": 12,
-      "tickets_sold": 15
+      "tickets_sold": 32
     },
     "Irandu Vaanam": {
       "gross": 1050,
@@ -248,15 +248,6 @@
         "with_gross": {
           "breakdown": [
             {
-              "gross": 450,
-              "movie": "Irandu Vaanam",
-              "screen": "SCREEN 3",
-              "showid": "6161",
-              "tickets_sold": 3,
-              "time": "10:45 AM",
-              "venue": "Fairyland Cinemas"
-            },
-            {
               "gross": 600,
               "movie": "Irandu Vaanam",
               "screen": "Aiswarya",
@@ -264,6 +255,15 @@
               "tickets_sold": 4,
               "time": "06:00 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 450,
+              "movie": "Irandu Vaanam",
+              "screen": "SCREEN 3",
+              "showid": "6161",
+              "tickets_sold": 3,
+              "time": "10:45 AM",
+              "venue": "Fairyland Cinemas"
             }
           ],
           "gross": 1050,
@@ -413,9 +413,9 @@
     "merged_movies": [
       {
         "aliases": [
-          "Avengers: Doomsday"
+          "Irandu Vaanam (Tamil)"
         ],
-        "canonical": "Avengers: Doomsday"
+        "canonical": "Irandu Vaanam (Tamil)"
       },
       {
         "aliases": [
@@ -427,9 +427,9 @@
       },
       {
         "aliases": [
-          "Athimanoharam"
+          "Avengers: Doomsday"
         ],
-        "canonical": "Athimanoharam"
+        "canonical": "Avengers: Doomsday"
       },
       {
         "aliases": [
@@ -439,15 +439,16 @@
       },
       {
         "aliases": [
-          "MAYAN Chapter 1"
+          "MAYAN Chapter 1",
+          "Maayan - Chapter 1"
         ],
         "canonical": "MAYAN Chapter 1"
       },
       {
         "aliases": [
-          "Irandu Vaanam (Tamil)"
+          "Athimanoharam"
         ],
-        "canonical": "Irandu Vaanam (Tamil)"
+        "canonical": "Athimanoharam"
       },
       {
         "aliases": [
