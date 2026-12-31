@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "last_updated": "2026-12-31T23:14:31.103477+05:30",
+  "last_updated": "2027-01-01T04:44:55.416914+05:30",
   "movies": {
     "Athimanoharam": {
       "gross": 8250,
@@ -27,6 +27,24 @@
               "venue": "Girija Theatre"
             },
             {
+              "gross": 1200,
+              "movie": "Athimanoharam",
+              "screen": "Athulya",
+              "showid": "11382",
+              "tickets_sold": 8,
+              "time": "09:15 PM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 1200,
+              "movie": "Athimanoharam",
+              "screen": "Dolby Atmos",
+              "showid": "6368",
+              "tickets_sold": 8,
+              "time": "06:30 PM",
+              "venue": "Girija Theatre"
+            },
+            {
               "gross": 900,
               "movie": "Athimanoharam",
               "screen": "SCREEN 1",
@@ -45,33 +63,6 @@
               "venue": "Aiswarya Cinemas"
             },
             {
-              "gross": 1200,
-              "movie": "Athimanoharam",
-              "screen": "Athulya",
-              "showid": "11382",
-              "tickets_sold": 8,
-              "time": "09:15 PM",
-              "venue": "Aiswarya Cinemas"
-            },
-            {
-              "gross": 450,
-              "movie": "Athimanoharam",
-              "screen": "Dolby Atmos",
-              "showid": "6369",
-              "tickets_sold": 3,
-              "time": "10:00 PM",
-              "venue": "Girija Theatre"
-            },
-            {
-              "gross": 1200,
-              "movie": "Athimanoharam",
-              "screen": "Dolby Atmos",
-              "showid": "6368",
-              "tickets_sold": 8,
-              "time": "06:30 PM",
-              "venue": "Girija Theatre"
-            },
-            {
               "gross": 600,
               "movie": "Athimanoharam",
               "screen": "Screen-2",
@@ -88,6 +79,15 @@
               "tickets_sold": 4,
               "time": "02:45 PM",
               "venue": "Davis Theatre"
+            },
+            {
+              "gross": 450,
+              "movie": "Athimanoharam",
+              "screen": "Dolby Atmos",
+              "showid": "6369",
+              "tickets_sold": 3,
+              "time": "10:00 PM",
+              "venue": "Girija Theatre"
             }
           ],
           "gross": 8250,
@@ -390,7 +390,7 @@
       "tickets_sold": 0
     },
     "Irandu Vaanam": {
-      "gross": 4050,
+      "gross": 4950,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
@@ -403,15 +403,6 @@
               "tickets_sold": 9,
               "time": "06:00 PM",
               "venue": "Aiswarya Cinemas"
-            },
-            {
-              "gross": 450,
-              "movie": "Irandu Vaanam",
-              "screen": "SCREEN 3",
-              "showid": "6161",
-              "tickets_sold": 3,
-              "time": "10:45 AM",
-              "venue": "Fairyland Cinemas"
             },
             {
               "gross": 1200,
@@ -434,16 +425,34 @@
             {
               "gross": 450,
               "movie": "Irandu Vaanam",
+              "screen": "SCREEN 3",
+              "showid": "6161",
+              "tickets_sold": 3,
+              "time": "10:45 AM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 450,
+              "movie": "Irandu Vaanam",
               "screen": "Screen-1",
               "showid": "11410",
               "tickets_sold": 3,
               "time": "07:00 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 900,
+              "movie": "Irandu Vaanam",
+              "screen": "Screen-1",
+              "showid": "11411",
+              "tickets_sold": 6,
+              "time": "10:00 PM",
+              "venue": "Aiswarya Cinemas"
             }
           ],
-          "gross": 4050,
-          "shows": 5,
-          "tickets_sold": 27
+          "gross": 4950,
+          "shows": 6,
+          "tickets_sold": 33
         },
         "without_gross": {
           "breakdown": [
@@ -491,18 +500,9 @@
               "tickets_sold": 0,
               "time": "01:30 PM",
               "venue": "Aiswarya Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "Irandu Vaanam",
-              "screen": "Screen-1",
-              "showid": "11411",
-              "tickets_sold": 0,
-              "time": "10:00 PM",
-              "venue": "Aiswarya Cinemas"
             }
           ],
-          "shows": 6,
+          "shows": 5,
           "tickets_sold": 0
         }
       },
@@ -523,6 +523,15 @@
           "showid": "11364",
           "tickets_sold": 8,
           "time": "02:30 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 900,
+          "movie": "Irandu Vaanam",
+          "screen": "Screen-1",
+          "showid": "11411",
+          "tickets_sold": 6,
+          "time": "10:00 PM",
           "venue": "Aiswarya Cinemas"
         },
         {
@@ -596,19 +605,10 @@
           "tickets_sold": 0,
           "time": "01:30 PM",
           "venue": "Aiswarya Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "Irandu Vaanam",
-          "screen": "Screen-1",
-          "showid": "11411",
-          "tickets_sold": 0,
-          "time": "10:00 PM",
-          "venue": "Aiswarya Cinemas"
         }
       ],
       "shows": 11,
-      "tickets_sold": 27
+      "tickets_sold": 33
     },
     "Irandu Vaanam (Tamil)": {
       "gross": 300,
@@ -1100,12 +1100,6 @@
     "merged_movies": [
       {
         "aliases": [
-          "Unknown"
-        ],
-        "canonical": "Unknown"
-      },
-      {
-        "aliases": [
           "JUMANJI: OPEN WORLD",
           "Jumanji: Open World",
           "Jumanji:Open World"
@@ -1114,9 +1108,21 @@
       },
       {
         "aliases": [
-          "Irandu Vaanam (Tamil)"
+          "Irandu Vaanam"
         ],
-        "canonical": "Irandu Vaanam (Tamil)"
+        "canonical": "Irandu Vaanam"
+      },
+      {
+        "aliases": [
+          "Athimanoharam"
+        ],
+        "canonical": "Athimanoharam"
+      },
+      {
+        "aliases": [
+          "Ben Johnson ( 2005 )"
+        ],
+        "canonical": "Ben Johnson ( 2005 )"
       },
       {
         "aliases": [
@@ -1127,9 +1133,9 @@
       },
       {
         "aliases": [
-          "Athimanoharam"
+          "Irandu Vaanam (Tamil)"
         ],
-        "canonical": "Athimanoharam"
+        "canonical": "Irandu Vaanam (Tamil)"
       },
       {
         "aliases": [
@@ -1139,9 +1145,9 @@
       },
       {
         "aliases": [
-          "Irandu Vaanam"
+          "Unknown"
         ],
-        "canonical": "Irandu Vaanam"
+        "canonical": "Unknown"
       }
     ]
   }
