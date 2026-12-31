@@ -1,6 +1,6 @@
 {
   "date": "2027-01-03",
-  "last_updated": "2026-12-31T07:45:47.409894+05:30",
+  "last_updated": "2026-12-31T15:18:38.358785+05:30",
   "movies": {
     "Athimanoharam": {
       "gross": 750,
@@ -122,9 +122,18 @@
               "tickets_sold": 0,
               "time": "10:00 PM",
               "venue": "Girija Theatre"
+            },
+            {
+              "gross": 0,
+              "movie": "Athimanoharam",
+              "screen": "Screen-2",
+              "showid": "11404",
+              "tickets_sold": 0,
+              "time": "07:00 PM",
+              "venue": "Aiswarya Cinemas"
             }
           ],
-          "shows": 11,
+          "shows": 12,
           "tickets_sold": 0
         }
       },
@@ -236,13 +245,22 @@
           "tickets_sold": 0,
           "time": "10:00 PM",
           "venue": "Girija Theatre"
+        },
+        {
+          "gross": 0,
+          "movie": "Athimanoharam",
+          "screen": "Screen-2",
+          "showid": "11404",
+          "tickets_sold": 0,
+          "time": "07:00 PM",
+          "venue": "Aiswarya Cinemas"
         }
       ],
-      "shows": 12,
+      "shows": 13,
       "tickets_sold": 5
     },
     "Irandu Vaanam": {
-      "gross": 1950,
+      "gross": 3150,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
@@ -273,11 +291,20 @@
               "tickets_sold": 2,
               "time": "11:00 AM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 1200,
+              "movie": "Irandu Vaanam",
+              "screen": "SCREEN 3",
+              "showid": "6166",
+              "tickets_sold": 8,
+              "time": "02:15 PM",
+              "venue": "Fairyland Cinemas"
             }
           ],
-          "gross": 1950,
-          "shows": 3,
-          "tickets_sold": 13
+          "gross": 3150,
+          "shows": 4,
+          "tickets_sold": 21
         },
         "without_gross": {
           "breakdown": [
@@ -288,15 +315,6 @@
               "showid": "6165",
               "tickets_sold": 0,
               "time": "10:45 AM",
-              "venue": "Fairyland Cinemas"
-            },
-            {
-              "gross": 0,
-              "movie": "Irandu Vaanam",
-              "screen": "SCREEN 3",
-              "showid": "6166",
-              "tickets_sold": 0,
-              "time": "02:15 PM",
               "venue": "Fairyland Cinemas"
             },
             {
@@ -325,13 +343,49 @@
               "tickets_sold": 0,
               "time": "09:30 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Irandu Vaanam",
+              "screen": "Screen-1",
+              "showid": "11412",
+              "tickets_sold": 0,
+              "time": "01:30 PM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Irandu Vaanam",
+              "screen": "Screen-1",
+              "showid": "11413",
+              "tickets_sold": 0,
+              "time": "07:00 PM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Irandu Vaanam",
+              "screen": "Screen-1",
+              "showid": "11414",
+              "tickets_sold": 0,
+              "time": "10:00 PM",
+              "venue": "Aiswarya Cinemas"
             }
           ],
-          "shows": 5,
+          "shows": 7,
           "tickets_sold": 0
         }
       },
       "show_breakdown": [
+        {
+          "gross": 1200,
+          "movie": "Irandu Vaanam",
+          "screen": "SCREEN 3",
+          "showid": "6166",
+          "tickets_sold": 8,
+          "time": "02:15 PM",
+          "venue": "Fairyland Cinemas"
+        },
         {
           "gross": 1050,
           "movie": "Irandu Vaanam",
@@ -372,15 +426,6 @@
           "gross": 0,
           "movie": "Irandu Vaanam",
           "screen": "SCREEN 3",
-          "showid": "6166",
-          "tickets_sold": 0,
-          "time": "02:15 PM",
-          "venue": "Fairyland Cinemas"
-        },
-        {
-          "gross": 0,
-          "movie": "Irandu Vaanam",
-          "screen": "SCREEN 3",
           "showid": "6167",
           "tickets_sold": 0,
           "time": "06:00 PM",
@@ -403,25 +448,240 @@
           "tickets_sold": 0,
           "time": "09:30 PM",
           "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Irandu Vaanam",
+          "screen": "Screen-1",
+          "showid": "11412",
+          "tickets_sold": 0,
+          "time": "01:30 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Irandu Vaanam",
+          "screen": "Screen-1",
+          "showid": "11413",
+          "tickets_sold": 0,
+          "time": "07:00 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Irandu Vaanam",
+          "screen": "Screen-1",
+          "showid": "11414",
+          "tickets_sold": 0,
+          "time": "10:00 PM",
+          "venue": "Aiswarya Cinemas"
         }
       ],
-      "shows": 8,
-      "tickets_sold": 13
+      "shows": 11,
+      "tickets_sold": 21
+    },
+    "Jumanji:Open World": {
+      "gross": 0,
+      "occupancy": null,
+      "seats_type": {
+        "with_gross": {
+          "breakdown": [],
+          "gross": 0,
+          "shows": 0,
+          "tickets_sold": 0
+        },
+        "without_gross": {
+          "breakdown": [
+            {
+              "gross": 0,
+              "movie": "JUMANJI: OPEN WORLD",
+              "screen": "Screen-2",
+              "showid": "11401",
+              "tickets_sold": 0,
+              "time": "11:00 AM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "JUMANJI: OPEN WORLD",
+              "screen": "Screen-2",
+              "showid": "11402",
+              "tickets_sold": 0,
+              "time": "01:45 PM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "JUMANJI: OPEN WORLD",
+              "screen": "Screen-2",
+              "showid": "11403",
+              "tickets_sold": 0,
+              "time": "04:30 PM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "JUMANJI: OPEN WORLD",
+              "screen": "Screen-2",
+              "showid": "11405",
+              "tickets_sold": 0,
+              "time": "10:15 PM",
+              "venue": "Aiswarya Cinemas"
+            }
+          ],
+          "shows": 4,
+          "tickets_sold": 0
+        }
+      },
+      "show_breakdown": [
+        {
+          "gross": 0,
+          "movie": "JUMANJI: OPEN WORLD",
+          "screen": "Screen-2",
+          "showid": "11401",
+          "tickets_sold": 0,
+          "time": "11:00 AM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "JUMANJI: OPEN WORLD",
+          "screen": "Screen-2",
+          "showid": "11402",
+          "tickets_sold": 0,
+          "time": "01:45 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "JUMANJI: OPEN WORLD",
+          "screen": "Screen-2",
+          "showid": "11403",
+          "tickets_sold": 0,
+          "time": "04:30 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "JUMANJI: OPEN WORLD",
+          "screen": "Screen-2",
+          "showid": "11405",
+          "tickets_sold": 0,
+          "time": "10:15 PM",
+          "venue": "Aiswarya Cinemas"
+        }
+      ],
+      "shows": 4,
+      "tickets_sold": 0
+    },
+    "MYSAA": {
+      "gross": 0,
+      "occupancy": null,
+      "seats_type": {
+        "with_gross": {
+          "breakdown": [],
+          "gross": 0,
+          "shows": 0,
+          "tickets_sold": 0
+        },
+        "without_gross": {
+          "breakdown": [
+            {
+              "gross": 0,
+              "movie": "MYSAA",
+              "screen": "Screen-3",
+              "showid": "11423",
+              "tickets_sold": 0,
+              "time": "11:00 AM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "MYSAA",
+              "screen": "Screen-3",
+              "showid": "11424",
+              "tickets_sold": 0,
+              "time": "02:00 PM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "MYSAA",
+              "screen": "Screen-3",
+              "showid": "11425",
+              "tickets_sold": 0,
+              "time": "07:15 PM",
+              "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "MYSAA",
+              "screen": "Screen-3",
+              "showid": "11426",
+              "tickets_sold": 0,
+              "time": "10:00 PM",
+              "venue": "Aiswarya Cinemas"
+            }
+          ],
+          "shows": 4,
+          "tickets_sold": 0
+        }
+      },
+      "show_breakdown": [
+        {
+          "gross": 0,
+          "movie": "MYSAA",
+          "screen": "Screen-3",
+          "showid": "11423",
+          "tickets_sold": 0,
+          "time": "11:00 AM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "MYSAA",
+          "screen": "Screen-3",
+          "showid": "11424",
+          "tickets_sold": 0,
+          "time": "02:00 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "MYSAA",
+          "screen": "Screen-3",
+          "showid": "11425",
+          "tickets_sold": 0,
+          "time": "07:15 PM",
+          "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "MYSAA",
+          "screen": "Screen-3",
+          "showid": "11426",
+          "tickets_sold": 0,
+          "time": "10:00 PM",
+          "venue": "Aiswarya Cinemas"
+        }
+      ],
+      "shows": 4,
+      "tickets_sold": 0
     }
   },
   "verification": {
     "merged_movies": [
       {
         "aliases": [
-          "Avengers: Doomsday"
+          "Irandu Vaanam"
         ],
-        "canonical": "Avengers: Doomsday"
+        "canonical": "Irandu Vaanam"
       },
       {
         "aliases": [
-          "Irandu Vaanam (Tamil)"
+          "MYSAA"
         ],
-        "canonical": "Irandu Vaanam (Tamil)"
+        "canonical": "MYSAA"
       },
       {
         "aliases": [
@@ -440,15 +700,9 @@
       },
       {
         "aliases": [
-          "Irandu Vaanam"
+          "Irandu Vaanam (Tamil)"
         ],
-        "canonical": "Irandu Vaanam"
-      },
-      {
-        "aliases": [
-          "King"
-        ],
-        "canonical": "King"
+        "canonical": "Irandu Vaanam (Tamil)"
       },
       {
         "aliases": [
