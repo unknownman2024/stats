@@ -1,6 +1,6 @@
 {
   "date": "2027-01-03",
-  "last_updated": "2027-01-01T04:44:55.419152+05:30",
+  "last_updated": "2027-01-01T09:29:07.625987+05:30",
   "movies": {
     "Athimanoharam": {
       "gross": 3600,
@@ -390,7 +390,7 @@
       "tickets_sold": 0
     },
     "Irandu Vaanam": {
-      "gross": 3750,
+      "gross": 4050,
       "occupancy": null,
       "seats_type": {
         "with_gross": {
@@ -423,15 +423,6 @@
               "venue": "Aiswarya Cinemas"
             },
             {
-              "gross": 300,
-              "movie": "Irandu Vaanam",
-              "screen": "Aiswarya",
-              "showid": "11367",
-              "tickets_sold": 2,
-              "time": "11:00 AM",
-              "venue": "Aiswarya Cinemas"
-            },
-            {
               "gross": 600,
               "movie": "Irandu Vaanam",
               "screen": "SCREEN 3",
@@ -439,11 +430,20 @@
               "tickets_sold": 4,
               "time": "06:00 PM",
               "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 600,
+              "movie": "Irandu Vaanam",
+              "screen": "Aiswarya",
+              "showid": "11367",
+              "tickets_sold": 4,
+              "time": "11:00 AM",
+              "venue": "Aiswarya Cinemas"
             }
           ],
-          "gross": 3750,
+          "gross": 4050,
           "shows": 5,
-          "tickets_sold": 25
+          "tickets_sold": 27
         },
         "without_gross": {
           "breakdown": [
@@ -544,11 +544,11 @@
           "venue": "Fairyland Cinemas"
         },
         {
-          "gross": 300,
+          "gross": 600,
           "movie": "Irandu Vaanam",
           "screen": "Aiswarya",
           "showid": "11367",
-          "tickets_sold": 2,
+          "tickets_sold": 4,
           "time": "11:00 AM",
           "venue": "Aiswarya Cinemas"
         },
@@ -608,7 +608,7 @@
         }
       ],
       "shows": 11,
-      "tickets_sold": 25
+      "tickets_sold": 27
     },
     "Irandu Vaanam (Tamil)": {
       "gross": 0,
@@ -881,9 +881,45 @@
               "tickets_sold": 0,
               "time": "10:00 PM",
               "venue": "Aiswarya Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Mysaa",
+              "screen": "SCREEN 2",
+              "showid": "6187",
+              "tickets_sold": 0,
+              "time": "11:00 AM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Mysaa",
+              "screen": "SCREEN 2",
+              "showid": "6188",
+              "tickets_sold": 0,
+              "time": "02:30 PM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Mysaa",
+              "screen": "SCREEN 2",
+              "showid": "6189",
+              "tickets_sold": 0,
+              "time": "06:00 PM",
+              "venue": "Fairyland Cinemas"
+            },
+            {
+              "gross": 0,
+              "movie": "Mysaa",
+              "screen": "SCREEN 2",
+              "showid": "6190",
+              "tickets_sold": 0,
+              "time": "09:45 PM",
+              "venue": "Fairyland Cinemas"
             }
           ],
-          "shows": 4,
+          "shows": 8,
           "tickets_sold": 0
         }
       },
@@ -923,9 +959,45 @@
           "tickets_sold": 0,
           "time": "10:00 PM",
           "venue": "Aiswarya Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Mysaa",
+          "screen": "SCREEN 2",
+          "showid": "6187",
+          "tickets_sold": 0,
+          "time": "11:00 AM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Mysaa",
+          "screen": "SCREEN 2",
+          "showid": "6188",
+          "tickets_sold": 0,
+          "time": "02:30 PM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Mysaa",
+          "screen": "SCREEN 2",
+          "showid": "6189",
+          "tickets_sold": 0,
+          "time": "06:00 PM",
+          "venue": "Fairyland Cinemas"
+        },
+        {
+          "gross": 0,
+          "movie": "Mysaa",
+          "screen": "SCREEN 2",
+          "showid": "6190",
+          "tickets_sold": 0,
+          "time": "09:45 PM",
+          "venue": "Fairyland Cinemas"
         }
       ],
-      "shows": 4,
+      "shows": 8,
       "tickets_sold": 0
     },
     "Mysaa": {
@@ -1099,6 +1171,13 @@
     "merged_movies": [
       {
         "aliases": [
+          "MYSAA",
+          "Mysaa"
+        ],
+        "canonical": "MYSAA"
+      },
+      {
+        "aliases": [
           "JUMANJI: OPEN WORLD",
           "Jumanji: Open World",
           "Jumanji:Open World"
@@ -1107,9 +1186,9 @@
       },
       {
         "aliases": [
-          "Irandu Vaanam"
+          "Irandu Vaanam (Tamil)"
         ],
-        "canonical": "Irandu Vaanam"
+        "canonical": "Irandu Vaanam (Tamil)"
       },
       {
         "aliases": [
@@ -1125,16 +1204,9 @@
       },
       {
         "aliases": [
-          "MYSAA",
-          "Mysaa"
+          "Irandu Vaanam"
         ],
-        "canonical": "Mysaa"
-      },
-      {
-        "aliases": [
-          "Irandu Vaanam (Tamil)"
-        ],
-        "canonical": "Irandu Vaanam (Tamil)"
+        "canonical": "Irandu Vaanam"
       },
       {
         "aliases": [
@@ -1144,9 +1216,9 @@
       },
       {
         "aliases": [
-          "Unknown"
+          "Avengers: Doomsday"
         ],
-        "canonical": "Unknown"
+        "canonical": "Avengers: Doomsday"
       }
     ]
   }
